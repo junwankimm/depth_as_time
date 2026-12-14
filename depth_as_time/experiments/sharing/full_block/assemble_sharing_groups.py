@@ -1,4 +1,4 @@
-"""Group the regenerated Table 3 tokens for distributional scoring (Table 3 MMD/entropy/distinct-2).
+"""Group the regenerated weight-sharing tokens for distributional scoring (MMD, entropy, distinct-2).
 
 genppl_protocol_rescore.py writes one `<run>_tokens.npz` per model (3 x 1,024 inputs, CUDA seeds
 1-3). This script packs them into four files, each holding the release as `native` plus two

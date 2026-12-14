@@ -9,7 +9,7 @@ import torch
 from depth_as_time.lib.cpu_model import evaluate, load_model
 from depth_as_time.lib.paths import RESULTS
 
-OUT = RESULTS / "referee_development"
+OUT = RESULTS / "fresh_trajectories"
 
 
 @torch.inference_mode()

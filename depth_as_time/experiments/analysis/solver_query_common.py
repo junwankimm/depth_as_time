@@ -181,7 +181,7 @@ def main():
         ]:
             out[ds] = [
                 compare(ds, RESULTS / original / "stats.npz"),
-                compare(ds, RESULTS / "referee_development" / (fresh + ".npz")),
+                compare(ds, RESULTS / "fresh_trajectories" / (fresh + ".npz")),
             ]
     else:
         out = {ds: assess(ds) for ds in SPECIAL}

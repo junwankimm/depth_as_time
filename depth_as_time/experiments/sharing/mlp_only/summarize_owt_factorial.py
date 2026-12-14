@@ -36,7 +36,7 @@ def main():
     names=['owt_quality_seed0_3000','owt_quality_seed0_10000',
            'owt_source4_slot5_seed0_3000','owt_source5_slot4_seed0_3000',
            'owt_equal_seed0_3000','owt_terminal_seed0_3000']
-    # The terminal-slot baseline (names[5]) is not reported in the paper; it is optional.
+    # The terminal-slot baseline (names[5]) is an optional extra input.
     if not (a.root/(names[5]+'.json')).exists():names=names[:5]
     records={};reference=None;hashes={}
     for name in names:
@@ -89,7 +89,7 @@ def main():
         if terminal['step']!=3000 or terminal['anchor_init']!='own' or terminal['anchor_source'] is not None:
             raise ValueError('Terminal baseline mismatch')
         result['terminal_minus_slot4_3000']=interval(np.asarray(terminal['per_sequence_agreement'])-values[4,4])
-    # Optional, not reported in the paper: commitment retention and strict-mask quality audit.
+    # Optional extras: commitment retention and strict-mask quality audit.
     result['commit_retention']={}
     for step in (3000,10000):
         path=a.root/f'commit_joint_owt_seed0_{step}.json'

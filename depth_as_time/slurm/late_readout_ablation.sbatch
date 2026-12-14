@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
-# Guidance strength ablation (Table "strength", seeds 62301/62302) or, with the argument
-# "scale", the logit-scale controls (Fig. matched_short_nll; App. numbers).
+# Guidance-strength ablation (alpha in {0.1, 0.2, 0.3}, seeds 62301/62302) or, with the argument
+# "scale", the per-token logit-scale controls of the readout trajectories.
 #   sbatch depth_as_time/slurm/late_readout_ablation.sbatch [scale]
 #SBATCH --job-name=late-refinement
 #SBATCH --partition=beta_test
@@ -66,7 +66,7 @@ if [[ ${3:-} == scale ]]; then
 fi
 case "$rank" in
     0|1)
-        # The original job benchmarked latency here; the paper's latency comes from
+        # The original job benchmarked latency here; the reported latency comes from
         # guidance_depth.sbatch (GPU 3), so these two GPUs are idle in baseline mode.
         ;;
     2|3)

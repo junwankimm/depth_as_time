@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Paper-protocol evaluation of the Table "compress" students (eval_compress.py: EMA weights,
+# Fidelity and sample evaluation of the full-block weight-sharing students (eval_compress.py: EMA weights,
 # CUDA seeds 1-3 x 1,024 inputs, batch 64). Writes compress_eval/lm1b_c.json (training seed 0)
 # and compress_eval/lm1b_seeds.json (private block 6, seeds 1 and 2), which
 # genppl_stage_a.sbatch reads to check that it regenerates the same samples.

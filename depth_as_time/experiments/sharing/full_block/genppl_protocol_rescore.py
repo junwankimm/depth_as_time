@@ -1,21 +1,21 @@
-"""Decompose the gap between the two LM1B GenPPL protocols used in the paper.
+"""Decompose the gap between the two LM1B GenPPL protocols used in this codebase.
 
-Sec. 5 / Table 4 (eval_compress.py -> probe_onestep.GenPPL, "legacy"):
+Weight-sharing students (eval_compress.py -> probe_onestep.GenPPL, "legacy"):
   BERT batch_decode WITHOUT skip_special_tokens, so literal "[CLS]"/"[SEP]" strings
   stay in the text; GPT-2 Large retokenizes and truncates to 128 tokens; the mask keeps
   every non-EOS target plus the first EOS; TF32 matmuls enabled by eval_compress;
   three seeds x 1,024 samples, PPL = mean of the three per-seed corpus PPLs.
-Sec. 4 / Table 2 (experiments/guidance/score_samples.py, "source-clean strict"):
+Guidance evaluation (experiments/guidance/score_samples.py, "source-clean strict"):
   batch_decode WITH skip_special_tokens; same truncation; mask = attention and no
   earlier scorer EOS; FP32 scorer; one corpus-level PPL over all sequences.
 
-For each model this script regenerates the Table 4 tokens with eval_compress.py's exact
+For each model this script regenerates the weight-sharing student tokens with eval_compress.py's exact
 noise and EMA weights, checks that the legacy score reproduces the archived value, and
 stores per-sequence NLL and target counts for:
-  legacy            legacy text, legacy mask (the Table 4 number)
+  legacy            legacy text, legacy mask (the eval_compress.py number)
   legacy_strict     legacy text, strict mask (EOS/padding correction only)
   legacy_content    legacy text, strict mask, targets inside special-token strings dropped
-  clean_strict      source-clean text, strict mask (the Sec. 4 protocol)
+  clean_strict      source-clean text, strict mask (the canonical protocol)
 Each is scored with TF32 on and off. Archived token files (--tokens) are scored the same way.
 """
 

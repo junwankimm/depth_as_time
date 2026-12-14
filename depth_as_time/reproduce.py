@@ -1,11 +1,11 @@
-"""Regenerate the paper's figures and tables from the archived results in depth_as_time/results.
+"""Regenerate all result figures and tables from the archived results in depth_as_time/results.
 
-    python -m depth_as_time.make_paper                # figures (PDF) + tables (Markdown)
-    python -m depth_as_time.make_paper --only tables  # tables only, printed and written
-    python -m depth_as_time.make_paper --results DIR --out DIR
+    python -m depth_as_time.reproduce                # outputs/figures/*.pdf + outputs/tables.md
+    python -m depth_as_time.reproduce --only tables  # tables only, printed and written
+    python -m depth_as_time.reproduce --results DIR --out DIR
 
 CPU only; needs numpy and matplotlib (fonts: Liberation Sans/Serif, falls back silently).
-Figures are drawn at printed ACL size: single-column figures at 3.03 in and full-width
+Figures are drawn at printed two-column size: single-column figures at 3.03 in and full-width
 figures at 6.30 in. One color per model or method is shared by all figures: release FMLM
 blue, guided magenta, two-step orange, four-step brown, FLM teacher gray, private block 6
 purple, alternating teal; the short-query analysis condition is gold. LM1B uses solid
@@ -24,9 +24,9 @@ from matplotlib.patches import FancyBboxPatch
 
 HERE = Path(__file__).resolve().parent
 RESULTS = HERE / "results"  # overridden by --results
-OUT = HERE.parent / "outputs" / "paper"  # overridden by --out
+OUT = HERE.parent / "outputs"  # overridden by --out
 
-# One color per model or method, used in every figure and table (see paper.tex \definecolor).
+# One color per model or method, used in every figure.
 C = {
     "release": "#2563EB",
     "guided": "#D6246E",
@@ -150,7 +150,7 @@ def reference_distance(values):
 CORPUS_STYLE = {"LM1B": dict(ls="-", marker="o"), "OWT": dict(ls="--", marker="s")}
 
 
-def trajectory_curves():
+def endpoint_distance():
     """Single column, one panel: both models and both corpora on one normalized axis."""
     fig = plt.figure(figsize=(COL, 2.35))
     ax = ax_in(fig, 0.56, 0.86, 2.40, 1.42)
@@ -180,11 +180,11 @@ def trajectory_curves():
     fig.legend([handles[i] for i in order], [labels[i] for i in order], loc="center",
                bbox_to_anchor=(0.5, y_in(fig, 0.22)), ncol=2, handlelength=2.0,
                columnspacing=1.0, handletextpad=0.4, fontsize=7.6)
-    finish(fig, "trajectory_curves")
+    finish(fig, "endpoint_distance")
 
 
 def commitment_fraction(dataset, filename):
-    with np.load(RESULTS / "referee_development" / filename) as f:
+    with np.load(RESULTS / "fresh_trajectories" / filename) as f:
         ids = f["s_tokens"]
     matches = ids == ids[:, -1:]
     stable = np.logical_and.accumulate(matches[:, ::-1], axis=1)[:, ::-1]
@@ -193,7 +193,7 @@ def commitment_fraction(dataset, filename):
     return 100 * np.bincount(commitment, minlength=13) / ordinary.sum()
 
 
-def readout_strip():
+def readout_trajectories():
     """Full width: (a) entropy, (b) clean-token NLL, (c) commitment cohorts on both corpora."""
     fig = plt.figure(figsize=(WIDE, 2.42))
     bottom, h, w = 0.98, 1.36, 1.13
@@ -236,7 +236,7 @@ def readout_strip():
     sublabel(fig, [axes[0]], "a", "Prediction entropy", y_in(fig, 0.13))
     sublabel(fig, [axes[1]], "b", "Clean-token NLL", y_in(fig, 0.13))
     sublabel(fig, axes[2:], "c", "Commitment cohorts", y_in(fig, 0.13))
-    finish(fig, "readout_strip")
+    finish(fig, "readout_trajectories")
 
 
 GUIDANCE = "guidance_depth/job_241417"
@@ -312,7 +312,7 @@ def guidance_depth():
     finish(fig, "guidance_depth")
 
 
-def sharing_strip():
+def commitment_weight_sharing():
     """Full width: (a) stability on released tokens, (b) new commitments at depth 7,
     (c) width-allocation gain on LM1B and OWT."""
     fig = plt.figure(figsize=(WIDE, 2.42))
@@ -368,10 +368,10 @@ def sharing_strip():
     sublabel(fig, [ax_a], "a", "Stable on released tokens", y_in(fig, 0.13))
     sublabel(fig, [ax_b], "b", "Own commitments", y_in(fig, 0.13))
     sublabel(fig, [ax_c, ax_d], "c", "Width allocation", y_in(fig, 0.13))
-    finish(fig, "sharing_strip")
+    finish(fig, "commitment_weight_sharing")
 
 
-def sample_and_readout():
+def sample_and_head_controls():
     fig = plt.figure(figsize=(WIDE, 2.05))
     a = fig.add_axes([0.0, 0.25, 0.60, 0.72])
     b = fig.add_axes([0.70, 0.31, 0.285, 0.62])
@@ -405,11 +405,11 @@ def sample_and_readout():
     handles, labels = b.get_legend_handles_labels()
     b.legend(handles, labels, loc="upper left", fontsize=7.4, handlelength=1.8,
              borderaxespad=0.2)
-    finish(fig, "sample_and_readout")
+    finish(fig, "sample_and_head_controls")
 
 
-def matched_short_nll():
-    """Appendix: short-query clean-token NLL with the native readout and after per-token
+def logit_scale_matched_nll():
+    """Short-query clean-token NLL with the native readout and after per-token
     logit-norm matching (both corpora), from the archived scale-control run."""
     fig = plt.figure(figsize=(WIDE, 2.05))
     axes = [ax_in(fig, 0.62, 0.86, 2.55, 1.08), ax_in(fig, 3.62, 0.86, 2.55, 1.08)]
@@ -434,17 +434,17 @@ def matched_short_nll():
     fig.legend(handles, [h.get_label() for h in handles], loc="center",
                bbox_to_anchor=(0.5, y_in(fig, 0.22)), ncol=2, handlelength=2.0,
                columnspacing=1.6, handletextpad=0.4)
-    finish(fig, "matched_short_nll")
+    finish(fig, "logit_scale_matched_nll")
 
 
 
 
-FIGURES = [trajectory_curves, readout_strip, guidance_depth, sharing_strip, sample_and_readout,
-           matched_short_nll]
+FIGURES = [endpoint_distance, readout_trajectories, guidance_depth, commitment_weight_sharing,
+           sample_and_head_controls, logit_scale_matched_nll]
 
 
 # ----------------------------------------------------------------------------- tables
-# Each function returns (label, caption, header, rows); values are formatted as in the paper.
+# Each function returns (title, caption, header, rows) with values at fixed display precision.
 
 
 def pp(stat, scale=100, digits=2):
@@ -453,7 +453,7 @@ def pp(stat, scale=100, digits=2):
     return f"{scale * stat['mean']:+.{digits}f} [{scale * lo:+.{digits}f}, {scale * hi:+.{digits}f}]"
 
 
-def table_clock():
+def table_solver_query():
     data = load("usable_prefix/matched_clock.json")
     rows = []
     for name, side in [("FMLM", "student"), ("FLM preceding query", "teacher")]:
@@ -463,11 +463,11 @@ def table_clock():
             row += [f"{100 * t[side + '_common']['mean']:.2f} -> {100 * t[side + '_timed']['mean']:.2f}",
                     pp(t[side])]
         rows.append(row)
-    return ("tab:clock", "Coverage (%) with a fixed vs query-specific readout; change in pp [95%]",
+    return ("Solver-query retrieval", "Coverage (%) with a fixed vs query-specific readout; change in pp [95%]",
             ["Readout", "LM1B coverage", "LM1B change", "OWT coverage", "OWT change"], rows)
 
 
-def table_guide():
+def table_guidance():
     sources = {"LM1B": ("guidance_depth/job_241417/LM1B/confirm_gpt2.json",
                         "guidance_depth/job_241417/LM1B/confirm_qwen.json"),
                "OWT": ("owt_distribution/job_241421/eval_gpt2.json",
@@ -475,7 +475,7 @@ def table_guide():
     cols = {}
     for ds, (gpt2, qwen) in sources.items():
         cols[ds] = (load(gpt2)["models"], load(qwen)["models"],
-                    load(f"guidance_followups/job_242018/table2_mmd_se_{ds}.json")["mmd2"],
+                    load(f"guidance_followups/job_242018/guidance_mmd_se_{ds}.json")["mmd2"],
                     load(f"guidance_depth/job_241417/latency/{ds}.json")["median_ms"])
     rows = []
     for name, nfe, key, lat in [("Native FMLM", 1, "native", "native"),
@@ -488,7 +488,7 @@ def table_guide():
             row += [f"{g[key]['ppl']['ppl']:.2f}", f"{q[key]['ppl']['ppl']:.2f}",
                     f"{m[key]:.4f}", f"{ms[lat]:.2f}"]
         rows.append(row)
-    return ("tab:guide", "GenPPL (GPT-2 Large, Qwen3-0.6B), MMD^2 to held-out text, batch-one median ms",
+    return ("Late-update guidance vs multistep sampling", "GenPPL (GPT-2 Large, Qwen3-0.6B), MMD^2 to held-out text, batch-one median ms",
             ["Sampler", "NFE"] + [f"{ds} {c}" for ds in ["LM1B", "OWT"]
                                   for c in ["GPT-2", "Qwen3", "MMD2", "ms"]], rows)
 
@@ -501,7 +501,7 @@ COMPRESS_ROWS = [("Released FMLM", "teacher"), ("Contiguous split", "lm1b_tied2_
                  ("Four untied blocks", "lm1b_untied_K4")]
 
 
-def table_compress():
+def table_weight_sharing():
     fidelity = load("compress_eval/lm1b_c.json")["models"]
     genppl = {}
     for path in sorted(RESULTS.glob("genppl_audit/job_241420/rescore_*/summary.json")):
@@ -509,7 +509,7 @@ def table_compress():
             if "mean_of_seed_ppl" in rec:  # canonical protocol, mean over the three noise seeds
                 genppl[run] = rec["mean_of_seed_ppl"]["clean_strict_fp32"]
     dist, mmd = {}, {}
-    for path in sorted(RESULTS.glob("genppl_audit/table3_dist/group*_quality_*.json")):
+    for path in sorted(RESULTS.glob("genppl_audit/sharing_distribution/group*_quality_*.json")):
         rec = json.loads(path.read_text())
         for run, m in rec["models"].items():
             dist["teacher" if run == "native" else run] = m["distinct2"]
@@ -526,7 +526,7 @@ def table_compress():
                      f"{100 * np.mean(f['agree']):.1f}", f"{np.mean(f['kl']):.2f}",
                      f"{genppl[run]:.1f}", f"{mmd[run]:.3f}", f"{np.mean(f['entropy']):.2f}",
                      f"{dist[run]:.3f}"])
-    return ("tab:compress", "LM1B weight sharing: storage, fidelity to the release, sample statistics",
+    return ("Weight sharing at matched storage", "LM1B weight sharing: storage, fidelity to the release, sample statistics",
             ["Layout", "Params", "Calls", "Agree (%)", "KL", "GenPPL", "MMD2", "Entropy", "Dist-2"],
             rows)
 
@@ -538,11 +538,11 @@ def table_placement():
         key = f"p{p}_i{i}_s{s}"
         return f"{cells[key]['agree'][0]:.2f}" if key in cells else "--"
     rows = [[str(p)] + [cell(p, i, s) for i in (6, 7) for s in (0, 1)] for p in (6, 7, 9, 3)]
-    return ("tab:placement", f"Same-noise agreement (%); third seed p6/i6: {cell(6, 6, 2)}",
+    return ("Private-block position vs inherited weights", f"Same-noise agreement (%); third seed p6/i6: {cell(6, 6, 2)}",
             ["Position", "Block-6 w. s0", "Block-6 w. s1", "Block-7 w. s0", "Block-7 w. s1"], rows)
 
 
-def table_factorial():
+def table_mlp_factorial():
     lm = load("mlp_sharing/factorial_10000_summary.json")["cells"]
     owt = load("mlp_sharing/owt_identification_summary.json")["quality"]
 
@@ -556,11 +556,11 @@ def table_factorial():
              f"{100 * lm['slot7_source7']['agreement']:.2f}", "5",
              f"{o('owt_source4_slot5_seed0_3000', 'anchor5'):.2f}",
              f"{o('owt_quality_seed0_3000', 'anchor5'):.2f}"]]
-    return ("tab:factorial", "MLP-only sharing: agreement (%) by position (rows) and MLP source",
+    return ("MLP-only sharing factorial", "MLP-only sharing: agreement (%) by position (rows) and MLP source",
             ["Pos.", "LM1B MLP 6", "LM1B MLP 7", "Pos.", "OWT MLP 4", "OWT MLP 5"], rows)
 
 
-def table_strength():
+def table_guidance_strength():
     lm = load("late_refinement/ablation_b200_241129/LM1B_quality.json")
     owt = load("late_refinement/ablation_b200_241129/OWT_quality.json")["models"]
     rows = []
@@ -570,11 +570,11 @@ def table_strength():
         rows.append([alpha, f"{m['ppl']['ppl']:.2f}", f"{lm['real_lm1b_mmd']['models'][key]['mmd2']:.5f}",
                      f"{m['distinct2']:.3f}", f"{owt[key]['ppl']['ppl']:.2f}",
                      f"{owt[key]['distinct2']:.3f}"])
-    return ("tab:strength", "Guidance strength at d=9",
+    return ("Guidance strength", "Guidance strength at d=9",
             ["alpha", "LM1B GenPPL", "LM1B MMD2", "LM1B Dist-2", "OWT GenPPL", "OWT Dist-2"], rows)
 
 
-def table_controls():
+def table_late_update_controls():
     pilot = load("late_refinement/pilot_62300_quality_cpu.json")["models"]
     middle = load("late_refinement/middle_62300_quality_bf16.json")["models"]
     depth9 = load("late_refinement/depth9_62300_quality_cpu.json")["models"]["depth9"]
@@ -594,7 +594,7 @@ def table_controls():
                            ("Shift 9-12 update between positions", pilot, "shuffled_plus"),
                            ("Reverse 9-12 update", pilot, "late_minus")]:
         rows.append([name, f"{src[key]['ppl']['ppl']:.2f}", ratio(src[key])])
-    return ("tab:controls_app", "Late-update controls on LM1B (GenPPL; ratio to native [95%])",
+    return ("Late-update controls", "Late-update controls on LM1B (GenPPL; ratio to native [95%])",
             ["Decoding rule", "GenPPL", "Ratio"], rows)
 
 
@@ -615,7 +615,7 @@ STAGE_A_ROWS = [("Commitment cohort", "commitment cohort (block b -> depth b+1)"
                 ("Depth: closer to middle", "depth heuristic: closer to middle")]
 
 
-def table_stagea():
+def table_block_selection():
     data = load("stage_a/stage_a_summary.json")
     rows = []
     for name, prefix in STAGE_A_ROWS:
@@ -627,11 +627,11 @@ def table_stagea():
             a = crit[key]["agree"]
             row += [f"{a['spearman']:+.2f}", f"{a['selected_block']} ({a['selected_rank']})"]
         rows.append(row)
-    return ("tab:stagea", "Stage-A criteria: Spearman rho with block utility; picked block (utility rank)",
+    return ("Block-selection criteria", "Stage-A criteria: Spearman rho with block utility; picked block (utility rank)",
             ["Criterion", "LM1B rho", "LM1B pick", "OWT rho", "OWT pick"], rows)
 
 
-def table_compsweep():
+def table_guidance_compressed():
     base = "guidance_followups/job_242018"
     sweeps = {}
     for name in ["release", "sbs", "alt"]:
@@ -651,14 +651,14 @@ def table_compsweep():
     for d in range(12):
         rows.append([str(d)] + [ratio(n, d, k) for n in ["release", "sbs", "alt"] for k in ["raw", "rms"]]
                     + dist("sbs", f"d{d}_raw") + dist("alt", f"d{d}_raw"))
-    return ("tab:compsweep", "GenPPL ratio to native by reference depth (raw, equal budget); "
+    return ("Guidance on compressed students", "GenPPL ratio to native by reference depth (raw, equal budget); "
             "private and alternating raw-update dMMD^2 and distinct-2",
             ["d", "Release raw", "Release rms", "Private raw", "Private rms", "Alt raw", "Alt rms",
              "Private dMMD2", "Private Dist-2", "Alt dMMD2", "Alt Dist-2"], rows)
 
 
-def table_timeconfirm():
-    data = {ds: load(f"referee_development/{ds}_fresh128_cpu_confirmation.json")
+def table_teacher_time():
+    data = {ds: load(f"fresh_trajectories/{ds}_fresh128_cpu_confirmation.json")
             for ds in ["LM1B", "OWT"]}
     rows = []
     for name, get in [("Monotone - fixed query", lambda d: d["absolute_forward_minus_fixed"]),
@@ -669,16 +669,17 @@ def table_timeconfirm():
                       ("  Difference", lambda d: d["word"]["paired_minus_other"]),
                       ("  + visit-count match", lambda d: d["word_and_counts"]["paired_minus_other"])]:
         rows.append([name] + [pp(get(data[ds]), digits=3) for ds in ["LM1B", "OWT"]])
-    return ("tab:timeconfirm", "Frozen teacher-time confirmation on fresh inputs (pp [95%])",
+    return ("Teacher-time confirmation on fresh inputs", "Frozen teacher-time confirmation on fresh inputs (pp [95%])",
             ["Statistic", "LM1B", "OWT"], rows)
 
 
-TABLES = [table_clock, table_guide, table_compress, table_placement, table_factorial,
-          table_strength, table_controls, table_stagea, table_compsweep, table_timeconfirm]
+TABLES = [table_solver_query, table_guidance, table_weight_sharing, table_placement,
+          table_mlp_factorial, table_guidance_strength, table_late_update_controls,
+          table_block_selection, table_guidance_compressed, table_teacher_time]
 
 
-def markdown(label, caption, header, rows):
-    lines = [f"### {label}", "", caption, "", "| " + " | ".join(header) + " |",
+def markdown(title, caption, header, rows):
+    lines = [f"### {title}", "", caption, "", "| " + " | ".join(header) + " |",
              "|" + "---|" * len(header)]
     lines += ["| " + " | ".join(row) + " |" for row in rows]
     return "\n".join(lines) + "\n"

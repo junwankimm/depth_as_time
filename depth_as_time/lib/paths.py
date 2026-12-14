@@ -9,7 +9,7 @@ code depends on a particular cluster layout:
     FLM_DATA_DIR  held-out text used for MMD references (LM1B test parquet, OWT
                   validation shard). Default: <repo>/data
     FLM_OUT_DIR   where experiments read and write results.
-                  Default: depth_as_time/results (the archived paper results)
+                  Default: depth_as_time/results (the archived results)
 """
 
 import os

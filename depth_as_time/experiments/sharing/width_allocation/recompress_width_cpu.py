@@ -1,10 +1,10 @@
-"""Channel selection with local refitting for one MLP (App. "MLP channel selection").
+"""Channel selection with local refitting for one MLP (importance-ranked channels plus ridge refit).
 
 `fit` keeps the `width` post-GELU channels with the largest importance
 E[a_j^2] * ||W_down[:, j]||^2 and corrects the kept down-projection columns by a
 ridge regression (ridge = 1e-3 x mean Gram diagonal) of the discarded contribution
 on the centered kept activations; the output bias absorbs the mean residual.
-Used by commitment_width_sweep.py for the width allocation of Fig. 4c.
+Used by commitment_width_sweep.py for the 12-position width allocation.
 """
 import torch
 

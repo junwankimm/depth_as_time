@@ -28,7 +28,7 @@ def sources(ds):
     old=json.loads((early/'args.json').read_text())
     assert old['student']=='FMLM-B-'+ds
     yield 'discovery',old['seed'],early/'stats.npz','s_tokens',1
-    held=ROOT/'referee_development'/('LM1B_fresh128_cpu_61453.npz' if ds=='LM1B' else 'OWT_fresh128_cpu_assembled.npz')
+    held=ROOT/'fresh_trajectories'/('LM1B_fresh128_cpu_61453.npz' if ds=='LM1B' else 'OWT_fresh128_cpu_assembled.npz')
     replay_meta=json.loads((held.parent/f'{ds}_fresh128_cpu_metadata.json').read_text())
     assert replay_meta['seed']==61453
     yield 'cpu_trace',61453,held,'s_tokens',1

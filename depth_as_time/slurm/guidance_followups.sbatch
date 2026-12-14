@@ -1,5 +1,8 @@
 #!/usr/bin/env bash
-# models, Table 2 MMD contrast SEs, qualitative paired samples.
+# Follow-ups to the late-update guidance comparison: reference-depth sweeps on the release and on
+# the compressed students (private block 6, training seeds 0-2; alternating), paired MMD^2
+# contrast SEs for the guided vs multistep comparison, and qualitative paired samples.
+#   sbatch depth_as_time/slurm/guidance_followups.sbatch <guidance_depth job dir> <owt_distribution job dir>
 #   GPU0 release sweep          GPU1 private (seed 0) sweep
 #   GPU2 private s1 sweep + MMD SE + qualitative   GPU3 alternating + private s2
 #SBATCH --job-name=guidance-followups
@@ -60,8 +63,8 @@ case $rank in
           --out "$root/lm1b_confirm_rescore.json"
        F="python -m depth_as_time.experiments.guidance.guidance_followups"
        $F mmd-se --reference depth_as_time/results/lm1b_reference \
-          --features "$root/lm1b_confirm_features.npz" --out "$root/table2_mmd_se_LM1B.json"
-       $F mmd-se --reference "$O/reference" --features "$O/eval_features.npz" --out "$root/table2_mmd_se_OWT.json"
+          --features "$root/lm1b_confirm_features.npz" --out "$root/guidance_mmd_se_LM1B.json"
+       $F mmd-se --reference "$O/reference" --features "$O/eval_features.npz" --out "$root/guidance_mmd_se_OWT.json"
        $F qualitative --out "${FLM_OUT_DIR}/qualitative" \
           --lm1b-tokens "$J/confirm/tokens.npz" --lm1b-quality "$J/confirm_gpt2.json" \
           --owt-tokens "$O/eval/tokens.npz" --owt-quality "$O/eval_gpt2.json"

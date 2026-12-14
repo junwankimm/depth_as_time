@@ -1,7 +1,7 @@
-"""Follow-ups for the guidance table (review 2, 2026-12-01).
+"""Follow-ups for the late-update guidance comparison.
 
 mmd-se:      fixed-reference paired jackknife SE (and normal 95% interval) of
-             MMD^2 contrasts between Table 2 arms, from saved GPT-2 Large
+             MMD^2 contrasts between the guidance arms, from saved GPT-2 Large
              features. Contrasts: every arm vs native, guided vs 2-step, guided
              vs 4-step.
 qualitative: paired native vs guided (d=9, alpha=.2) samples on the same noise.

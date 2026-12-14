@@ -77,7 +77,7 @@ def collect():
     g = torch.Generator().manual_seed(61453)
     cond = task_condition(backbone)
     store = {key: [] for key in nets}
-    archive = RESULTS / "referee_development/LM1B_fresh128_cpu_61453.npz"
+    archive = RESULTS / "fresh_trajectories/LM1B_fresh128_cpu_61453.npz"
     with np.load(archive) as f:
         native = f["s_tokens"]
         targets = f["t_tokens"]

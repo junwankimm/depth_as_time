@@ -15,7 +15,7 @@ def collect(ds):
     archive = (
         "LM1B_fresh128_cpu_61453" if ds == "LM1B" else "OWT_fresh128_cpu_assembled"
     )
-    with np.load(RESULTS / "referee_development" / (archive + ".npz")) as f:
+    with np.load(RESULTS / "fresh_trajectories" / (archive + ".npz")) as f:
         s = f["s_tokens"]
         y = f["t_tokens"][:, -1]
     rng = torch.Generator().manual_seed(61453)

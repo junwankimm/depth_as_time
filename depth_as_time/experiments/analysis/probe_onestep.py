@@ -3,17 +3,17 @@
 For each noise z ~ N(0, I) in R^{L x V}:
   * Student (FMLM, one NFE with (tau_s, tau_t) = (0, 1)): decode every depth
     i = 0..12 with the model's own head -> delta^i (a per-token distribution;
-    the one-step flow map output is X_{0,1}(z) = delta_{0,1}(z), Eq. 19).
+    the one-step flow map output is X_{0,1}(z) = delta_{0,1}(z), FLM Eq. 19).
   * Teacher (FLM, K Euler steps from the SAME z): record the denoiser output
     D^k = D_{t_k}(x_{t_k}) (the "x1-prediction" along sampling time) and the
     state x_{t_k} itself.
   * Teacher per-NFE depth lens at a few sampling times (nested depth-as-time).
   * Readout controls: trained ridge probe (fit on the final layer only) and a
-    random probe (Appendix B.1 of the depth-as-time paper).
-  * Gram statistics for the depthwise mixing fit (Eq. 5 / Appendix B.2).
+    random probe (the readout controls of Asiimwe et al., arXiv:2610.03626).
+  * Gram statistics for the depthwise mixing fit (Asiimwe et al., Eq. 5).
 
-All per-sample statistics are saved to an .npz file; `analyze.py` turns them
-into figures and the report tables.
+All per-sample statistics are saved to stats.npz; depth_as_time/reproduce.py turns
+them into the endpoint-distance and head-control figures.
 """
 
 import argparse
@@ -86,7 +86,7 @@ def gram_stats(target, feats):
 
     Returns (G, r, yy, base) with G (B,F,F), r (B,F), yy (B,), where the sums
     run over all positions and vocabulary entries; `base` = ||target - feats_0||^2
-    (the "predict the final output" baseline of Appendix B.2).
+    (the "predict the final output" baseline).
     """
     Fn = len(feats)
     G = torch.stack([torch.stack([(feats[a] * feats[b]).sum((-1, -2))
@@ -220,7 +220,7 @@ def main():
             S['s_nll_final'][sl, i] = nll_of(lp, y_s).cpu().numpy()
             s_tokens[sl, i] = s_tok[i].cpu().numpy()
 
-        # ---------------- readout controls (Appendix B.1) ---------------
+        # ---------------- readout controls: ridge and random heads ---------------
         ln = [F.layer_norm(h.float(), [h.shape[-1]]) for h in hs]
         if ridge is None:
             X = torch.cat([ln[-1].reshape(-1, ln[-1].shape[-1]),

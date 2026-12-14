@@ -1,5 +1,6 @@
 #!/usr/bin/env bash
-# GenPPL protocol audit (Table 4 regeneration + protocol decomposition) and Stage A
+# GenPPL protocol audit (regenerate the weight-sharing student samples, decompose legacy vs
+# canonical GenPPL) and Stage-A per-block statistics
 #   GPU0-2  genppl_protocol_rescore.py on disjoint model subsets
 #   GPU3    stage_a_block_stats.py (LM1B and OWT)
 #SBATCH --job-name=genppl-stageA

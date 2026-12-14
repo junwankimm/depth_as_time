@@ -1,12 +1,12 @@
 # Only the archived summaries in results/ are versioned. Raw arrays are ignored except
-# for the inputs that make_paper.py and the CPU analysis scripts read.
+# for the inputs that reproduce.py and the CPU analysis scripts read.
 results/**/*.npz
 !results/onestep/stats.npz
 !results/owt/onestep/stats.npz
 !results/multistep/stats.npz
 !results/owt/multistep/stats.npz
-!results/referee_development/LM1B_fresh128_cpu_61453.npz
-!results/referee_development/OWT_fresh128_cpu_assembled.npz
+!results/fresh_trajectories/LM1B_fresh128_cpu_61453.npz
+!results/fresh_trajectories/OWT_fresh128_cpu_assembled.npz
 !results/commitment_policy/width_sweep/LM1B.npz
 !results/commitment_policy/width_sweep/OWT.npz
 !results/lm1b_reference/reference_features.npz

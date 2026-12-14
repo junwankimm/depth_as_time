@@ -37,7 +37,7 @@ STUDENTS = {
     "sbs": RESULTS / "compress/lm1b_tied_struct_K12_g2b6",
     "alt": RESULTS / "compress/lm1b_tied2_alt_K12",
 }
-# guide() arm -> stored suffix. late_plus is the paper's alpha=.2 rule;
+# guide() arm -> stored suffix. late_plus is the fixed alpha=.2 guidance rule;
 # token_matched_equal_budget is its per-token scale-matched anchor variant.
 ARMS = {"native": "native", "late_plus": "a0.2", "token_matched_equal_budget": "scale"}
 ANCHORS = (5, 7, 9, 10, 11)

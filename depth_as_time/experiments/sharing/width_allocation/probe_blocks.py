@@ -1,7 +1,7 @@
-"""Training-free diagnostics for tying FMLM blocks (before depth-as-time Sec. 5).
+"""Training-free diagnostics for tying FMLM blocks (run before choosing a sharing layout).
 
 For the one-step query (tau_s, tau_t) = (0, 1):
-  * residual-stream norm ||h_i|| per token across depth (the paper normalizes the
+  * residual-stream norm ||h_i|| per token across depth (compress.py normalizes the
     hidden-state loss because norms grow with depth);
   * norm and cosine similarity of consecutive residual updates
     Delta_i = h_i - h_{i-1};

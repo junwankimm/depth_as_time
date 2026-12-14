@@ -39,20 +39,20 @@ All results use the released FLM-B / FMLM-B checkpoints for LM1B and OpenWebText
 ```
 .                          upstream FLM code (unchanged): models/, configs/, algo.py, main.py, ...
 depth_as_time/
-  make_paper.py            regenerates every paper figure (PDF) and table (Markdown) from results/
+  reproduce.py             regenerates all result figures (PDF) and tables (Markdown) from results/
   lib/                     shared helpers: paths, logit lens, CPU model loader, GenPPL, MMD
   experiments/
-    analysis/              Sec. 3-4: endpoint distance, readout strip, commitment, teacher time
-    guidance/              Sec. 4.3: late-update guidance, sample scoring, OWT distribution
-    sharing/full_block/    Sec. 5: full-block weight sharing and the placement factorial
-    sharing/width_allocation/  Sec. 5: commitment-slot selection, width sweep, Stage-A criteria
-    sharing/mlp_only/      App.: MLP-only sharing factorial and native-attention variants
-  slurm/                   launchers for every GPU experiment in the paper (see below)
-  results/                 archived summaries behind the paper's numbers (33 MB)
+    analysis/              readout trajectories, commitment cohorts, solver-time alignment
+    guidance/              late-update guidance, sample scoring, OWT distribution
+    sharing/full_block/    full-block weight sharing and the placement factorial
+    sharing/width_allocation/  commitment-slot selection, width allocation, block-selection criteria
+    sharing/mlp_only/      MLP-only sharing factorial and native-attention variants
+  slurm/                   launchers for every GPU experiment (see below)
+  results/                 archived result summaries (33 MB)
 ```
 
-[`depth_as_time/README.md`](depth_as_time/README.md) maps every paper figure, table and
-inline number to its script and result file.
+[`depth_as_time/README.md`](depth_as_time/README.md) maps every experiment to its scripts,
+launchers and archived result files.
 
 ## Setup
 
@@ -64,7 +64,7 @@ pip install flash-attn==2.8.3 --no-build-isolation   # match your torch/CUDA ver
 pip install matplotlib scikit-learn pyarrow safetensors mauve-text
 ```
 
-`depth_as_time/make_paper.py` and the summary scripts need only NumPy, SciPy and
+`depth_as_time/reproduce.py` and the summary scripts need only NumPy, SciPy and
 matplotlib (no GPU, no torch).
 
 ### Checkpoints
@@ -110,19 +110,23 @@ When Python scripts run outside Slurm with `FLM_OUT_DIR` unset, they write into
 `depth_as_time/results`, next to the archived files. Set `FLM_OUT_DIR` to keep fresh runs
 separate.
 
-## Reproducing the paper
+## Reproducing the results
 
 Run every command from the repository root.
 
 ### Figures and tables from the archived results (CPU, < 1 min)
 
 ```bash
-python -m depth_as_time.make_paper            # -> outputs/paper/figures/*.pdf, outputs/paper/tables.md
-python -m depth_as_time.make_paper --only tables
+python -m depth_as_time.reproduce               # -> outputs/figures/*.pdf, outputs/tables.md
+python -m depth_as_time.reproduce --only tables
 ```
 
-This rebuilds all six figures and the ten tables (clock, guide, compress, placement,
-factorial, strength, controls_app, stagea, compsweep, timeconfirm) and prints the tables.
+Figures: `endpoint_distance`, `readout_trajectories`, `sample_and_head_controls`,
+`logit_scale_matched_nll`, `guidance_depth`, `commitment_weight_sharing`. Tables: solver-query
+retrieval, teacher-time confirmation on fresh inputs, late-update guidance vs multistep
+sampling, guidance strength, late-update controls, guidance on compressed students, weight
+sharing at matched storage, private-block position vs inherited weights, block-selection
+criteria, and the MLP-only sharing factorial.
 
 ### Re-running the experiments
 
@@ -132,7 +136,8 @@ through `SBATCH_ACCOUNT`. Headers request `beta_test` (`--qos=test`, ≤ 2 h) or
 (`--qos=standard`) partitions; override them with `-p`/`--qos` on other clusters.
 `slurm/run.sbatch COMMAND...` runs a single command on one GPU.
 
-**Sec. 3-4, readout analysis** (one GPU each, < 1 h; `run.sbatch`):
+**Readout trajectories** (endpoint distance, entropy and clean-token NLL across depth, head
+controls; one GPU each, < 1 h):
 
 ```bash
 R=depth_as_time/slurm/run.sbatch; A=depth_as_time.experiments.analysis
@@ -145,37 +150,43 @@ sbatch $R python -m $A.probe_multistep --student FMLM-B-OWT --n_samples 64 --bat
 sbatch $R python -m $A.probe_controls
 sbatch $R python -m $A.probe_controls --student FMLM-B-OWT --teacher FLM-B-OWT --fit_batches 8 --eval_batches 8 \
     --batch_size 4 --out $FLM_OUT_DIR/owt/controls
+sbatch depth_as_time/slurm/late_readout_ablation.sbatch scale    # per-token logit-scale matching (4 GPUs)
+```
+
+**Commitment cohorts** (depth at which each token settles):
+
+```bash
 sbatch $R python -m $A.probe_commit --n_samples 256 --batch_size 16
 sbatch $R python -m $A.probe_commit --student FMLM-B-OWT --teacher FLM-B-OWT --n_samples 64 --batch_size 4 \
     --out $FLM_OUT_DIR/commit/owt
+python -m $A.collect_fresh_trajectories LM1B            # fresh-input trajectories (CPU, seed 61453)
+python -m $A.collect_fresh_trajectories OWT             # optionally sharded: --first/--last, then --combine-shards
 ```
 
-**Teacher time and solver queries** (CPU, uses the checkpoints; Tables clock and timeconfirm):
+**Solver-time alignment** (teacher-time maps, lexical controls, solver-query retrieval; CPU,
+uses the checkpoints and the fresh trajectories above):
 
 ```bash
-A=depth_as_time.experiments.analysis
-python -m $A.collect_fresh_trajectories LM1B            # fresh-input trajectories (seed 61453)
-python -m $A.collect_fresh_trajectories OWT             # optionally sharded: --first/--last, then --combine-shards
 python -m $A.teacher_time_maps && python -m $A.teacher_time_lexical
-python -m $A.teacher_time_confirm --backend cpu         # Table timeconfirm
+python -m $A.teacher_time_confirm --backend cpu         # frozen confirmation on fresh inputs
 python -m $A.teacher_lock_time                          # needs commit/{lm1b,owt}/stats.npz from probe_commit
 python -m $A.solver_query_votes LM1B && python -m $A.solver_query_votes OWT
-python -m $A.solver_query_table                         # Table clock
+python -m $A.solver_query_table                         # fixed vs query-specific readout coverage
 ```
 
-**Sec. 4.3, late-update guidance** (4 GPUs each):
+**Late-update guidance** (4 GPUs each):
 
 ```bash
 S=depth_as_time/slurm
-sbatch $S/guidance_depth.sbatch                                  # Fig. guidance_depth, Table guide (LM1B), latency
-sbatch $S/owt_distribution.sbatch $FLM_OUT_DIR/guidance_depth/job_<id>     # Table guide (OWT)
+sbatch $S/guidance_depth.sbatch                                  # reference-depth sweep, LM1B comparison, latency
+sbatch $S/owt_distribution.sbatch $FLM_OUT_DIR/guidance_depth/job_<id>     # OWT comparison vs held-out text
 sbatch $S/guidance_followups.sbatch $FLM_OUT_DIR/guidance_depth/job_<id> \
-       $FLM_OUT_DIR/owt_distribution/job_<id>                    # Table compsweep, MMD SEs, qualitative samples
-sbatch $S/late_readout_ablation.sbatch                           # Table strength
-sbatch $S/late_readout_ablation.sbatch scale                     # Fig. matched_short_nll
+       $FLM_OUT_DIR/owt_distribution/job_<id>                    # compressed students, MMD SEs, qualitative samples
+sbatch $S/late_readout_ablation.sbatch                           # guidance strength
 ```
 
-The late-update controls of Table controls_app run on CPU (192 LM1B inputs, seed 62300):
+The late-update controls (early exit, other update windows, shifted and reversed updates) run
+on CPU with 192 LM1B inputs (seed 62300):
 
 ```bash
 G=depth_as_time.experiments.guidance
@@ -186,24 +197,25 @@ python -m $G.score_samples --tokens $FLM_OUT_DIR/late_refinement/pilot_62300_tok
 python -m $G.score_samples --precision bfloat16 --tokens $FLM_OUT_DIR/late_refinement/middle_62300_tokens.npz \
     --out $FLM_OUT_DIR/late_refinement/middle_62300_quality_bf16.json
 python -m $G.score_samples --tokens depth_as_time/results/late_refinement/depth9_62300_tokens.npz \
-    --out $FLM_OUT_DIR/late_refinement/depth9_62300_quality_cpu.json        # early-exit row (archived tokens)
+    --out $FLM_OUT_DIR/late_refinement/depth9_62300_quality_cpu.json        # early exit (archived tokens)
 ```
 
-**Sec. 5, full-block weight sharing** (Tables compress and placement, Fig. sharing_strip a-b):
+**Commitment-guided weight sharing**, full-block layouts at matched storage and the placement
+factorial:
 
 ```bash
 S=depth_as_time/slurm
 sbatch $S/train_full_block.sbatch 0 && sbatch $S/train_full_block.sbatch 1   # 8 students, 150k updates, 4 GPUs x <= 6 h each
 sbatch $S/eval_full_block.sbatch                    # agreement/KL/entropy -> compress_eval/lm1b_{c,seeds}.json
 sbatch $S/late_readout_ablation.sbatch              # (if not run above) its LM1B_tokens.npz feeds the next step
-sbatch $S/genppl_stage_a.sbatch $FLM_OUT_DIR/late_refinement/ablation_b200_<id>/LM1B_tokens.npz   # canonical GenPPL + Stage-A stats
-sbatch $S/table3_dist.sbatch $FLM_OUT_DIR/genppl_audit/job_<id>   # groups the rescored tokens; MMD, distinct-2
+sbatch $S/genppl_stage_a.sbatch $FLM_OUT_DIR/late_refinement/ablation_b200_<id>/LM1B_tokens.npz   # canonical GenPPL + per-block stats
+sbatch $S/sharing_distribution.sbatch $FLM_OUT_DIR/genppl_audit/job_<id>   # groups the rescored tokens; MMD, distinct-2
 sbatch $S/placement_factorial.sbatch 0 && sbatch $S/placement_factorial.sbatch 1   # resubmit until done
 sbatch $S/placement_factorial_eval.sbatch
-sbatch $S/run.sbatch python -m depth_as_time.experiments.sharing.full_block.tied_block_depth   # Fig. sharing_strip (a, b)
+sbatch $S/run.sbatch python -m depth_as_time.experiments.sharing.full_block.tied_block_depth   # stability and own commitments
 ```
 
-**Sec. 5, width allocation and Stage A** (Fig. sharing_strip c, Table stagea; CPU):
+Width allocation and block-selection criteria (CPU unless noted):
 
 ```bash
 W=depth_as_time.experiments.sharing.width_allocation
@@ -217,7 +229,7 @@ sbatch depth_as_time/slurm/run.sbatch python -m $W.probe_donor_damage --out $FLM
 python -m $W.stage_a_analysis --block-stats $FLM_OUT_DIR/genppl_audit/job_<id>/stage_a/stage_a_block_stats.json --skip-stability
 ```
 
-**Appendix, MLP-only sharing** (Table factorial and the native-attention comparison):
+**MLP-only sharing** (MLP source x position factorial and the native-attention comparison):
 
 ```bash
 sbatch depth_as_time/slurm/mlp_factorial.sbatch lm1b      # 4 GPUs, <= 12 h; resumable

@@ -1,4 +1,4 @@
-"""Make the paired qualitative samples readable for the paper appendix.
+"""Render a readable LaTeX subset of the paired native vs guided qualitative samples.
 
 Input: results/qualitative/{LM1B,OWT}_samples.tex (written by the qualitative job) and
 results/qualitative/samples.json (selection tags). Output: one LaTeX file with a subset of pairs.

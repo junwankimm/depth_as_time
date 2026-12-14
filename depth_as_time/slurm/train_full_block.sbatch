@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Train the full-block sharing students of Table "compress" (Sec. 5.1): 150k updates each,
+# Train the full-block weight-sharing students (layouts at matched storage): 150k updates each,
 # one run per GPU. Run names match results/compress_eval/*.json.
 #   group 0: one block shared (tied1), alternating (tied2_alt), contiguous split (tied2_split),
 #            private block 6 (tied_struct _g2b6, training seed 0)

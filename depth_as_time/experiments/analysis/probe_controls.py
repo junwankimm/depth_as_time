@@ -4,7 +4,7 @@
     from LayerNorm(h_i) to the model's final logits on held-in noise and
     evaluated on held-out noise. If the W_out readout's mid-depth "marginal
     plateau" is only a basis mismatch between h_i and W_out, the tuned lens
-    will not show it. (The depth-as-time paper's trained probe is fit on the
+    will not show it. (The trained probe of Asiimwe et al. is fit on the
     final layer only; that one is ~identical to W_out here because the head is
     an affine map of LayerNorm(h) for fixed conditioning.)
 (b) Noise seeding: for the linear interpolant x_t = (1-t) z + t e_y, the

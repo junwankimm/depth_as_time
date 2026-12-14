@@ -1,6 +1,6 @@
 """Stage A: compare block-importance criteria with the 12-position width-allocation utility.
 
-Utility (Fig. 6 of the paper): for each block b, the held-out mean gain in native-token
+Utility: for each block b, the held-out mean gain in native-token
 agreement (pp) and the reduction in endpoint KL obtained by giving block b width 768 while
 every other MLP keeps width 512 (results/commitment_policy/width_sweep, confirmation split).
 Criteria come only from the uncompressed released FMLM (cached archives, plus the per-block

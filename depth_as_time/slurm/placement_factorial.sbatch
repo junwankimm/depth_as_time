@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Two stored blocks, 12 calls, depth clock, 150k updates, as in Table 3 (compress.py tied_struct).
+# Two stored blocks, 12 calls, depth clock, 150k updates, as in train_full_block.sbatch (compress.py tied_struct).
 # The shared block always starts from teacher block 0 and the training stream is seed 0 unless noted,
 # so runs differ only in the private block's position p and its initialization i.
 # The existing run lm1b_tied_struct_K12_g2b6 (p6, init [0,6] from the auto search; seeds 0/1/2) is the

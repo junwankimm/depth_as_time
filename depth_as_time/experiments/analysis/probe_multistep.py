@@ -1,6 +1,6 @@
 """Depth-as-time probe for FMLM queries with a noisy endpoint (t < 1).
 
-Depth-as-time (Sec. 4.2) reports that interval-conditioned flow maps
+Asiimwe et al. (arXiv:2610.03626) report that interval-conditioned flow maps
 (MeanFlow, Shortcut) "denoise, then renoise" across depth when the requested
 endpoint is noisy. FMLM is interval-conditioned on (tau_s, tau_t) and outputs
 the two-time denoiser delta_{s,t}, from which

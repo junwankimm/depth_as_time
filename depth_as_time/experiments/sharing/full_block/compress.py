@@ -1,4 +1,4 @@
-"""Make depth as time explicit for FMLM (depth-as-time paper, Sec. 5 / App. C).
+"""Full-block weight sharing for FMLM: a few shared blocks applied with an internal depth clock.
 
 Replace the L layer-specific blocks of a one-step FMLM teacher with n in {1, 2}
 unique blocks applied K times. Each application k gets an internal clock
@@ -7,15 +7,15 @@ conditioning (tau_s, tau_t) = (0, 1) before the AdaLN of the shared block.
 The input embedding, task-time embedders and output head are copied from the
 teacher and frozen; only the shared block(s) and the clock embedders train.
 
-Objective (paper Eq. 7, with the image-space anchor replaced by its
+Objective (Asiimwe et al., arXiv:2610.03626, Eq. 7, with the image-space anchor replaced by its
 simplex counterpart):
     L = 1/K sum_k ||h_k - H_{k s}||^2 / ||H_{k s}||^2  +  lambda KL(delta_T || delta_S)
 with stride s = L/K. Training is data-free: inputs are z ~ N(0, I) only.
 
 Variants (--variant):
   tied1        one shared block, with clock
-  tied1_noclock  one shared block, no clock (App. C.4 ablation)
-  tied2_alt    two blocks alternating, with clock (paper's two-block model)
+  tied1_noclock  one shared block, no clock (ablation of the clock)
+  tied2_alt    two blocks alternating, with clock (the alternating two-block layout)
   tied2_split  two blocks, block A for the first `split` applications and block B
                after (FMLM's readout changes regime at depth 7), with clock
   untied       control: K distinct blocks, each applied once (no sharing, no clock);
@@ -182,7 +182,7 @@ class TiedFMLM(nn.Module):
 
 
 def distill_loss(student, teacher, z, stride, lam, blocks=None):
-    """Paper Eq. 7: normalized hidden-state matching + endpoint KL. Returns (loss, lh, le)."""
+    """Normalized hidden-state matching + endpoint KL. Returns (loss, lh, le)."""
     B = z.shape[0]
     with torch.no_grad():
         Hs, c = lens.hidden_states(teacher, z, 0.0, 1.0)

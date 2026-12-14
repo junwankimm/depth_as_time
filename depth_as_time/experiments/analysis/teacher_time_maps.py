@@ -7,7 +7,7 @@ import numpy as np
 
 from depth_as_time.lib.paths import RESULTS
 
-OUT=RESULTS/'referee_development'
+OUT=RESULTS/'fresh_trajectories'
 
 
 def interval(x):

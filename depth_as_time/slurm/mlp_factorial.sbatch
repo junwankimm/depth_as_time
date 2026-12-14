@@ -1,11 +1,11 @@
 #!/usr/bin/env bash
-# MLP-only sharing factorial (Table "factorial"; component_share.py + eval_component_share.py).
+# MLP-only sharing factorial: MLP source x position (component_share.py + eval_component_share.py).
 # Usage: sbatch depth_as_time/slurm/mlp_factorial.sbatch lm1b|owt
 # lm1b: own-anchor run (slots 6/7) and the two anchor transplants, 10k updates each, evaluated
 #       with seed 20261111, then summarized into $FLM_OUT_DIR/mlp_factorial/lm1b/factorial_10000_summary.json.
 # owt:  own-anchor run (slots 3/4/5, donor 3) evaluated at 3k and 10k, the two transplants and the
 #       equal-init control at 3k, evaluated with seed 20261117, then summarized.
-# Each chain reproduces the staged schedule of the paper runs (train, evaluate, resume).
+# Each chain reproduces the staged schedule of the original runs (train, evaluate, resume).
 # Resumable: resubmit with the same dataset; stages whose output JSON exists are skipped and
 # interrupted runs continue from last.pt (component_share restores the data generator state).
 #SBATCH --job-name=mlp-factorial

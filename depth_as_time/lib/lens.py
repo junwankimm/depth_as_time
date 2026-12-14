@@ -10,7 +10,7 @@ Here W_out is `DDiTFinalLayer` (LayerNorm + AdaLN modulation + linear),
 followed by the same tanh soft-cap + log-softmax that FLMBase applies, so
 the readout at i = L is exactly the model output.
 
-Time convention (FLM paper, arXiv:2602.16813): t = 0 is noise, t = 1 is data,
+Time convention (FLM, Lee et al., arXiv:2602.16813): t = 0 is noise, t = 1 is data,
 x_t = (1 - t) z + t onehot(y). The networks are conditioned on the
 reparameterized time tau(t) (decoding-error-rate schedule, Eq. 25).
 """

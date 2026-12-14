@@ -1,6 +1,6 @@
-"""Full evaluation of the weight-tied FMLM students (compress.py) under the FLM paper's
-protocol: 1,024 one-step samples per seed, GPT-2 Large Gen. PPL and per-sample unigram
-entropy (paper Sec. 6, "Evaluation"), plus token agreement and KL with the teacher from
+"""Full evaluation of the weight-tied FMLM students (compress.py) under the FLM evaluation
+protocol (Lee et al., arXiv:2602.16813): 1,024 one-step samples per seed, GPT-2 Large Gen. PPL
+and per-sample unigram entropy, plus token agreement and KL with the teacher from
 the same noise. Several seeds give a spread; the teacher is evaluated on the same noise.
 
 Each student is rebuilt from its eval.json (variant, K, groups, warm-start blocks) and
@@ -31,7 +31,7 @@ def parse_args():
                    help='compress.py run directories or globs; each run is evaluated independently')
     p.add_argument('--tokenizer', default='google-bert/bert-base-uncased')
     p.add_argument('--ppl_model', default='openai-community/gpt2-large')
-    p.add_argument('--n_samples', type=int, default=1024, help='per seed (paper: 1,024)')
+    p.add_argument('--n_samples', type=int, default=1024, help='samples per seed')
     p.add_argument('--seeds', default='1,2,3')
     p.add_argument('--batch_size', type=int, default=64)
     p.add_argument('--out', default=str(RESULTS / 'compress_eval/lm1b.json'))

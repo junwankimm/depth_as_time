@@ -177,7 +177,7 @@ def main(ds, draw_quality=False):
         with use_slot(narrow, i, m):
             assert sum(p.numel() for p in narrow.parameters()) == uniform_count + extra
     archive = "LM1B_fresh128_cpu_61453" if ds == "LM1B" else "OWT_fresh128_cpu_assembled"
-    with np.load(RESULTS / "referee_development" / (archive + ".npz")) as f:
+    with np.load(RESULTS / "fresh_trajectories" / (archive + ".npz")) as f:
         ref, solver = f["s_tokens"][:, -1], f["t_tokens"][:, -1]
         rng = torch.Generator().manual_seed(int(f["seed"]))
     folder = ROOT / "width_sweep"

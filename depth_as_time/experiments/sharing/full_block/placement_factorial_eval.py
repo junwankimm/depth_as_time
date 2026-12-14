@@ -1,4 +1,4 @@
-"""Per-sequence fidelity of the full-block placement factorial (ACL review round 2, 2026-12-03).
+"""Per-sequence fidelity of the full-block placement factorial.
 
 Two stored blocks, 12 calls (compress.py tied_struct). The private block sits at position p and starts
 from teacher block i; the shared block always starts from block 0. Evaluation follows eval_compress.py
@@ -9,13 +9,13 @@ between layouts can be bootstrapped over paired sequences.
   python placement_factorial_eval.py measure RUN_DIR [RUN_DIR ...]   # GPU; writes <run>/placement_eval.npz
   python placement_factorial_eval.py summarize                         # CPU; writes the JSON summary
 
-Fresh review 1 (2026-12-04) additions, same protocol:
+Additional analyses, same protocol:
   PF_DATASET=OWT ... measure / summarize   OWT factorial (teacher FMLM-B-OWT, positions 4/5, batch 8;
                                            still CUDA seeds 1,2,3 x 1,024 inputs). Writes
                                            results/placement_factorial/owt_summary.json.
   ... summarize_donors                     LM1B same-donor control: alternating reuse initialized from
                                            teacher blocks {0, 6} vs the private layout {0, 6} and the
-                                           Table 3 alternating run (blocks {1, 3}). Writes donors_summary.json.
+                                           alternating run of compress.py (blocks {1, 3}). Writes donors_summary.json.
 """
 import argparse
 import json

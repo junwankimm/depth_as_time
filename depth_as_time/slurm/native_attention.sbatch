@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Native-attention MLP sharing on LM1B (Sec. 5 text: keeping the nominated block's own MLP
+# Native-attention MLP sharing on LM1B (keeping the nominated block's own MLP
 # instead of its successor's raises agreement from 59.68% to 72.12% at 10k updates).
 #   GPU0 native_attention_share     (private MLP 6, seed 1; 3k updates, then resumed to 10k)
 #   GPU1 native_attention_neighbor  (private MLP 7, seed 1; 10k updates)
