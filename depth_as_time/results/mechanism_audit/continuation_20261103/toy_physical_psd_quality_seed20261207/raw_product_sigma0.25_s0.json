@@ -1,0 +1,145 @@
+{
+  "tag": "raw_product_sigma0.25_s0",
+  "config": "dep_c8",
+  "coupling": "product",
+  "sigma": 0.25,
+  "job_id": "222528",
+  "archived_interrupted_artifacts": [],
+  "readout": "raw",
+  "codebook": [
+    [
+      2,
+      13,
+      10,
+      14,
+      8,
+      9,
+      15,
+      11
+    ],
+    [
+      6,
+      13,
+      8,
+      0,
+      12,
+      11,
+      13,
+      2
+    ],
+    [
+      10,
+      8,
+      8,
+      14,
+      4,
+      13,
+      10,
+      0
+    ],
+    [
+      13,
+      10,
+      8,
+      4,
+      4,
+      0,
+      1,
+      0
+    ]
+  ],
+  "args": {
+    "time_coordinate": "physical",
+    "seed": 0,
+    "data_seed": 0,
+    "n_blocks": 8,
+    "hidden": 128,
+    "flm_steps": 6000,
+    "fmlm_steps": 10000,
+    "batch_size": 1024,
+    "lr": 0.0003,
+    "ema": 0.999,
+    "ode_steps": 200,
+    "n_probe": 512,
+    "out": "depth_as_time/results/mechanism_audit/continuation_20261103/toy_physical_seed0",
+    "length": 8
+  },
+  "flm_initial_sha256": "5b44fea57acf07e9872dcbd4d257d3d04501e3f14484ba278952e8f01e538e9f",
+  "flm_seconds": 181.6514545972459,
+  "fmlm_initial_sha256": "07453919fa7f763412a938dc2e3d04a6385fbb8acb2cb12b1169f526b37ce7cb",
+  "fmlm_seconds": 608.5105462949723,
+  "flm_reused_from_parent": true,
+  "fork": {
+    "args": {
+      "parent": "depth_as_time/results/mechanism_audit/continuation_20261103/toy_physical_seed0",
+      "out": "depth_as_time/results/mechanism_audit/continuation_20261103/toy_physical_psd_quality_seed20261207",
+      "seed": 20261207,
+      "steps": 10000,
+      "checkpoint_every": 1000,
+      "couplings": [
+        "joint",
+        "product"
+      ]
+    },
+    "manifest_sha256": "58b5f043d42763893869073f4b7e8c124461bf7e1a2c89eea9e439d3d1274ecc",
+    "parent_checkpoint_sha256": "68b93b9009dac7b5ccebb92dd6d6841b8483e3d91ec52138130e86fb0f58f0fe",
+    "new_optimizer": true,
+    "new_ema": true,
+    "exact_parent_resume": false,
+    "full_state_saved_every": 1000,
+    "final_state_pointer": "depth_as_time/results/mechanism_audit/continuation_20261103/toy_physical_psd_quality_seed20261207/states/raw_product_sigma0.25_s0/latest.json",
+    "curve": [
+      {
+        "step": 1000,
+        "loss": 0.0006910753436386585,
+        "training_seconds": 65.8499723537825
+      },
+      {
+        "step": 2000,
+        "loss": 0.00044812436681240797,
+        "training_seconds": 125.04925042903051
+      },
+      {
+        "step": 3000,
+        "loss": 0.0003286747960373759,
+        "training_seconds": 169.40147829288617
+      },
+      {
+        "step": 4000,
+        "loss": 0.0004551852180156857,
+        "training_seconds": 233.94598557567224
+      },
+      {
+        "step": 5000,
+        "loss": 0.000352248374838382,
+        "training_seconds": 294.59213100979105
+      },
+      {
+        "step": 6000,
+        "loss": 0.00041094020707532763,
+        "training_seconds": 359.1153646740131
+      },
+      {
+        "step": 7000,
+        "loss": 0.00032668656785972416,
+        "training_seconds": 423.23957509873435
+      },
+      {
+        "step": 8000,
+        "loss": 0.00043525081127882004,
+        "training_seconds": 489.5942292660475
+      },
+      {
+        "step": 9000,
+        "loss": 0.0006779752438887954,
+        "training_seconds": 555.5282655656338
+      },
+      {
+        "step": 10000,
+        "loss": 0.000399407756049186,
+        "training_seconds": 608.4323024298064
+      }
+    ],
+    "steps": 10000
+  }
+}

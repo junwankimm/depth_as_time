@@ -1,0 +1,32 @@
+{
+  "discovery": {
+    "seed": 0,
+    "final_50257": 0,
+    "final_50256": 333,
+    "positions": 131072
+  },
+  "cpu_trace": {
+    "seed": 61453,
+    "final_50257": 0,
+    "final_50256": 132,
+    "positions": 49152
+  },
+  "horizon_trace": {
+    "seed": 20261231,
+    "final_50257": 0,
+    "final_50256": 659,
+    "positions": 262144
+  },
+  "retention_labels": {
+    "seed": 20261117,
+    "final_50257": 0,
+    "final_50256": 683,
+    "positions": 262144
+  },
+  "confirmation_labels": {
+    "seed": 20261219,
+    "final_50257": 0,
+    "final_50256": 680,
+    "positions": 262144
+  }
+}

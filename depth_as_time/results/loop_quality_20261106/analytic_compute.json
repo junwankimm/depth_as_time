@@ -1,0 +1,14 @@
+{
+  "scope": "Analytic multiply-add FLOPs only;2 FLOPs per multiply-add. Omits norms, activation, modulation, softmax, RNG and memory traffic. Different kernel precisions/throughput prevent converting directly to latency.",
+  "batch": 8,
+  "length": 128,
+  "hidden": 768,
+  "vocab": 30522,
+  "boundary_GFlops": 96.013910016,
+  "block_GFlops": 14.898167808,
+  "original_one_step_GFlops": 274.791923712,
+  "loop16_GFlops": 334.384594944,
+  "original_two_step_GFlops": 549.583847424,
+  "two_step_over_loop16_FLOP_ratio": 1.6435680821840486,
+  "loop16_over_one_step_FLOP_ratio": 1.2168647114041715
+}

@@ -1,0 +1,77 @@
+{
+  "base_bitwise_parent": true,
+  "historical_parent_and_original_first8_tokens_exact": true,
+  "one_step_bitwise_direct": true,
+  "sampler2_max_error": 0.0,
+  "sampler2_tokens_equal": true,
+  "sampler4_max_error": 0.0,
+  "sampler4_tokens_equal": true,
+  "base": {
+    "actual_block_calls": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "finite_loss": 0.8569097518920898,
+    "repeated_gradient_nonzero": true,
+    "unchanged_parameter_objects": true,
+    "frozen_boundaries_no_grad": true
+  },
+  "middle": {
+    "actual_block_calls": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "finite_loss": 8.111711502075195,
+    "repeated_gradient_nonzero": true,
+    "unchanged_parameter_objects": true,
+    "frozen_boundaries_no_grad": true
+  },
+  "late": {
+    "actual_block_calls": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      8,
+      9,
+      10,
+      11
+    ],
+    "finite_loss": 5.217740058898926,
+    "repeated_gradient_nonzero": true,
+    "unchanged_parameter_objects": true,
+    "frozen_boundaries_no_grad": true
+  }
+}

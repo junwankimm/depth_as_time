@@ -1,0 +1,337 @@
+{
+  "scope": "Same 128 fresh CPU Gaussian inputs, original native folded LM1B at task 0->1, group64 round-to-nearest, same FP32 vectors/FP16 scales and eager CPU BF16 reference.",
+  "seed": 2026112001,
+  "n": 128,
+  "teacher_source_sha256": "574e5001d8ee6523b1b363cbd7055a3e3fe6d6f8dd7f796c4582548b9c728942",
+  "folded_parameters": 132264506,
+  "models": {
+    "native_q4": {
+      "artifact_bytes": 70815968,
+      "sha256": "2a125d1a5e205e2555c758875dde5579ac1524338fd67ce463c7fc48a37a3a8d",
+      "teacher_agreement": {
+        "mean": 0.53912353515625,
+        "sequence_bootstrap_ci95": [
+          0.5296005249023438,
+          0.548828125
+        ]
+      },
+      "teacher_kl": {
+        "mean": 2.9255701741203666,
+        "sequence_bootstrap_ci95": [
+          2.833693994022906,
+          3.0151013380847873
+        ]
+      },
+      "gen_ppl": 494.7427785367102,
+      "repeat2": {
+        "mean": 0.011633516461150519,
+        "sequence_bootstrap_ci95": [
+          0.009809158782289577,
+          0.013513423925373625
+        ]
+      },
+      "ppl_ratio_vs_original": {
+        "ratio": 2.3536849108898887,
+        "sequence_bootstrap_ci95": [
+          2.238720250023277,
+          2.4795061130564204
+        ]
+      }
+    },
+    "native_q5": {
+      "artifact_bytes": 87329904,
+      "sha256": "1ae2fe2638f5cd40fa81f58aa1be90a88af68c6263eabc869636d3cb1b56d11e",
+      "teacher_agreement": {
+        "mean": 0.82672119140625,
+        "sequence_bootstrap_ci95": [
+          0.8194580078125,
+          0.833740234375
+        ]
+      },
+      "teacher_kl": {
+        "mean": 0.27602760668378323,
+        "sequence_bootstrap_ci95": [
+          0.26043355103756766,
+          0.2916890696622431
+        ]
+      },
+      "gen_ppl": 230.37733219679524,
+      "repeat2": {
+        "mean": 0.0199425724535305,
+        "sequence_bootstrap_ci95": [
+          0.017637113756732326,
+          0.022146692596729578
+        ]
+      },
+      "ppl_ratio_vs_original": {
+        "ratio": 1.0959950789103434,
+        "sequence_bootstrap_ci95": [
+          1.0684345841727032,
+          1.1261127581381485
+        ]
+      }
+    },
+    "native_q6": {
+      "artifact_bytes": 103843832,
+      "sha256": "a82c2c447b4c44a9791bab1172c999abffd1c87413921d94b4cad0661ea7ba33",
+      "teacher_agreement": {
+        "mean": 0.9189453125,
+        "sequence_bootstrap_ci95": [
+          0.9146728515625,
+          0.9234024047851562
+        ]
+      },
+      "teacher_kl": {
+        "mean": 0.055732925291522406,
+        "sequence_bootstrap_ci95": [
+          0.052391683386667866,
+          0.05956687331199646
+        ]
+      },
+      "gen_ppl": 212.66204933018673,
+      "repeat2": {
+        "mean": 0.022287832377918933,
+        "sequence_bootstrap_ci95": [
+          0.019398298894537373,
+          0.025155824036971475
+        ]
+      },
+      "ppl_ratio_vs_original": {
+        "ratio": 1.0117165491688755,
+        "sequence_bootstrap_ci95": [
+          0.992026645356831,
+          1.0318713951944336
+        ]
+      }
+    },
+    "shared_q6": {
+      "artifact_bytes": 66819864,
+      "sha256": "4a2bc934d9fb29589ee0738916933aa4e0589e3009a887d1d62b4f339d9e924c",
+      "teacher_agreement": {
+        "mean": 0.76531982421875,
+        "sequence_bootstrap_ci95": [
+          0.75811767578125,
+          0.7724609375
+        ]
+      },
+      "teacher_kl": {
+        "mean": 0.5608388292603195,
+        "sequence_bootstrap_ci95": [
+          0.5424490393546876,
+          0.5806418895313982
+        ]
+      },
+      "gen_ppl": 226.07019680494292,
+      "repeat2": {
+        "mean": 0.023994681158354732,
+        "sequence_bootstrap_ci95": [
+          0.02115047044139179,
+          0.026755941619695488
+        ]
+      },
+      "ppl_ratio_vs_original": {
+        "ratio": 1.0755043511609734,
+        "sequence_bootstrap_ci95": [
+          1.043356993357905,
+          1.1085557246038875
+        ]
+      }
+    },
+    "shared_q8": {
+      "artifact_bytes": 88051232,
+      "sha256": "189f8de40e1ab59ae508259835a8dd65c24819cbc05dc4b6acb50bf8755e521a",
+      "teacher_agreement": {
+        "mean": 0.774169921875,
+        "sequence_bootstrap_ci95": [
+          0.76708984375,
+          0.78094482421875
+        ]
+      },
+      "teacher_kl": {
+        "mean": 0.5261600820813328,
+        "sequence_bootstrap_ci95": [
+          0.5085898049990647,
+          0.5445815581595526
+        ]
+      },
+      "gen_ppl": 219.64322990614403,
+      "repeat2": {
+        "mean": 0.02526026349421777,
+        "sequence_bootstrap_ci95": [
+          0.022494324103886184,
+          0.02812368440334195
+        ]
+      },
+      "ppl_ratio_vs_original": {
+        "ratio": 1.0449287557834468,
+        "sequence_bootstrap_ci95": [
+          1.0123190276059404,
+          1.0774554174208768
+        ]
+      }
+    },
+    "shared_q32": {
+      "artifact_bytes": 340168888,
+      "sha256": "0619547bfb6b0ae6183c5f3ce141859f595ca5ecb3498feea1f0cf02acf00d6d",
+      "teacher_agreement": {
+        "mean": 0.77532958984375,
+        "sequence_bootstrap_ci95": [
+          0.76837158203125,
+          0.7821060180664062
+        ]
+      },
+      "teacher_kl": {
+        "mean": 0.524414052022621,
+        "sequence_bootstrap_ci95": [
+          0.5071083545335568,
+          0.5426576379570178
+        ]
+      },
+      "gen_ppl": 221.2676643323439,
+      "repeat2": {
+        "mean": 0.025396162159969947,
+        "sequence_bootstrap_ci95": [
+          0.022588650200075916,
+          0.028209200579063988
+        ]
+      },
+      "ppl_ratio_vs_original": {
+        "ratio": 1.0526568257291773,
+        "sequence_bootstrap_ci95": [
+          1.0201730979766297,
+          1.086195225434038
+        ]
+      }
+    }
+  },
+  "native_q4_minus_shared_q6": {
+    "teacher_agreement": {
+      "mean": -0.2261962890625,
+      "sequence_bootstrap_ci95": [
+        -0.236572265625,
+        -0.215576171875
+      ]
+    },
+    "teacher_kl": {
+      "mean": 2.364731344860047,
+      "sequence_bootstrap_ci95": [
+        2.272712666419102,
+        2.4540217688539996
+      ]
+    },
+    "ppl_ratio": {
+      "ratio": 2.188447595167011,
+      "sequence_bootstrap_ci95": [
+        2.0771459536529338,
+        2.3084514564810523
+      ]
+    },
+    "repeat2_delta": {
+      "mean": -0.012361164697204214,
+      "sequence_bootstrap_ci95": [
+        -0.015183117023861251,
+        -0.009572260086541856
+      ]
+    }
+  },
+  "native_q5_minus_shared_q8": {
+    "teacher_agreement": {
+      "mean": 0.05255126953125,
+      "sequence_bootstrap_ci95": [
+        0.04443206787109375,
+        0.060546875
+      ]
+    },
+    "teacher_kl": {
+      "mean": -0.25013247539754957,
+      "sequence_bootstrap_ci95": [
+        -0.2717946616146946,
+        -0.228952600658522
+      ]
+    },
+    "ppl_ratio": {
+      "ratio": 1.0488706266759873,
+      "sequence_bootstrap_ci95": [
+        1.0156506334569253,
+        1.0845857402111125
+      ]
+    },
+    "repeat2_delta": {
+      "mean": -0.005317691040687268,
+      "sequence_bootstrap_ci95": [
+        -0.0074336102757326964,
+        -0.00327476452632076
+      ]
+    }
+  },
+  "native_q4_minus_shared_q8": {
+    "teacher_agreement": {
+      "mean": -0.23504638671875,
+      "sequence_bootstrap_ci95": [
+        -0.24499664306640626,
+        -0.2247314453125
+      ]
+    },
+    "teacher_kl": {
+      "mean": 2.3994100920390338,
+      "sequence_bootstrap_ci95": [
+        2.3076952080242337,
+        2.487950485147303
+      ]
+    },
+    "ppl_ratio": {
+      "ratio": 2.252483624230618,
+      "sequence_bootstrap_ci95": [
+        2.136635123013213,
+        2.3812217445726573
+      ]
+    },
+    "repeat2_delta": {
+      "mean": -0.01362674703306725,
+      "sequence_bootstrap_ci95": [
+        -0.01637592565069407,
+        -0.010831440555759443
+      ]
+    }
+  },
+  "native_q6_minus_shared_q8": {
+    "teacher_agreement": {
+      "mean": 0.144775390625,
+      "sequence_bootstrap_ci95": [
+        0.1375732421875,
+        0.15228424072265626
+      ]
+    },
+    "teacher_kl": {
+      "mean": -0.4704271567898104,
+      "sequence_bootstrap_ci95": [
+        -0.4889306835255411,
+        -0.4530577352586988
+      ]
+    },
+    "ppl_ratio": {
+      "ratio": 0.9682158171734206,
+      "sequence_bootstrap_ci95": [
+        0.9381089203552059,
+        0.9999225447506427
+      ]
+    },
+    "repeat2_delta": {
+      "mean": -0.0029724311162988362,
+      "sequence_bootstrap_ci95": [
+        -0.004978062460755669,
+        -0.0009724515366658752
+      ]
+    }
+  },
+  "original_teacher": {
+    "gen_ppl": 210.19923960410497,
+    "repeat2": {
+      "mean": 0.023222000357697337,
+      "sequence_bootstrap_ci95": [
+        0.020353215144915723,
+        0.026070347919696653
+      ]
+    }
+  }
+}

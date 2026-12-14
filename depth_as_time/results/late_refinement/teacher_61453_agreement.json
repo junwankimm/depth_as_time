@@ -1,0 +1,57 @@
+{
+  "n": 96,
+  "target": "FLM 128-step solver endpoint",
+  "native_id_reproduced": true,
+  "rows": {
+    "native": {
+      "agreement": 0.47257059977817595,
+      "delta_ci95": [
+        0.0,
+        0.0
+      ],
+      "native_errors_repaired": 0,
+      "native_hits_broken": 0,
+      "changed": 0.0
+    },
+    "late_plus": {
+      "agreement": 0.4661718283422916,
+      "delta_ci95": [
+        -0.00896822685343355,
+        -0.0038425412005806507
+      ],
+      "native_errors_repaired": 123,
+      "native_hits_broken": 198,
+      "changed": 0.11295964508147768
+    },
+    "late_minus": {
+      "agreement": 0.47248528282569746,
+      "delta_ci95": [
+        -0.00307300303310174,
+        0.0028995394849053386
+      ],
+      "native_errors_repaired": 158,
+      "native_hits_broken": 159,
+      "changed": 0.09043596962716492
+    },
+    "penult_plus": {
+      "agreement": 0.4681341182492961,
+      "delta_ci95": [
+        -0.006917371810897417,
+        -0.001964968037581431
+      ],
+      "native_errors_repaired": 117,
+      "native_hits_broken": 169,
+      "changed": 0.10417199897619657
+    },
+    "shuffled_plus": {
+      "agreement": 0.46907260472655915,
+      "delta_ci95": [
+        -0.006569433369706064,
+        -0.00034155266059184746
+      ],
+      "native_errors_repaired": 171,
+      "native_hits_broken": 212,
+      "changed": 0.12720757614538009
+    }
+  }
+}

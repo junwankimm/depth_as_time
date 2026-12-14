@@ -1,0 +1,14 @@
+{
+  "seed": 61453,
+  "samples": 48,
+  "batch": 1,
+  "device": "CPU",
+  "attention": "original DIT custom SDPA",
+  "identical_overlap_sequences": 3,
+  "ranges": [
+    "OWT_fresh128_cpu_61453.npz",
+    "OWT_fresh128_cpu_61453_shard_19_28.npz",
+    "OWT_fresh128_cpu_61453_shard_27_48.npz",
+    "OWT_fresh128_cpu_61453_shard_39_48.npz"
+  ]
+}

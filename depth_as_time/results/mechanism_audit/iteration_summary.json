@@ -1,0 +1,228 @@
+{
+  "interpretation": "Preserving the transition MLP is a mechanism-guided reuse hypothesis; location and inherited weights remain coupled. Compression is parameter-only.",
+  "compression": {
+    "donor5 / seed0": {
+      "gain": 0.089202880859375,
+      "paired_sequence_ci95": [
+        0.084564208984375,
+        0.09375
+      ],
+      "sequences_improved": 252,
+      "n_sequences": 256,
+      "models": {
+        "all": {
+          "step": 3000,
+          "agreement": 0.439605712890625,
+          "kl": 2.5911157056689262,
+          "entropy": 3.589637358672917,
+          "gen_ppl": 77.93264306605906,
+          "parameters": {
+            "whole_model": 54365498,
+            "blocks": 7155456,
+            "trainable": 7155456
+          }
+        },
+        "anchor5": {
+          "step": 3000,
+          "agreement": 0.44921875,
+          "kl": 2.5232283379882574,
+          "entropy": 3.6231744941323996,
+          "gen_ppl": 75.85552458254057,
+          "parameters": {
+            "whole_model": 59087930,
+            "blocks": 11877888,
+            "trainable": 11877888
+          }
+        },
+        "anchor6": {
+          "step": 3000,
+          "agreement": 0.5518798828125,
+          "kl": 1.6912859682925045,
+          "entropy": 3.9621468354016542,
+          "gen_ppl": 149.19263604283935,
+          "parameters": {
+            "whole_model": 59087930,
+            "blocks": 11877888,
+            "trainable": 11877888
+          }
+        },
+        "anchor7": {
+          "step": 3000,
+          "agreement": 0.462677001953125,
+          "kl": 2.3829349791631103,
+          "entropy": 3.686022433452308,
+          "gen_ppl": 83.55129255166864,
+          "parameters": {
+            "whole_model": 59087930,
+            "blocks": 11877888,
+            "trainable": 11877888
+          }
+        }
+      },
+      "teacher": {
+        "entropy": 4.142598105594516,
+        "gen_ppl": 112.75492891130283,
+        "parameters": {
+          "whole_model": 139342394,
+          "blocks": 92132352,
+          "trainable": 0
+        }
+      }
+    },
+    "donor5 / seed1": {
+      "gain": 0.09136962890625,
+      "paired_sequence_ci95": [
+        0.08685302734375,
+        0.095733642578125
+      ],
+      "sequences_improved": 255,
+      "n_sequences": 256,
+      "models": {
+        "anchor6": {
+          "step": 3000,
+          "agreement": 0.552581787109375,
+          "kl": 1.6818787739612162,
+          "entropy": 3.966160027310252,
+          "gen_ppl": 157.86088055280354,
+          "parameters": {
+            "whole_model": 59087930,
+            "blocks": 11877888,
+            "trainable": 11877888
+          }
+        },
+        "anchor7": {
+          "step": 3000,
+          "agreement": 0.461212158203125,
+          "kl": 2.387556007131934,
+          "entropy": 3.6778976870700717,
+          "gen_ppl": 90.07127717035127,
+          "parameters": {
+            "whole_model": 59087930,
+            "blocks": 11877888,
+            "trainable": 11877888
+          }
+        }
+      },
+      "teacher": {
+        "entropy": 4.142598105594516,
+        "gen_ppl": 112.75492891130283,
+        "parameters": {
+          "whole_model": 139342394,
+          "blocks": 92132352,
+          "trainable": 0
+        }
+      }
+    },
+    "donor0 / seed0": {
+      "gain": 0.03863525390625,
+      "paired_sequence_ci95": [
+        0.034454345703125,
+        0.0428466796875
+      ],
+      "sequences_improved": 215,
+      "n_sequences": 256,
+      "models": {
+        "anchor6": {
+          "step": 3000,
+          "agreement": 0.459747314453125,
+          "kl": 2.134999044239521,
+          "entropy": 3.8023429233580828,
+          "gen_ppl": 132.7558786909999,
+          "parameters": {
+            "whole_model": 59087930,
+            "blocks": 11877888,
+            "trainable": 11877888
+          }
+        },
+        "anchor7": {
+          "step": 3000,
+          "agreement": 0.421112060546875,
+          "kl": 2.6706524062901735,
+          "entropy": 3.577677563764155,
+          "gen_ppl": 82.58982825368561,
+          "parameters": {
+            "whole_model": 59087930,
+            "blocks": 11877888,
+            "trainable": 11877888
+          }
+        }
+      },
+      "teacher": {
+        "entropy": 4.144462087191641,
+        "gen_ppl": 114.79268505267923,
+        "parameters": {
+          "whole_model": 139342394,
+          "blocks": 92132352,
+          "trainable": 0
+        }
+      }
+    }
+  },
+  "source_sha256": {
+    "share_quality_seed0_3000.json": "cd965a4842930c003141a0171b26cc9128792a5a09220bd5a3f4d1b31004e4d6",
+    "share_quality_seed1_3000.json": "2f29bd57988e0bbf33ceb4c337f18a09016b0276b57d7e0736c9e38138516aad",
+    "share_donor0_quality_seed0_3000.json": "d8516942d913aba4b3ca708c3129f6f24c1c6b6adf5d194d55f668f2a8ec2bf2"
+  },
+  "elf_pair_pilot_seed17.json": {
+    "n": 64,
+    "tokens": 32,
+    "teacher_agreement_by_source": {
+      "noise": {
+        "8": 0.11385091145833333,
+        "16": 0.028157552083333332,
+        "32": 0.017496744791666668
+      },
+      "student/answer": {
+        "8": 0.13907877604166666,
+        "16": 0.13981119791666666,
+        "32": 0.14632161458333334
+      },
+      "student/layer_0": {
+        "8": 0.11612955729166667,
+        "16": 0.07902018229166667,
+        "32": 0.043619791666666664
+      },
+      "student/layer_3": {
+        "8": 0.094970703125,
+        "16": 0.117919921875,
+        "32": 0.11311848958333333
+      },
+      "student/layer_12": {
+        "8": 0.13028971354166666,
+        "16": 0.13509114583333334,
+        "32": 0.14119466145833334
+      }
+    }
+  },
+  "elf_pair_confirm_seed29.json": {
+    "n": 128,
+    "tokens": 64,
+    "teacher_agreement_by_source": {
+      "noise": {
+        "8": 0.13623046875,
+        "16": 0.08650716145833333,
+        "32": 0.043701171875
+      },
+      "student/answer": {
+        "8": 0.14412434895833334,
+        "16": 0.14501953125,
+        "32": 0.13907877604166666
+      },
+      "student/layer_0": {
+        "8": 0.1053466796875,
+        "16": 0.08951822916666667,
+        "32": 0.045247395833333336
+      },
+      "student/layer_3": {
+        "8": 0.10221354166666667,
+        "16": 0.11909993489583333,
+        "32": 0.11494954427083333
+      },
+      "student/layer_12": {
+        "8": 0.1424560546875,
+        "16": 0.14412434895833334,
+        "32": 0.134521484375
+      }
+    }
+  }
+}

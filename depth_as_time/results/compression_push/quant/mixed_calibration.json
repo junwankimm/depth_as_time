@@ -1,0 +1,44 @@
+{
+  "rule": "Largest byte saving with <=2.5pp mean top1 loss vs Q8 on 16 separate calibration sequences.",
+  "calibration_seed": 2026112021,
+  "calibration_size": 16,
+  "calibration": {
+    "q8": {
+      "agreement": 0.96630859375,
+      "kl": 0.005805011780466884,
+      "bytes_saved_payload": 0
+    },
+    "embedding4": {
+      "agreement": 0.8681640625,
+      "kl": 0.14919923339039087,
+      "bytes_saved_payload": 11720448
+    },
+    "embedding6": {
+      "agreement": 0.9501953125,
+      "kl": 0.013148457685019821,
+      "bytes_saved_payload": 5860224
+    },
+    "output4": {
+      "agreement": 0.94580078125,
+      "kl": 0.0214676174800843,
+      "bytes_saved_payload": 11720448
+    },
+    "output6": {
+      "agreement": 0.96875,
+      "kl": 0.006387466477463022,
+      "bytes_saved_payload": 5860224
+    },
+    "body4": {
+      "agreement": 0.61962890625,
+      "kl": 1.0609159879386425,
+      "bytes_saved_payload": 18874368
+    },
+    "body6": {
+      "agreement": 0.9365234375,
+      "kl": 0.032916208379901946,
+      "bytes_saved_payload": 9437184
+    }
+  },
+  "selected": "output4",
+  "test_seed": 2026112001
+}

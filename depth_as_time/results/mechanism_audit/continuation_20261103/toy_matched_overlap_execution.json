@@ -1,0 +1,13 @@
+{
+  "allocation_job_id": "222421",
+  "step_id": "222421.1",
+  "timeout_seconds": 180,
+  "standalone_pending_job_cancelled": "222424",
+  "cpu_threads": 4,
+  "overlapped_with": "10k cross-transplant continuation",
+  "timing_caveat": "Concurrent GPU workload; projected standalone times are conservative estimates, not guaranteed bounds",
+  "unit_suite": "96/96 passed in same container",
+  "log": "depth_as_time/logs/toy-matched-overlap-222421.out",
+  "ce_projected_pair_seconds": 1378.1567595992237,
+  "mse_projected_fourcell_seconds": 2576.865537678823
+}

@@ -1,0 +1,33 @@
+{
+  "device": "CPU",
+  "torch": "2.8.0+cpu",
+  "numpy": "2.3.3",
+  "python": "3.12.3",
+  "subject_fit_seed": 62115,
+  "verb_fit_seed": 62123,
+  "natural_seeds": [
+    61453,
+    62117
+  ],
+  "revision_seed": 62119,
+  "midpoint_seeds": [
+    62119,
+    62127
+  ],
+  "bootstrap_seed": 62124,
+  "hashes": {
+    "/ddn/scratch/nyu/awg4562/models/flm/FMLM-B-LM1B/config.json": "6329c0b9a02b1a990d4bda6f108389a292d841b45ae5c66aa7d9b7d0ecb195a2",
+    "/ddn/scratch/nyu/awg4562/models/flm/FMLM-B-LM1B/model.safetensors": "574e5001d8ee6523b1b363cbd7055a3e3fe6d6f8dd7f796c4582548b9c728942",
+    "/ddn/scratch/nyu/awg4562/models/flm/FMLM-B-OWT/config.json": "9a056d5dbfbddfbd5c0554d8189548a9c3b349a0dbd432906e29657a7979299c",
+    "/ddn/scratch/nyu/awg4562/models/flm/FMLM-B-OWT/model.safetensors": "1c44219dc2f240556dd96e4631ec8465fea942dbc5eb85848b204eefc4dac48d",
+    "depth_as_time/results/onestep/stats.npz": "068686f97e30b444de3acbc114c4588c10d6bd0774ba681a0f938bdc527d5599",
+    "depth_as_time/results/owt/onestep/stats.npz": "f44a49e9a68c8dc02ccb17bfa6fe505f0dce920d2288a9f6c66ab617b4cc7518",
+    "depth_as_time/results/referee_development/LM1B_fresh128_cpu_61453.npz": "cd418c62ec5ae01ce6e57af7a957f652fac1cc74fe3f1710c83a3638419c0b71",
+    "depth_as_time/results/referee_development/OWT_fresh128_cpu_assembled.npz": "7b37d829ab2f9ea746306a4696eee2e7f24f2ccc5f8376e63a6596d65fd9a4f9",
+    "models/dit.py": "a5deb76947fa3c31d21e264e10591f504be1c987bc54b98553059f556648ba7a",
+    "depth_as_time/component_share.py": "e09b2d5402d991634d18328ff4a4f09be3fcbd2c1a6df13b672ffc2d676d8455",
+    "depth_as_time/collect_referee_control.py": "ceddf3a68b27a9d9b8253456eb3f317a47838e2f18c7e9e47991ced333387ab7"
+  },
+  "late_reset_seed": 62127,
+  "single_late_seed": 62131
+}

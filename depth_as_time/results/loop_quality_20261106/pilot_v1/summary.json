@@ -1,0 +1,313 @@
+{
+  "rows": {
+    "original_1step": {
+      "agreement": 0.86822509765625,
+      "kl": 0.2766362250549719,
+      "entropy": 4.148741953074932,
+      "ppl": 208.36345125924038,
+      "repeat2": 0.022090215090711032,
+      "distinct2": 0.539026511612924
+    },
+    "original_4step": {
+      "agreement": 0.889556884765625,
+      "kl": 0.47400909193675034,
+      "entropy": 4.217377746477723,
+      "ppl": 179.8889214311498,
+      "repeat2": 0.020334630303896165,
+      "distinct2": 0.5818129533182094
+    },
+    "untrained_base": {
+      "agreement": 0.7423095703125,
+      "kl": 0.8354741581715643,
+      "entropy": 4.085563459433615,
+      "ppl": 223.9257116223608,
+      "repeat2": 0.023837882303507876,
+      "distinct2": 0.49376518218623483
+    },
+    "trained_base": {
+      "agreement": 0.742034912109375,
+      "kl": 0.8301517015788704,
+      "entropy": 4.090344613417983,
+      "ppl": 229.94406923412208,
+      "repeat2": 0.02376199760641986,
+      "distinct2": 0.4968704394357062
+    },
+    "untrained_middle": {
+      "agreement": 0.411041259765625,
+      "kl": 8.3089838642627,
+      "entropy": 4.227430921047926,
+      "ppl": 663.2920819194659,
+      "repeat2": 0.009131731318158856,
+      "distinct2": 0.6381463446950876
+    },
+    "trained_middle": {
+      "agreement": 0.73309326171875,
+      "kl": 0.8815261779818684,
+      "entropy": 4.077572597190738,
+      "ppl": 231.19745880444825,
+      "repeat2": 0.024294581363783006,
+      "distinct2": 0.4916899305330131
+    },
+    "untrained_late": {
+      "agreement": 0.43896484375,
+      "kl": 5.179401872679591,
+      "entropy": 2.9855970395728946,
+      "ppl": 379.062691784527,
+      "repeat2": 0.019789492111020747,
+      "distinct2": 0.4836717553480559
+    },
+    "trained_late": {
+      "agreement": 0.742401123046875,
+      "kl": 0.8377289525233209,
+      "entropy": 4.080086093395948,
+      "ppl": 225.28067580641573,
+      "repeat2": 0.024585527634004276,
+      "distinct2": 0.49105954892098
+    },
+    "original_2step": {
+      "ppl": 186.99521615190812,
+      "repeat2": 0.022008945974151897,
+      "distinct2": 0.5581499775482712,
+      "agreement": 1.0,
+      "kl": 0.0
+    }
+  },
+  "paired_contrasts": {
+    "trained_middle_minus_trained_base": {
+      "agreement": {
+        "difference": -0.008941650390625,
+        "paired_sequence_bootstrap_ci95": [
+          -0.011474609375,
+          -0.00640869140625
+        ]
+      },
+      "kl": {
+        "difference": 0.05137447640299797,
+        "paired_sequence_bootstrap_ci95": [
+          0.047108206863049416,
+          0.05553778756875545
+        ]
+      },
+      "ppl_ratio": {
+        "ratio": 1.0054508453925375,
+        "sequence_bootstrap_ci95": [
+          0.9902455386026028,
+          1.020067542520946
+        ]
+      },
+      "repeat2": {
+        "difference": 0.0005325837573631515,
+        "paired_sequence_bootstrap_ci95": [
+          -0.0005333822982444019,
+          0.0015550249135403806
+        ]
+      }
+    },
+    "trained_late_minus_trained_base": {
+      "agreement": {
+        "difference": 0.0003662109375,
+        "paired_sequence_bootstrap_ci95": [
+          -0.00164794921875,
+          0.00238037109375
+        ]
+      },
+      "kl": {
+        "difference": 0.007577250944450498,
+        "paired_sequence_bootstrap_ci95": [
+          0.005174937262199819,
+          0.00989215470617637
+        ]
+      },
+      "ppl_ratio": {
+        "ratio": 0.9797194446317369,
+        "sequence_bootstrap_ci95": [
+          0.969048679514892,
+          0.9901013224174846
+        ]
+      },
+      "repeat2": {
+        "difference": 0.0008235300275844159,
+        "paired_sequence_bootstrap_ci95": [
+          7.47549720035213e-05,
+          0.0016013385607711807
+        ]
+      }
+    },
+    "trained_middle_minus_trained_late": {
+      "agreement": {
+        "difference": -0.009307861328125,
+        "paired_sequence_bootstrap_ci95": [
+          -0.012054443359375,
+          -0.00653076171875
+        ]
+      },
+      "kl": {
+        "difference": 0.04379722545854747,
+        "paired_sequence_bootstrap_ci95": [
+          0.03885030667297542,
+          0.048686639271909374
+        ]
+      },
+      "ppl_ratio": {
+        "ratio": 1.0262640502868376,
+        "sequence_bootstrap_ci95": [
+          1.0106176737712387,
+          1.0413479975986966
+        ]
+      },
+      "repeat2": {
+        "difference": -0.00029094627022126446,
+        "paired_sequence_bootstrap_ci95": [
+          -0.0013605344438246145,
+          0.0007428510223330109
+        ]
+      }
+    },
+    "trained_base_minus_untrained_base": {
+      "agreement": {
+        "difference": -0.000274658203125,
+        "paired_sequence_bootstrap_ci95": [
+          -0.00299072265625,
+          0.0025634765625
+        ]
+      },
+      "kl": {
+        "difference": -0.005322456592693925,
+        "paired_sequence_bootstrap_ci95": [
+          -0.010177735687466338,
+          -0.00038103165570646633
+        ]
+      },
+      "ppl_ratio": {
+        "ratio": 1.0268765813811989,
+        "sequence_bootstrap_ci95": [
+          1.0143694097761258,
+          1.0403089921047926
+        ]
+      },
+      "repeat2": {
+        "difference": -7.588469708801884e-05,
+        "paired_sequence_bootstrap_ci95": [
+          -0.001109190495026719,
+          0.0009960821212237655
+        ]
+      }
+    },
+    "trained_middle_minus_original_1step": {
+      "agreement": {
+        "difference": -0.1351318359375,
+        "paired_sequence_bootstrap_ci95": [
+          -0.139862060546875,
+          -0.13030929565429689
+        ]
+      },
+      "kl": {
+        "difference": 0.6048899529268965,
+        "paired_sequence_bootstrap_ci95": [
+          0.5908484160798253,
+          0.6187787224625936
+        ]
+      },
+      "ppl_ratio": {
+        "ratio": 1.1095873936009937,
+        "sequence_bootstrap_ci95": [
+          1.0865547519504768,
+          1.133147786665688
+        ]
+      },
+      "repeat2": {
+        "difference": 0.0022043662730719753,
+        "paired_sequence_bootstrap_ci95": [
+          0.0007042023403949632,
+          0.0037392121983803868
+        ]
+      }
+    },
+    "trained_late_minus_original_1step": {
+      "agreement": {
+        "difference": -0.125823974609375,
+        "paired_sequence_bootstrap_ci95": [
+          -0.130523681640625,
+          -0.12118453979492189
+        ]
+      },
+      "kl": {
+        "difference": 0.561092727468349,
+        "paired_sequence_bootstrap_ci95": [
+          0.5472417240453069,
+          0.5748436247726204
+        ]
+      },
+      "ppl_ratio": {
+        "ratio": 1.0811909403733546,
+        "sequence_bootstrap_ci95": [
+          1.0600541965736374,
+          1.102925703165504
+        ]
+      },
+      "repeat2": {
+        "difference": 0.00249531254329324,
+        "paired_sequence_bootstrap_ci95": [
+          0.0011177076656791276,
+          0.0038814846857235233
+        ]
+      }
+    }
+  },
+  "timing": {
+    "1": {
+      "base": {
+        "median_ms": 10.2263861335814,
+        "p90_ms": 10.620791371911764,
+        "speedup_vs_2step": 2.0874464397039896,
+        "latency_ratio_vs_original_1step": 0.9580919043709759,
+        "block_calls": 12
+      },
+      "middle": {
+        "median_ms": 13.123104348778725,
+        "p90_ms": 13.605158170685172,
+        "speedup_vs_2step": 1.6266755760095257,
+        "latency_ratio_vs_original_1step": 1.229480275098627,
+        "block_calls": 16
+      },
+      "late": {
+        "median_ms": 13.123520882800221,
+        "p90_ms": 13.294181041419506,
+        "speedup_vs_2step": 1.6266239461363081,
+        "latency_ratio_vs_original_1step": 1.2295192994292827,
+        "block_calls": 16
+      }
+    },
+    "8": {
+      "base": {
+        "median_ms": 11.11594308167696,
+        "p90_ms": 13.53404810652137,
+        "speedup_vs_2step": 2.1177283513520373,
+        "latency_ratio_vs_original_1step": 0.9789263090485406,
+        "block_calls": 12
+      },
+      "middle": {
+        "median_ms": 14.029877725988626,
+        "p90_ms": 17.369231395423412,
+        "speedup_vs_2step": 1.6778868836808791,
+        "latency_ratio_vs_original_1step": 1.235542168378252,
+        "block_calls": 16
+      },
+      "late": {
+        "median_ms": 14.20298172160983,
+        "p90_ms": 18.738600937649608,
+        "speedup_vs_2step": 1.6574370281886586,
+        "latency_ratio_vs_original_1step": 1.250786583923555,
+        "block_calls": 16
+      }
+    }
+  },
+  "sources": {
+    "evaluation.json": "a327e0cf63b83eee55cf67f1384d8d90be437d67231db9147c304942be693b76",
+    "quality.json": "230b5fc4f76364f72ccb8a25f813932c869b5b912343463b7e8c2478dad2add5",
+    "timing.json": "cabddda9c81b04fedbe6aee038876a761a77e3202d61a94035ab0d5ce7e5bd1c",
+    "complete.json": "eeb5e8a1486c11909254c79982542e59b5593ec976430dc3f07a8ca2dc96e78d"
+  },
+  "analysis_source_sha256": "e188ce1ae6b92a847ca67e189743d1ac9361ffe8597e883a0ebff556b4ee0515",
+  "scope": "Fixed short2000-update adaptation, one training seed, n256 paired sequences; intervals condition on checkpoints. Equal updates but unequal training FLOPs. No quality-equivalence or general recurrent-depth claim. Timing is eager implementation on one allocation, not a production benchmark."
+}

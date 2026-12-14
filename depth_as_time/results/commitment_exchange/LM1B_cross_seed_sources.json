@@ -1,0 +1,26 @@
+{
+  "0": {
+    "6": {
+      "sha256": "eebbdc41529e1e080dbb8a977083ef36c2a91786a9f42e1c479290697f1be726",
+      "path": "/ddn/scratch/nyu/awg4562/flm/depth_as_time/results/mechanism_audit/share_pilot_seed0/anchor6/checkpoint_step10000.pt",
+      "parameters": 59087930
+    },
+    "7": {
+      "sha256": "060c30ceaa6b0ed0224f18041564024d5eb5f122a94fa61cac4d9cb8f328b3dc",
+      "path": "/ddn/scratch/nyu/awg4562/flm/depth_as_time/results/mechanism_audit/share_pilot_seed0/anchor7/last.pt",
+      "parameters": 59087930
+    }
+  },
+  "1": {
+    "6": {
+      "sha256": "3484cd46c42bc96ee7105292d1a20b7b6e216e764e9dc0994decd39bb4e24982",
+      "path": "/ddn/scratch/nyu/awg4562/flm/depth_as_time/results/mechanism_audit/share_confirm_seed1/anchor6/checkpoint_step10000.pt",
+      "parameters": 59087930
+    },
+    "7": {
+      "sha256": "4353c550aa6f2f3f1c07a7b9813b34a0b64de928236c184b51a04954b9018c21",
+      "path": "/ddn/scratch/nyu/awg4562/flm/depth_as_time/results/mechanism_audit/share_confirm_seed1/anchor7/checkpoint_step10000.pt",
+      "parameters": 59087930
+    }
+  }
+}

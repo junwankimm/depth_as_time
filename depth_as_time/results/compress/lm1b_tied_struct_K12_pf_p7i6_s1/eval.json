@@ -1,0 +1,95 @@
+{
+ "name": "lm1b_tied_struct_K12_pf_p7i6_s1",
+ "args": {
+  "teacher": "FMLM-B-LM1B",
+  "variant": "tied_struct",
+  "K": null,
+  "split": 7,
+  "groups": "0-6,8-11|7",
+  "init": "0,6",
+  "log_every": 1000,
+  "tag": "_pf_p7i6_s1",
+  "steps": 150000,
+  "batch_size": 32,
+  "lr": 0.0001,
+  "warmup": 2000,
+  "ema": 0.999,
+  "lam": 1.0,
+  "eval_every": 25000,
+  "n_eval": 256,
+  "ckpt_every": 2000,
+  "ppl_model": "openai-community/gpt2-large",
+  "tokenizer": "google-bert/bert-base-uncased",
+  "seed": 1,
+  "out": "results/compress"
+ },
+ "init": [
+  0,
+  6
+ ],
+ "n_teacher": 139342394,
+ "n_student": 62664250,
+ "n_trainable": 15454208,
+ "log": [
+  {
+   "agree_teacher": 0.63629150390625,
+   "kl_teacher": 1.2119969129562378,
+   "gen_ppl": 143.32075886126918,
+   "entropy": 4.017550143413246,
+   "gen_ppl_teacher": 115.28952299392394,
+   "entropy_teacher": 4.1388230146840215,
+   "sample": "[CLS] that the ' s is are [CLS] but this is have a deal that mr both well like and this being in tuesday. [CLS] my for they same now as the have through on the world can may on the house, much of one food the state washington in as this month, that for country will",
+   "step": 25000
+  },
+  {
+   "agree_teacher": 0.696502685546875,
+   "kl_teacher": 0.9165049642324448,
+   "gen_ppl": 130.71038021334434,
+   "entropy": 4.040115219540894,
+   "gen_ppl_teacher": 115.28952299392394,
+   "entropy_teacher": 4.1388230146840215,
+   "sample": "[CLS] that the ' s is. [CLS] but this is just a deal that have as well like and this being in u. [CLS] and for they are now as around have through on the world and only on the day, much of one food the state washington in around this month, that the country will",
+   "step": 50000
+  },
+  {
+   "agree_teacher": 0.72137451171875,
+   "kl_teacher": 0.8002082854509354,
+   "gen_ppl": 129.4371226792753,
+   "entropy": 4.052857742644846,
+   "gen_ppl_teacher": 115.28952299392394,
+   "entropy_teacher": 4.1388230146840215,
+   "sample": "[CLS] that that ' s quarter. [CLS] but this is just a deal that have as well like and this being in november. [CLS] and for they are now as around have gone on the world and only on the day, much of one food the state washington in around this month, that the country will",
+   "step": 75000
+  },
+  {
+   "agree_teacher": 0.7344970703125,
+   "kl_teacher": 0.7369948849081993,
+   "gen_ppl": 127.958772130967,
+   "entropy": 4.061247071251273,
+   "gen_ppl_teacher": 115.28952299392394,
+   "entropy_teacher": 4.1388230146840215,
+   "sample": "[CLS] that men ' s quarter. [CLS] but this is just a deal that have as well like and this being in u. [CLS] and for the are now team around have through on the world and only on the day, much of one food the state washington in around this month, that the country will",
+   "step": 100000
+  },
+  {
+   "agree_teacher": 0.744873046875,
+   "kl_teacher": 0.6927711889147758,
+   "gen_ppl": 126.12620552950746,
+   "entropy": 4.06498334184289,
+   "gen_ppl_teacher": 115.28952299392394,
+   "entropy_teacher": 4.1388230146840215,
+   "sample": "[CLS] that men ' s quarter. [CLS] but this is just a deal that have as well like and this being in u. [CLS] and for the are now as around 5 through on the world and only on the day, much of one food the in washington in around this month, that the country will",
+   "step": 125000
+  },
+  {
+   "agree_teacher": 0.7486572265625,
+   "kl_teacher": 0.6650393381714821,
+   "gen_ppl": 127.54075366215325,
+   "entropy": 4.076125257648528,
+   "gen_ppl_teacher": 115.28952299392394,
+   "entropy_teacher": 4.1388230146840215,
+   "sample": "[CLS] that men ' s quarter. [CLS] but this is just a deal that have as well like and this is in young. [CLS] and for the are now as around that more than the world and only on the house, much of one food the in washington in from this month, that the country will",
+   "step": 150000
+  }
+ ]
+}

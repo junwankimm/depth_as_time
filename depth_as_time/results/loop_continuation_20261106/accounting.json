@@ -1,0 +1,63 @@
+{
+  "jobs": [
+    {
+      "job_id": 224549,
+      "state": "COMPLETED",
+      "seconds": 60,
+      "exit_code": "0:0",
+      "allocated": "billing=24,cpu=8,gres/gpu:b200=1,gres/gpu=1,mem=64G,node=1"
+    },
+    {
+      "job_id": 224551,
+      "state": "COMPLETED",
+      "seconds": 523,
+      "exit_code": "0:0",
+      "allocated": "billing=24,cpu=8,gres/gpu:b200=1,gres/gpu=1,mem=64G,node=1"
+    },
+    {
+      "job_id": 224552,
+      "state": "COMPLETED",
+      "seconds": 607,
+      "exit_code": "0:0",
+      "allocated": "billing=24,cpu=8,gres/gpu:b200=1,gres/gpu=1,mem=64G,node=1"
+    },
+    {
+      "job_id": 224572,
+      "state": "COMPLETED",
+      "seconds": 606,
+      "exit_code": "0:0",
+      "allocated": "billing=24,cpu=8,gres/gpu:b200=1,gres/gpu=1,mem=64G,node=1"
+    },
+    {
+      "job_id": 224573,
+      "state": "COMPLETED",
+      "seconds": 196,
+      "exit_code": "0:0",
+      "allocated": "billing=24,cpu=8,gres/gpu:b200=1,gres/gpu=1,mem=64G,node=1"
+    },
+    {
+      "job_id": 224589,
+      "state": "COMPLETED",
+      "seconds": 183,
+      "exit_code": "0:0",
+      "allocated": "billing=24,cpu=8,gres/gpu:b200=1,gres/gpu=1,mem=64G,node=1"
+    },
+    {
+      "job_id": 224590,
+      "state": "COMPLETED",
+      "seconds": 85,
+      "exit_code": "0:0",
+      "allocated": "billing=24,cpu=8,gres/gpu:b200=1,gres/gpu=1,mem=64G,node=1"
+    },
+    {
+      "job_id": 224591,
+      "state": "COMPLETED",
+      "seconds": 77,
+      "exit_code": "0:0",
+      "allocated": "billing=24,cpu=8,gres/gpu:b200=1,gres/gpu=1,mem=64G,node=1"
+    }
+  ],
+  "allocated_gpu_seconds": 2337,
+  "allocated_gpu_hours": 0.6491666666666667,
+  "scope": "All eight allocations one GPU beta_test/test; CPU cached MAUVE excluded; no test SU rate assumed."
+}

@@ -1,0 +1,38 @@
+{
+  "exports": {
+    "4": {
+      "path": "compact256_pruned_gelu.safetensors",
+      "bytes": 340387480,
+      "sha256": "dc69f5ec50b0d0fd4a7360592e92261df5980dc9556595c7f157dacd0d84d33f",
+      "parameters": 85093970
+    },
+    "5": {
+      "path": "compact256_pruned_gelu_successor.safetensors",
+      "bytes": 340387480,
+      "sha256": "5a54d84ba8d401066fe6766a3d8bfbacfbf3338837c6e9f1e41a0743fed6650d",
+      "parameters": 85093970
+    }
+  },
+  "fit_seed": 61881,
+  "fit_sequences": 8,
+  "means_sha256": "50e136b92ca7245f5e631be6fe11de858bd3fdf7770e4c4018ea5e251ec0954f",
+  "trained_sources": {
+    "4": {
+      "sha256": "29c6acea7318d13cca499e6e2301e9d1d9953ed59df1408c7ae0335f02b7e71e",
+      "path": "/ddn/scratch/nyu/awg4562/flm/depth_as_time/results/continuation_20261103/owt_pilot_seed0/anchor4/checkpoint_step10000.pt",
+      "parameters": 89422162
+    },
+    "5": {
+      "sha256": "cc62353358793e87785d1689d1d6668df0cd0463405a56d4a2cc68a6567fb057",
+      "path": "/ddn/scratch/nyu/awg4562/flm/depth_as_time/results/continuation_20261103/owt_pilot_seed0/anchor5/checkpoint_step10000.pt",
+      "parameters": 89422162
+    },
+    "0": {
+      "sha256": "2038cc3823108ec431c2c850259bd9181bd0d26b29f02906a8091fb068ee3749",
+      "path": "/ddn/scratch/nyu/awg4562/flm/depth_as_time/results/continuation_20261103/owt_damage_anchor0_seed0/anchor0/checkpoint_step10000.pt",
+      "parameters": 89422162
+    }
+  },
+  "protocol_sha256": "44667af875c523d20d601c791282bff7b7957e1da3fd6b31541759f1d8598d7c",
+  "source_sha256": "33fbe9ee4d98e79d5b87cbbe860a7ec6b65e17acc386ce799714306259f68b72"
+}

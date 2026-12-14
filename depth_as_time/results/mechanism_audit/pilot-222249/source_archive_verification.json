@@ -1,0 +1,14 @@
+{
+  "all_runtime_python_hashes_match": true,
+  "extra_files_sha256": {
+    "depth_as_time/slurm/mechanism_audit.sbatch": "c0ec01a236ee5643c440f5fa4cdb136d917e3b2e3999297a7fa6df46cc997e69",
+    "depth_as_time/slurm/env.sh": "4543bac497640c0449600c0914e8b66eca08cb590114f81f141a27bd8a926cc6",
+    "depth_as_time/summarize_mechanism_audit.py": "e25d680f881e1eefe52f97c0422f7fe19eef96fe8169e1812cfa58e94866e086"
+  },
+  "container_path": "/ddn/scratch/nyu/awg4562/containers/pytorch_26.06-py3.sqsh",
+  "venv_path": "/ddn/scratch/nyu/awg4562/envs/flm",
+  "container_stat": {
+    "size": 23453548544,
+    "mtime_ns": 1792109727000000000
+  }
+}

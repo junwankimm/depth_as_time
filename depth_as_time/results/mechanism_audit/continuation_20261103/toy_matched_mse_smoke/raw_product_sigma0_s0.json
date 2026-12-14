@@ -1,0 +1,100 @@
+{
+  "tag": "raw_product_sigma0_s0",
+  "config": "dep_c8",
+  "coupling": "product",
+  "sigma": 0.0,
+  "readout": "raw",
+  "codebook": [
+    [
+      2,
+      13,
+      10,
+      14,
+      8,
+      9,
+      15,
+      11
+    ],
+    [
+      6,
+      13,
+      8,
+      0,
+      12,
+      11,
+      13,
+      2
+    ],
+    [
+      10,
+      8,
+      8,
+      14,
+      4,
+      13,
+      10,
+      0
+    ],
+    [
+      13,
+      10,
+      8,
+      4,
+      4,
+      0,
+      1,
+      0
+    ]
+  ],
+  "args": {
+    "seed": 0,
+    "data_seed": 0,
+    "n_blocks": 8,
+    "hidden": 128,
+    "flm_steps": 100,
+    "fmlm_steps": 100,
+    "batch_size": 1024,
+    "lr": 0.0003,
+    "ema": 0.999,
+    "ode_steps": 200,
+    "n_probe": 64,
+    "out": "depth_as_time/results/mechanism_audit/continuation_20261103/toy_matched_mse_smoke",
+    "length": 8
+  },
+  "flm_initial_sha256": "5b44fea57acf07e9872dcbd4d257d3d04501e3f14484ba278952e8f01e538e9f",
+  "flm_seconds": 2.5015912940725684,
+  "fmlm_initial_sha256": "1a6a4e578a7e0d2b8d1c25dbc479d716585d8b8bb8c4991c275c4a30a04ab47a",
+  "fmlm_seconds": 4.608387383166701,
+  "endpoint_normalized_mse_exact": 0.9953103065490723,
+  "endpoint_agree_exact": 0.0,
+  "endpoint_token_agree_exact": 0.259765625,
+  "decoded_mode_validity": 0.0,
+  "exact_flow_decoded_mode_validity": 1.0,
+  "validity_note": "Argmax-rendered center support, not continuous density support",
+  "ode_coarse_fine_normalized_mse": 0.0,
+  "ode_grid": "uniform physical time; training still uses original categorical LUT",
+  "ode_coarse_fine_token_agreement": 1.0,
+  "raw_readout_mse_to_final": [
+    3.3296152501804954e-09,
+    2.7451443340709147e-09,
+    2.115378094913467e-09,
+    1.6408546743562624e-09,
+    1.2551570893748476e-09,
+    9.176296944524154e-10,
+    5.974700734157068e-10,
+    3.714758500805715e-10,
+    0.0
+  ],
+  "raw_readout_agreement_to_final": [
+    0.994140625,
+    0.994140625,
+    0.994140625,
+    0.994140625,
+    0.998046875,
+    0.994140625,
+    1.0,
+    0.99609375,
+    1.0
+  ],
+  "native_final_max_error": 0.0
+}

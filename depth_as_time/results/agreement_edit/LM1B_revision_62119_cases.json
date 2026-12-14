@@ -1,0 +1,3252 @@
+[
+  {
+    "seq": 0,
+    "subject_index": 122,
+    "verb_index": 123,
+    "subject": "it",
+    "verb": "does",
+    "requested": "they",
+    "wanted": "do",
+    "original_tokens": [
+      "never",
+      "come",
+      "if",
+      "it",
+      "does",
+      "no",
+      "time",
+      "."
+    ],
+    "proposals": {
+      "original": "comes",
+      "early": "years",
+      "late": "years",
+      "early_sham": "years",
+      "late_sham": "years"
+    }
+  },
+  {
+    "seq": 1,
+    "subject_index": 61,
+    "verb_index": 62,
+    "subject": "he",
+    "verb": "has",
+    "requested": "they",
+    "wanted": "have",
+    "original_tokens": [
+      "the",
+      "world",
+      ",",
+      "he",
+      "has",
+      "spoken",
+      ",",
+      "the"
+    ],
+    "proposals": {
+      "original": "##ing",
+      "early": "knew",
+      "late": "##ing",
+      "early_sham": "##ing",
+      "late_sham": "##ing"
+    }
+  },
+  {
+    "seq": 2,
+    "subject_index": 86,
+    "verb_index": 87,
+    "subject": "he",
+    "verb": "has",
+    "requested": "they",
+    "wanted": "have",
+    "original_tokens": [
+      "in",
+      "was",
+      "when",
+      "he",
+      "has",
+      "got",
+      "a",
+      "1"
+    ],
+    "proposals": {
+      "original": "was",
+      "early": "finally",
+      "late": "finally",
+      "early_sham": ",",
+      "late_sham": "finally"
+    }
+  },
+  {
+    "seq": 3,
+    "subject_index": 117,
+    "verb_index": 118,
+    "subject": "they",
+    "verb": "have",
+    "requested": "he",
+    "wanted": "has",
+    "original_tokens": [
+      "s",
+      "press",
+      "and",
+      "they",
+      "have",
+      "already",
+      "also",
+      "made"
+    ],
+    "proposals": {
+      "original": ",",
+      "early": ",",
+      "late": ",",
+      "early_sham": ",",
+      "late_sham": ","
+    }
+  },
+  {
+    "seq": 4,
+    "subject_index": 66,
+    "verb_index": 67,
+    "subject": "he",
+    "verb": "has",
+    "requested": "they",
+    "wanted": "have",
+    "original_tokens": [
+      "the",
+      "time",
+      "telegraph",
+      "he",
+      "has",
+      "been",
+      "doing",
+      ","
+    ],
+    "proposals": {
+      "original": "into",
+      "early": "into",
+      "late": "into",
+      "early_sham": "into",
+      "late_sham": "into"
+    }
+  },
+  {
+    "seq": 5,
+    "subject_index": 22,
+    "verb_index": 23,
+    "subject": "it",
+    "verb": "was",
+    "requested": "they",
+    "wanted": "were",
+    "original_tokens": [
+      "was",
+      ".",
+      "[CLS]",
+      "it",
+      "was",
+      "that",
+      "in",
+      "the"
+    ],
+    "proposals": {
+      "original": "added",
+      "early": "nine",
+      "late": "added",
+      "early_sham": "added",
+      "late_sham": "added"
+    }
+  },
+  {
+    "seq": 10,
+    "subject_index": 50,
+    "verb_index": 51,
+    "subject": "they",
+    "verb": "have",
+    "requested": "he",
+    "wanted": "has",
+    "original_tokens": [
+      "stuff",
+      "at",
+      "what",
+      "they",
+      "have",
+      "down",
+      "more",
+      "inc"
+    ],
+    "proposals": {
+      "original": "even",
+      "early": "even",
+      "late": "even",
+      "early_sham": "even",
+      "late_sham": "even"
+    }
+  },
+  {
+    "seq": 12,
+    "subject_index": 89,
+    "verb_index": 90,
+    "subject": "it",
+    "verb": "is",
+    "requested": "they",
+    "wanted": "are",
+    "original_tokens": [
+      "in",
+      "between",
+      "or",
+      "it",
+      "is",
+      "not",
+      "just",
+      "one"
+    ],
+    "proposals": {
+      "original": "-",
+      "early": "-",
+      "late": "-",
+      "early_sham": "-",
+      "late_sham": "-"
+    }
+  },
+  {
+    "seq": 13,
+    "subject_index": 30,
+    "verb_index": 31,
+    "subject": "it",
+    "verb": "was",
+    "requested": "they",
+    "wanted": "were",
+    "original_tokens": [
+      "he",
+      "says",
+      ",",
+      "it",
+      "was",
+      "thought",
+      "that",
+      "the"
+    ],
+    "proposals": {
+      "original": "seems",
+      "early": "are",
+      "late": "are",
+      "early_sham": "seems",
+      "late_sham": "seems"
+    }
+  },
+  {
+    "seq": 14,
+    "subject_index": 20,
+    "verb_index": 21,
+    "subject": "they",
+    "verb": "have",
+    "requested": "he",
+    "wanted": "has",
+    "original_tokens": [
+      "-",
+      "-",
+      "cut",
+      "they",
+      "have",
+      "too",
+      "big",
+      "and"
+    ],
+    "proposals": {
+      "original": "need",
+      "early": ",",
+      "late": ",",
+      "early_sham": "need",
+      "late_sham": "need"
+    }
+  },
+  {
+    "seq": 20,
+    "subject_index": 80,
+    "verb_index": 81,
+    "subject": "they",
+    "verb": "were",
+    "requested": "he",
+    "wanted": "was",
+    "original_tokens": [
+      "night",
+      ".",
+      "[CLS]",
+      "they",
+      "were",
+      "soon",
+      "after",
+      "why"
+    ],
+    "proposals": {
+      "original": "grille",
+      "early": "incense",
+      "late": "grille",
+      "early_sham": "came",
+      "late_sham": "grille"
+    }
+  },
+  {
+    "seq": 22,
+    "subject_index": 93,
+    "verb_index": 94,
+    "subject": "it",
+    "verb": "was",
+    "requested": "they",
+    "wanted": "were",
+    "original_tokens": [
+      "company",
+      ".",
+      "[CLS]",
+      "it",
+      "was",
+      "far",
+      "from",
+      "the"
+    ],
+    "proposals": {
+      "original": "has",
+      "early": "have",
+      "late": "have",
+      "early_sham": "also",
+      "late_sham": "has"
+    }
+  },
+  {
+    "seq": 24,
+    "subject_index": 116,
+    "verb_index": 117,
+    "subject": "it",
+    "verb": "is",
+    "requested": "they",
+    "wanted": "are",
+    "original_tokens": [
+      "in",
+      "cases",
+      "where",
+      "it",
+      "is",
+      "an",
+      "event",
+      "."
+    ],
+    "proposals": {
+      "original": "said",
+      "early": "said",
+      "late": "said",
+      "early_sham": "said",
+      "late_sham": "said"
+    }
+  },
+  {
+    "seq": 25,
+    "subject_index": 66,
+    "verb_index": 67,
+    "subject": "it",
+    "verb": "is",
+    "requested": "they",
+    "wanted": "are",
+    "original_tokens": [
+      "house",
+      ".",
+      "[CLS]",
+      "it",
+      "is",
+      "not",
+      "the",
+      "case"
+    ],
+    "proposals": {
+      "original": "'",
+      "early": "get",
+      "late": "'",
+      "early_sham": "get",
+      "late_sham": "'"
+    }
+  },
+  {
+    "seq": 26,
+    "subject_index": 60,
+    "verb_index": 61,
+    "subject": "he",
+    "verb": "was",
+    "requested": "they",
+    "wanted": "were",
+    "original_tokens": [
+      "##ing",
+      "her",
+      "that",
+      "he",
+      "was",
+      "ve",
+      "believe",
+      "was"
+    ],
+    "proposals": {
+      "original": "'",
+      "early": "'",
+      "late": "'",
+      "early_sham": "'",
+      "late_sham": "'"
+    }
+  },
+  {
+    "seq": 27,
+    "subject_index": 66,
+    "verb_index": 67,
+    "subject": "it",
+    "verb": "is",
+    "requested": "they",
+    "wanted": "are",
+    "original_tokens": [
+      "over",
+      "this",
+      "year",
+      "it",
+      "is",
+      "not",
+      "going",
+      "to"
+    ],
+    "proposals": {
+      "original": "$",
+      "early": "$",
+      "late": "are",
+      "early_sham": "$",
+      "late_sham": "$"
+    }
+  },
+  {
+    "seq": 28,
+    "subject_index": 9,
+    "verb_index": 10,
+    "subject": "they",
+    "verb": "are",
+    "requested": "he",
+    "wanted": "is",
+    "original_tokens": [
+      "with",
+      ",",
+      "and",
+      "they",
+      "are",
+      "safe",
+      "and",
+      "st"
+    ],
+    "proposals": {
+      "original": "say",
+      "early": "many",
+      "late": "many",
+      "early_sham": "many",
+      "late_sham": "say"
+    }
+  },
+  {
+    "seq": 29,
+    "subject_index": 112,
+    "verb_index": 113,
+    "subject": "it",
+    "verb": "is",
+    "requested": "they",
+    "wanted": "are",
+    "original_tokens": [
+      "[CLS]",
+      "has",
+      "said",
+      "it",
+      "is",
+      "part",
+      "to",
+      "the"
+    ],
+    "proposals": {
+      "original": "was",
+      "early": "me",
+      "late": "are",
+      "early_sham": "was",
+      "late_sham": "was"
+    }
+  },
+  {
+    "seq": 30,
+    "subject_index": 82,
+    "verb_index": 83,
+    "subject": "she",
+    "verb": "is",
+    "requested": "they",
+    "wanted": "are",
+    "original_tokens": [
+      "by",
+      "far",
+      ",",
+      "she",
+      "is",
+      "interested",
+      "not",
+      "only"
+    ],
+    "proposals": {
+      "original": "has",
+      "early": "able",
+      "late": "could",
+      "early_sham": "has",
+      "late_sham": "has"
+    }
+  },
+  {
+    "seq": 31,
+    "subject_index": 51,
+    "verb_index": 52,
+    "subject": "it",
+    "verb": "is",
+    "requested": "they",
+    "wanted": "are",
+    "original_tokens": [
+      ".",
+      "[CLS]",
+      "and",
+      "it",
+      "is",
+      "expected",
+      "on",
+      "but"
+    ],
+    "proposals": {
+      "original": "he",
+      "early": "are",
+      "late": "he",
+      "early_sham": "he",
+      "late_sham": "he"
+    }
+  },
+  {
+    "seq": 32,
+    "subject_index": 45,
+    "verb_index": 46,
+    "subject": "it",
+    "verb": "was",
+    "requested": "they",
+    "wanted": "were",
+    "original_tokens": [
+      ".",
+      "[CLS]",
+      "no",
+      "it",
+      "was",
+      "surprised",
+      "that",
+      "by"
+    ],
+    "proposals": {
+      "original": "i",
+      "early": "all",
+      "late": "i",
+      "early_sham": "i",
+      "late_sham": "i"
+    }
+  },
+  {
+    "seq": 33,
+    "subject_index": 50,
+    "verb_index": 51,
+    "subject": "they",
+    "verb": "have",
+    "requested": "he",
+    "wanted": "has",
+    "original_tokens": [
+      "lifetime",
+      "-",
+      "-",
+      "they",
+      "have",
+      "then",
+      "to",
+      "have"
+    ],
+    "proposals": {
+      "original": "he",
+      "early": "he",
+      "late": "he",
+      "early_sham": "live",
+      "late_sham": "we"
+    }
+  },
+  {
+    "seq": 34,
+    "subject_index": 96,
+    "verb_index": 97,
+    "subject": "he",
+    "verb": "was",
+    "requested": "they",
+    "wanted": "were",
+    "original_tokens": [
+      "three",
+      "call",
+      ",",
+      "he",
+      "was",
+      "on",
+      "the",
+      "top"
+    ],
+    "proposals": {
+      "original": "finished",
+      "early": "work",
+      "late": "work",
+      "early_sham": "finished",
+      "late_sham": "no"
+    }
+  },
+  {
+    "seq": 35,
+    "subject_index": 79,
+    "verb_index": 80,
+    "subject": "it",
+    "verb": "is",
+    "requested": "they",
+    "wanted": "are",
+    "original_tokens": [
+      "by",
+      "the",
+      "time",
+      "it",
+      "is",
+      "they",
+      "are",
+      "now"
+    ],
+    "proposals": {
+      "original": "comes",
+      "early": "know",
+      "late": "leave",
+      "early_sham": "leaves",
+      "late_sham": "arrives"
+    }
+  },
+  {
+    "seq": 36,
+    "subject_index": 40,
+    "verb_index": 41,
+    "subject": "we",
+    "verb": "are",
+    "requested": "he",
+    "wanted": "is",
+    "original_tokens": [
+      ".",
+      "[CLS]",
+      "but",
+      "we",
+      "are",
+      "not",
+      "by",
+      "much"
+    ],
+    "proposals": {
+      "original": "the",
+      "early": "has",
+      "late": "the",
+      "early_sham": "were",
+      "late_sham": "the"
+    }
+  },
+  {
+    "seq": 37,
+    "subject_index": 100,
+    "verb_index": 101,
+    "subject": "it",
+    "verb": "is",
+    "requested": "they",
+    "wanted": "are",
+    "original_tokens": [
+      "of",
+      "course",
+      ",",
+      "it",
+      "is",
+      "a",
+      "really",
+      "that"
+    ],
+    "proposals": {
+      "original": "should",
+      "early": "should",
+      "late": "should",
+      "early_sham": "and",
+      "late_sham": "should"
+    }
+  },
+  {
+    "seq": 38,
+    "subject_index": 109,
+    "verb_index": 110,
+    "subject": "it",
+    "verb": "was",
+    "requested": "they",
+    "wanted": "were",
+    "original_tokens": [
+      ",",
+      "who",
+      "said",
+      "it",
+      "was",
+      "the",
+      "final",
+      "well"
+    ],
+    "proposals": {
+      "original": "is",
+      "early": "in",
+      "late": "knew",
+      "early_sham": "is",
+      "late_sham": "is"
+    }
+  },
+  {
+    "seq": 39,
+    "subject_index": 40,
+    "verb_index": 41,
+    "subject": "we",
+    "verb": "are",
+    "requested": "he",
+    "wanted": "is",
+    "original_tokens": [
+      "morning",
+      ".",
+      "[CLS]",
+      "we",
+      "are",
+      "up",
+      "to",
+      "what"
+    ],
+    "proposals": {
+      "original": "stand",
+      "early": "stood",
+      "late": "stood",
+      "early_sham": "put",
+      "late_sham": "stand"
+    }
+  },
+  {
+    "seq": 40,
+    "subject_index": 96,
+    "verb_index": 97,
+    "subject": "they",
+    "verb": "have",
+    "requested": "he",
+    "wanted": "has",
+    "original_tokens": [
+      "to",
+      "prove",
+      "that",
+      "they",
+      "have",
+      "not",
+      "put",
+      "or"
+    ],
+    "proposals": {
+      "original": "were",
+      "early": "is",
+      "late": "can",
+      "early_sham": "can",
+      "late_sham": "can"
+    }
+  },
+  {
+    "seq": 44,
+    "subject_index": 59,
+    "verb_index": 61,
+    "subject": "they",
+    "verb": "have",
+    "requested": "he",
+    "wanted": "has",
+    "original_tokens": [
+      "12",
+      ",",
+      "but",
+      "they",
+      "also",
+      "have",
+      "said",
+      "he",
+      "will"
+    ],
+    "proposals": {
+      "original": "he",
+      "early": "he",
+      "late": "he",
+      "early_sham": "he",
+      "late_sham": "he"
+    }
+  },
+  {
+    "seq": 45,
+    "subject_index": 14,
+    "verb_index": 15,
+    "subject": "he",
+    "verb": "was",
+    "requested": "they",
+    "wanted": "were",
+    "original_tokens": [
+      "but",
+      ".",
+      "[CLS]",
+      "he",
+      "was",
+      "of",
+      "that",
+      "day"
+    ],
+    "proposals": {
+      "original": "%",
+      "early": "started",
+      "late": "%",
+      "early_sham": "top",
+      "late_sham": "%"
+    }
+  },
+  {
+    "seq": 46,
+    "subject_index": 98,
+    "verb_index": 99,
+    "subject": "we",
+    "verb": "have",
+    "requested": "he",
+    "wanted": "has",
+    "original_tokens": [
+      "it",
+      ".",
+      "[CLS]",
+      "we",
+      "have",
+      "won",
+      "to",
+      "the"
+    ],
+    "proposals": {
+      "original": "never",
+      "early": "got",
+      "late": "has",
+      "early_sham": "never",
+      "late_sham": "got"
+    }
+  },
+  {
+    "seq": 48,
+    "subject_index": 72,
+    "verb_index": 73,
+    "subject": "it",
+    "verb": "is",
+    "requested": "they",
+    "wanted": "are",
+    "original_tokens": [
+      "board",
+      "rules",
+      ",",
+      "it",
+      "is",
+      "now",
+      "take",
+      "1"
+    ],
+    "proposals": {
+      "original": "##ʼ",
+      "early": "fed",
+      "late": "earn",
+      "early_sham": "fed",
+      "late_sham": "earn"
+    }
+  },
+  {
+    "seq": 54,
+    "subject_index": 44,
+    "verb_index": 45,
+    "subject": "they",
+    "verb": "were",
+    "requested": "he",
+    "wanted": "was",
+    "original_tokens": [
+      "a",
+      "by",
+      "less",
+      "they",
+      "were",
+      "right",
+      ".",
+      "[CLS]"
+    ],
+    "proposals": {
+      "original": "the",
+      "early": "the",
+      "late": "the",
+      "early_sham": "the",
+      "late_sham": "the"
+    }
+  },
+  {
+    "seq": 56,
+    "subject_index": 34,
+    "verb_index": 35,
+    "subject": "it",
+    "verb": "has",
+    "requested": "they",
+    "wanted": "have",
+    "original_tokens": [
+      "for",
+      "the",
+      "most",
+      "it",
+      "has",
+      "set",
+      "in",
+      "at"
+    ],
+    "proposals": {
+      "original": ".",
+      "early": ".",
+      "late": ".",
+      "early_sham": "had",
+      "late_sham": "."
+    }
+  },
+  {
+    "seq": 57,
+    "subject_index": 58,
+    "verb_index": 59,
+    "subject": "they",
+    "verb": "are",
+    "requested": "he",
+    "wanted": "is",
+    "original_tokens": [
+      "##tour",
+      "##s",
+      "while",
+      "they",
+      "are",
+      "with",
+      "a",
+      "bunch"
+    ],
+    "proposals": {
+      "original": "will",
+      "early": "will",
+      "late": "will",
+      "early_sham": "will",
+      "late_sham": "will"
+    }
+  },
+  {
+    "seq": 58,
+    "subject_index": 83,
+    "verb_index": 84,
+    "subject": "he",
+    "verb": "was",
+    "requested": "they",
+    "wanted": "were",
+    "original_tokens": [
+      "1",
+      "in",
+      "when",
+      "he",
+      "was",
+      "his",
+      "run",
+      "mate"
+    ],
+    "proposals": {
+      "original": "back",
+      "early": "came",
+      "late": "back",
+      "early_sham": "does",
+      "late_sham": "back"
+    }
+  },
+  {
+    "seq": 59,
+    "subject_index": 6,
+    "verb_index": 7,
+    "subject": "he",
+    "verb": "was",
+    "requested": "they",
+    "wanted": "were",
+    "original_tokens": [
+      "again",
+      "'",
+      "s",
+      "he",
+      "was",
+      "army",
+      ".",
+      "."
+    ],
+    "proposals": {
+      "original": "##al",
+      "early": "for",
+      "late": "##al",
+      "early_sham": "\"",
+      "late_sham": "##al"
+    }
+  },
+  {
+    "seq": 60,
+    "subject_index": 1,
+    "verb_index": 2,
+    "subject": "it",
+    "verb": "has",
+    "requested": "they",
+    "wanted": "have",
+    "original_tokens": [
+      "[CLS]",
+      "it",
+      "has",
+      "had",
+      "a",
+      "power"
+    ],
+    "proposals": {
+      "original": "and",
+      "early": "and",
+      "late": "and",
+      "early_sham": "and",
+      "late_sham": "and"
+    }
+  },
+  {
+    "seq": 61,
+    "subject_index": 44,
+    "verb_index": 45,
+    "subject": "they",
+    "verb": "have",
+    "requested": "he",
+    "wanted": "has",
+    "original_tokens": [
+      "s",
+      "fault",
+      ",",
+      "they",
+      "have",
+      "better",
+      "?",
+      "[CLS]"
+    ],
+    "proposals": {
+      "original": "say",
+      "early": "say",
+      "late": "say",
+      "early_sham": "will",
+      "late_sham": "say"
+    }
+  },
+  {
+    "seq": 62,
+    "subject_index": 93,
+    "verb_index": 94,
+    "subject": "he",
+    "verb": "was",
+    "requested": "they",
+    "wanted": "were",
+    "original_tokens": [
+      ".",
+      "[CLS]",
+      "green",
+      "he",
+      "was",
+      "just",
+      "because",
+      "people"
+    ],
+    "proposals": {
+      "original": "about",
+      "early": "laughed",
+      "late": "about",
+      "early_sham": "a",
+      "late_sham": "about"
+    }
+  },
+  {
+    "seq": 66,
+    "subject_index": 40,
+    "verb_index": 41,
+    "subject": "he",
+    "verb": "was",
+    "requested": "they",
+    "wanted": "were",
+    "original_tokens": [
+      "over",
+      ".",
+      "that",
+      "he",
+      "was",
+      "this",
+      "though",
+      "his"
+    ],
+    "proposals": {
+      "original": "when",
+      "early": "when",
+      "late": "when",
+      "early_sham": "when",
+      "late_sham": "when"
+    }
+  },
+  {
+    "seq": 68,
+    "subject_index": 49,
+    "verb_index": 50,
+    "subject": "they",
+    "verb": "have",
+    "requested": "he",
+    "wanted": "has",
+    "original_tokens": [
+      "of",
+      "this",
+      ";",
+      "they",
+      "have",
+      "the",
+      "first",
+      "day"
+    ],
+    "proposals": {
+      "original": "get",
+      "early": "than",
+      "late": "from",
+      "early_sham": "get",
+      "late_sham": "get"
+    }
+  },
+  {
+    "seq": 69,
+    "subject_index": 11,
+    "verb_index": 12,
+    "subject": "they",
+    "verb": "are",
+    "requested": "he",
+    "wanted": "is",
+    "original_tokens": [
+      "and",
+      "##a",
+      "said",
+      "they",
+      "are",
+      "planning",
+      "to",
+      "play"
+    ],
+    "proposals": {
+      "original": "were",
+      "early": "expects",
+      "late": "expects",
+      "early_sham": "up",
+      "late_sham": "up"
+    }
+  },
+  {
+    "seq": 70,
+    "subject_index": 99,
+    "verb_index": 100,
+    "subject": "it",
+    "verb": "was",
+    "requested": "they",
+    "wanted": "were",
+    "original_tokens": [
+      "more",
+      ".",
+      "[CLS]",
+      "it",
+      "was",
+      "out",
+      "this",
+      "year"
+    ],
+    "proposals": {
+      "original": "turns",
+      "early": "the",
+      "late": "the",
+      "early_sham": "the",
+      "late_sham": "the"
+    }
+  },
+  {
+    "seq": 71,
+    "subject_index": 116,
+    "verb_index": 117,
+    "subject": "we",
+    "verb": "have",
+    "requested": "he",
+    "wanted": "has",
+    "original_tokens": [
+      ".",
+      "[CLS]",
+      "since",
+      "we",
+      "have",
+      "been",
+      "in",
+      "on"
+    ],
+    "proposals": {
+      "original": "never",
+      "early": "set",
+      "late": "has",
+      "early_sham": "had",
+      "late_sham": "never"
+    }
+  },
+  {
+    "seq": 72,
+    "subject_index": 101,
+    "verb_index": 102,
+    "subject": "he",
+    "verb": "was",
+    "requested": "they",
+    "wanted": "were",
+    "original_tokens": [
+      "the",
+      "fourth",
+      "and",
+      "he",
+      "was",
+      "made",
+      "aware",
+      "of"
+    ],
+    "proposals": {
+      "original": ",",
+      "early": ",",
+      "late": "even",
+      "early_sham": "even",
+      "late_sham": ","
+    }
+  },
+  {
+    "seq": 73,
+    "subject_index": 80,
+    "verb_index": 81,
+    "subject": "it",
+    "verb": "is",
+    "requested": "they",
+    "wanted": "are",
+    "original_tokens": [
+      "[CLS]",
+      "out",
+      "of",
+      "it",
+      "is",
+      "an",
+      "american",
+      "game"
+    ],
+    "proposals": {
+      "original": "-",
+      "early": "-",
+      "late": "-",
+      "early_sham": "-",
+      "late_sham": "-"
+    }
+  },
+  {
+    "seq": 74,
+    "subject_index": 83,
+    "verb_index": 84,
+    "subject": "it",
+    "verb": "is",
+    "requested": "they",
+    "wanted": "are",
+    "original_tokens": [
+      "s",
+      "true",
+      ",",
+      "it",
+      "is",
+      "it",
+      "to",
+      "a"
+    ],
+    "proposals": {
+      "original": "\"",
+      "early": "\"",
+      "late": "\"",
+      "early_sham": "of",
+      "late_sham": "\""
+    }
+  },
+  {
+    "seq": 77,
+    "subject_index": 6,
+    "verb_index": 7,
+    "subject": "they",
+    "verb": "are",
+    "requested": "he",
+    "wanted": "is",
+    "original_tokens": [
+      "[CLS]",
+      "however",
+      ",",
+      "they",
+      "are",
+      "no",
+      "longer",
+      "in"
+    ],
+    "proposals": {
+      "original": "in",
+      "early": "in",
+      "late": "in",
+      "early_sham": "have",
+      "late_sham": "in"
+    }
+  },
+  {
+    "seq": 79,
+    "subject_index": 119,
+    "verb_index": 120,
+    "subject": "they",
+    "verb": "do",
+    "requested": "he",
+    "wanted": "does",
+    "original_tokens": [
+      "[CLS]",
+      "however",
+      ",",
+      "they",
+      "do",
+      ".",
+      "obama",
+      "and"
+    ],
+    "proposals": {
+      "original": "sen",
+      "early": "said",
+      "late": "said",
+      "early_sham": "'",
+      "late_sham": "sen"
+    }
+  },
+  {
+    "seq": 80,
+    "subject_index": 86,
+    "verb_index": 87,
+    "subject": "they",
+    "verb": "have",
+    "requested": "he",
+    "wanted": "has",
+    "original_tokens": [
+      "economic",
+      "##ly",
+      ",",
+      "they",
+      "have",
+      "made",
+      "a",
+      "difference"
+    ],
+    "proposals": {
+      "original": "people",
+      "early": "had",
+      "late": "people",
+      "early_sham": "u",
+      "late_sham": "people"
+    }
+  },
+  {
+    "seq": 82,
+    "subject_index": 12,
+    "verb_index": 13,
+    "subject": "it",
+    "verb": "was",
+    "requested": "they",
+    "wanted": "were",
+    "original_tokens": [
+      "their",
+      "last",
+      "year",
+      "it",
+      "was",
+      "to",
+      "the",
+      "best"
+    ],
+    "proposals": {
+      "original": ",",
+      "early": "do",
+      "late": "moved",
+      "early_sham": "moved",
+      "late_sham": ","
+    }
+  },
+  {
+    "seq": 83,
+    "subject_index": 72,
+    "verb_index": 73,
+    "subject": "it",
+    "verb": "has",
+    "requested": "they",
+    "wanted": "have",
+    "original_tokens": [
+      "in",
+      "many",
+      "ways",
+      "it",
+      "has",
+      "been",
+      ".",
+      "21"
+    ],
+    "proposals": {
+      "original": "he",
+      "early": "george",
+      "late": "he",
+      "early_sham": "finding",
+      "late_sham": "he"
+    }
+  },
+  {
+    "seq": 84,
+    "subject_index": 33,
+    "verb_index": 34,
+    "subject": "it",
+    "verb": "is",
+    "requested": "they",
+    "wanted": "are",
+    "original_tokens": [
+      "[CLS]",
+      "and",
+      "when",
+      "it",
+      "is",
+      "like",
+      "it",
+      "we"
+    ],
+    "proposals": {
+      "original": "sounds",
+      "early": "-",
+      "late": "feel",
+      "early_sham": "feels",
+      "late_sham": "feels"
+    }
+  },
+  {
+    "seq": 85,
+    "subject_index": 35,
+    "verb_index": 36,
+    "subject": "they",
+    "verb": "have",
+    "requested": "he",
+    "wanted": "has",
+    "original_tokens": [
+      "for",
+      "all",
+      "that",
+      "they",
+      "have",
+      "been",
+      "just",
+      "as"
+    ],
+    "proposals": {
+      "original": "years",
+      "early": "has",
+      "late": "years",
+      "early_sham": "economy",
+      "late_sham": "years"
+    }
+  },
+  {
+    "seq": 86,
+    "subject_index": 2,
+    "verb_index": 3,
+    "subject": "it",
+    "verb": "was",
+    "requested": "they",
+    "wanted": "were",
+    "original_tokens": [
+      "[CLS]",
+      "when",
+      "it",
+      "was",
+      "like",
+      "about",
+      "a"
+    ],
+    "proposals": {
+      "original": "felt",
+      "early": "feel",
+      "late": "felt",
+      "early_sham": "felt",
+      "late_sham": "felt"
+    }
+  },
+  {
+    "seq": 87,
+    "subject_index": 67,
+    "verb_index": 68,
+    "subject": "he",
+    "verb": "was",
+    "requested": "they",
+    "wanted": "were",
+    "original_tokens": [
+      "[CLS]",
+      "but",
+      "said",
+      "he",
+      "was",
+      "still",
+      "in",
+      "effect"
+    ],
+    "proposals": {
+      "original": "one",
+      "early": "were",
+      "late": "one",
+      "early_sham": "one",
+      "late_sham": "one"
+    }
+  },
+  {
+    "seq": 88,
+    "subject_index": 65,
+    "verb_index": 67,
+    "subject": "she",
+    "verb": "has",
+    "requested": "they",
+    "wanted": "have",
+    "original_tokens": [
+      "families",
+      ".",
+      "[CLS]",
+      "she",
+      "just",
+      "has",
+      "just",
+      "been",
+      "minutes"
+    ],
+    "proposals": {
+      "original": "for",
+      "early": "want",
+      "late": "for",
+      "early_sham": "for",
+      "late_sham": "for"
+    }
+  },
+  {
+    "seq": 90,
+    "subject_index": 115,
+    "verb_index": 116,
+    "subject": "it",
+    "verb": "has",
+    "requested": "they",
+    "wanted": "have",
+    "original_tokens": [
+      "will",
+      "all",
+      "be",
+      "it",
+      "has",
+      "i",
+      "let",
+      "you"
+    ],
+    "proposals": {
+      "original": "story",
+      "early": "story",
+      "late": "story",
+      "early_sham": "thinks",
+      "late_sham": "story"
+    }
+  },
+  {
+    "seq": 91,
+    "subject_index": 44,
+    "verb_index": 45,
+    "subject": "he",
+    "verb": "has",
+    "requested": "they",
+    "wanted": "have",
+    "original_tokens": [
+      "is",
+      "a",
+      "player",
+      "he",
+      "has",
+      "been",
+      "saying",
+      "it"
+    ],
+    "proposals": {
+      "original": "said",
+      "early": "he",
+      "late": "said",
+      "early_sham": "who",
+      "late_sham": "said"
+    }
+  },
+  {
+    "seq": 94,
+    "subject_index": 46,
+    "verb_index": 47,
+    "subject": "it",
+    "verb": "was",
+    "requested": "they",
+    "wanted": "were",
+    "original_tokens": [
+      "or",
+      ".",
+      "[CLS]",
+      "it",
+      "was",
+      "not",
+      ",",
+      "even"
+    ],
+    "proposals": {
+      "original": "real",
+      "early": "might",
+      "late": "real",
+      "early_sham": "real",
+      "late_sham": "real"
+    }
+  },
+  {
+    "seq": 95,
+    "subject_index": 61,
+    "verb_index": 62,
+    "subject": "they",
+    "verb": "have",
+    "requested": "he",
+    "wanted": "has",
+    "original_tokens": [
+      "##ers",
+      ".",
+      "[CLS]",
+      "they",
+      "have",
+      "asked",
+      "more",
+      "than"
+    ],
+    "proposals": {
+      "original": "did",
+      "early": "did",
+      "late": "did",
+      "early_sham": "did",
+      "late_sham": "did"
+    }
+  },
+  {
+    "seq": 96,
+    "subject_index": 65,
+    "verb_index": 66,
+    "subject": "it",
+    "verb": "was",
+    "requested": "they",
+    "wanted": "were",
+    "original_tokens": [
+      ",",
+      "then",
+      "everything",
+      "it",
+      "was",
+      ",",
+      "no",
+      "as"
+    ],
+    "proposals": {
+      "original": "now",
+      "early": "now",
+      "late": "now",
+      "early_sham": "tuesday",
+      "late_sham": "now"
+    }
+  },
+  {
+    "seq": 97,
+    "subject_index": 50,
+    "verb_index": 51,
+    "subject": "we",
+    "verb": "have",
+    "requested": "he",
+    "wanted": "has",
+    "original_tokens": [
+      "doing",
+      "it",
+      ",",
+      "we",
+      "have",
+      "our",
+      "go",
+      "to"
+    ],
+    "proposals": {
+      "original": "want",
+      "early": "who",
+      "late": "wants",
+      "early_sham": "deserve",
+      "late_sham": "deserve"
+    }
+  },
+  {
+    "seq": 98,
+    "subject_index": 107,
+    "verb_index": 108,
+    "subject": "we",
+    "verb": "are",
+    "requested": "he",
+    "wanted": "is",
+    "original_tokens": [
+      "[CLS]",
+      "but",
+      ",",
+      "we",
+      "are",
+      "aware",
+      "that",
+      "growth"
+    ],
+    "proposals": {
+      "original": "haven",
+      "early": "an",
+      "late": "an",
+      "early_sham": "haven",
+      "late_sham": "haven"
+    }
+  },
+  {
+    "seq": 101,
+    "subject_index": 86,
+    "verb_index": 87,
+    "subject": "it",
+    "verb": "is",
+    "requested": "they",
+    "wanted": "are",
+    "original_tokens": [
+      "a",
+      "deal",
+      "with",
+      "it",
+      "is",
+      "look",
+      "on",
+      "the"
+    ],
+    "proposals": {
+      "original": "they",
+      "early": "less",
+      "late": "they",
+      "early_sham": "less",
+      "late_sham": "they"
+    }
+  },
+  {
+    "seq": 103,
+    "subject_index": 37,
+    "verb_index": 38,
+    "subject": "it",
+    "verb": "was",
+    "requested": "they",
+    "wanted": "were",
+    "original_tokens": [
+      "said",
+      ".",
+      "[CLS]",
+      "it",
+      "was",
+      "in",
+      "u",
+      "."
+    ],
+    "proposals": {
+      "original": "under",
+      "early": "won",
+      "late": "won",
+      "early_sham": "won",
+      "late_sham": "won"
+    }
+  },
+  {
+    "seq": 104,
+    "subject_index": 37,
+    "verb_index": 38,
+    "subject": "it",
+    "verb": "was",
+    "requested": "they",
+    "wanted": "were",
+    "original_tokens": [
+      "future",
+      ",",
+      "but",
+      "it",
+      "was",
+      "county",
+      "and",
+      "against"
+    ],
+    "proposals": {
+      "original": "will",
+      "early": "the",
+      "late": "the",
+      "early_sham": "will",
+      "late_sham": "the"
+    }
+  },
+  {
+    "seq": 105,
+    "subject_index": 120,
+    "verb_index": 121,
+    "subject": "it",
+    "verb": "is",
+    "requested": "they",
+    "wanted": "are",
+    "original_tokens": [
+      "while",
+      "her",
+      "way",
+      "it",
+      "is",
+      "a",
+      "couple",
+      "days"
+    ],
+    "proposals": {
+      "original": "around",
+      "early": "been",
+      "late": "around",
+      "early_sham": "saw",
+      "late_sham": "around"
+    }
+  },
+  {
+    "seq": 107,
+    "subject_index": 25,
+    "verb_index": 26,
+    "subject": "it",
+    "verb": "has",
+    "requested": "they",
+    "wanted": "have",
+    "original_tokens": [
+      "issues",
+      ".",
+      "[CLS]",
+      "it",
+      "has",
+      "the",
+      "all",
+      "on"
+    ],
+    "proposals": {
+      "original": "blamed",
+      "early": "make",
+      "late": "blamed",
+      "early_sham": "said",
+      "late_sham": "blamed"
+    }
+  },
+  {
+    "seq": 108,
+    "subject_index": 35,
+    "verb_index": 36,
+    "subject": "he",
+    "verb": "has",
+    "requested": "they",
+    "wanted": "have",
+    "original_tokens": [
+      "\"",
+      ".",
+      "[CLS]",
+      "he",
+      "has",
+      "since",
+      "they",
+      "stopped"
+    ],
+    "proposals": {
+      "original": "said",
+      "early": "not",
+      "late": "not",
+      "early_sham": "not",
+      "late_sham": "said"
+    }
+  },
+  {
+    "seq": 109,
+    "subject_index": 99,
+    "verb_index": 100,
+    "subject": "it",
+    "verb": "is",
+    "requested": "they",
+    "wanted": "are",
+    "original_tokens": [
+      "said",
+      ":",
+      "\"",
+      "it",
+      "is",
+      "about",
+      "what",
+      "is"
+    ],
+    "proposals": {
+      "original": "'",
+      "early": "thing",
+      "late": "dream",
+      "early_sham": "office",
+      "late_sham": "thought"
+    }
+  },
+  {
+    "seq": 110,
+    "subject_index": 12,
+    "verb_index": 13,
+    "subject": "we",
+    "verb": "were",
+    "requested": "he",
+    "wanted": "was",
+    "original_tokens": [
+      ",",
+      "we",
+      "must",
+      "we",
+      "were",
+      "people",
+      "\"",
+      "because"
+    ],
+    "proposals": {
+      "original": "\"",
+      "early": "\"",
+      "late": "\"",
+      "early_sham": "\"",
+      "late_sham": "\""
+    }
+  },
+  {
+    "seq": 111,
+    "subject_index": 35,
+    "verb_index": 36,
+    "subject": "it",
+    "verb": "is",
+    "requested": "they",
+    "wanted": "are",
+    "original_tokens": [
+      "school",
+      ".",
+      "[CLS]",
+      "it",
+      "is",
+      "s",
+      "what",
+      "happened"
+    ],
+    "proposals": {
+      "original": "'",
+      "early": "also",
+      "late": "also",
+      "early_sham": "also",
+      "late_sham": "also"
+    }
+  },
+  {
+    "seq": 112,
+    "subject_index": 93,
+    "verb_index": 94,
+    "subject": "he",
+    "verb": "is",
+    "requested": "they",
+    "wanted": "are",
+    "original_tokens": [
+      "better",
+      "##raine",
+      "##s",
+      "he",
+      "is",
+      "out",
+      "and",
+      "in"
+    ],
+    "proposals": {
+      "original": "could",
+      "early": "public",
+      "late": "could",
+      "early_sham": "public",
+      "late_sham": "could"
+    }
+  },
+  {
+    "seq": 113,
+    "subject_index": 31,
+    "verb_index": 32,
+    "subject": "we",
+    "verb": "are",
+    "requested": "he",
+    "wanted": "is",
+    "original_tokens": [
+      "this",
+      "?",
+      ",",
+      "we",
+      "are",
+      "30",
+      "that",
+      "the"
+    ],
+    "proposals": {
+      "original": "years",
+      "early": "years",
+      "late": "years",
+      "early_sham": "years",
+      "late_sham": "'"
+    }
+  },
+  {
+    "seq": 115,
+    "subject_index": 65,
+    "verb_index": 66,
+    "subject": "he",
+    "verb": "was",
+    "requested": "they",
+    "wanted": "were",
+    "original_tokens": [
+      "any",
+      "government",
+      ";",
+      "he",
+      "was",
+      "make",
+      "an",
+      "occasional"
+    ],
+    "proposals": {
+      "original": "cannot",
+      "early": "to",
+      "late": "cannot",
+      "early_sham": "is",
+      "late_sham": "cannot"
+    }
+  },
+  {
+    "seq": 117,
+    "subject_index": 34,
+    "verb_index": 35,
+    "subject": "it",
+    "verb": "was",
+    "requested": "they",
+    "wanted": "were",
+    "original_tokens": [
+      ",",
+      "she",
+      "last",
+      "it",
+      "was",
+      "on",
+      "one",
+      "of"
+    ],
+    "proposals": {
+      "original": "based",
+      "early": "have",
+      "late": "based",
+      "early_sham": "based",
+      "late_sham": "based"
+    }
+  },
+  {
+    "seq": 118,
+    "subject_index": 14,
+    "verb_index": 15,
+    "subject": "they",
+    "verb": "are",
+    "requested": "he",
+    "wanted": "is",
+    "original_tokens": [
+      "it",
+      ".",
+      "[CLS]",
+      "they",
+      "are",
+      "not",
+      "to",
+      "that"
+    ],
+    "proposals": {
+      "original": "do",
+      "early": "was",
+      "late": "was",
+      "early_sham": "do",
+      "late_sham": "do"
+    }
+  },
+  {
+    "seq": 119,
+    "subject_index": 29,
+    "verb_index": 30,
+    "subject": "they",
+    "verb": "were",
+    "requested": "he",
+    "wanted": "was",
+    "original_tokens": [
+      "all",
+      "the",
+      "reasons",
+      "they",
+      "were",
+      "and",
+      "to",
+      "us"
+    ],
+    "proposals": {
+      "original": "know",
+      "early": "and",
+      "late": "##s",
+      "early_sham": "know",
+      "late_sham": "know"
+    }
+  },
+  {
+    "seq": 120,
+    "subject_index": 20,
+    "verb_index": 21,
+    "subject": "they",
+    "verb": "have",
+    "requested": "he",
+    "wanted": "has",
+    "original_tokens": [
+      "-",
+      "the",
+      "time",
+      "they",
+      "have",
+      "been",
+      "and",
+      "al"
+    ],
+    "proposals": {
+      "original": "were",
+      "early": "##ud",
+      "late": "were",
+      "early_sham": "are",
+      "late_sham": "were"
+    }
+  },
+  {
+    "seq": 121,
+    "subject_index": 41,
+    "verb_index": 42,
+    "subject": "it",
+    "verb": "has",
+    "requested": "they",
+    "wanted": "have",
+    "original_tokens": [
+      "-",
+      "par",
+      "after",
+      "it",
+      "has",
+      "been",
+      "an",
+      "at"
+    ],
+    "proposals": {
+      "original": "by",
+      "early": "9",
+      "late": "finished",
+      "early_sham": "9",
+      "late_sham": "finished"
+    }
+  },
+  {
+    "seq": 123,
+    "subject_index": 5,
+    "verb_index": 6,
+    "subject": "they",
+    "verb": "were",
+    "requested": "he",
+    "wanted": "was",
+    "original_tokens": [
+      "offer",
+      ",",
+      "but",
+      "they",
+      "were",
+      "not",
+      "well",
+      "."
+    ],
+    "proposals": {
+      "original": "did",
+      "early": "was",
+      "late": "did",
+      "early_sham": "did",
+      "late_sham": "did"
+    }
+  },
+  {
+    "seq": 124,
+    "subject_index": 105,
+    "verb_index": 106,
+    "subject": "she",
+    "verb": "was",
+    "requested": "they",
+    "wanted": "were",
+    "original_tokens": [
+      "it",
+      ",",
+      "how",
+      "she",
+      "was",
+      ".",
+      ".",
+      "obama"
+    ],
+    "proposals": {
+      "original": "good",
+      "early": "like",
+      "late": "like",
+      "early_sham": "good",
+      "late_sham": "good"
+    }
+  },
+  {
+    "seq": 127,
+    "subject_index": 102,
+    "verb_index": 103,
+    "subject": "it",
+    "verb": "is",
+    "requested": "they",
+    "wanted": "are",
+    "original_tokens": [
+      "-",
+      "said",
+      ",",
+      "it",
+      "is",
+      "a",
+      "question",
+      "hillary"
+    ],
+    "proposals": {
+      "original": "was",
+      "early": "received",
+      "late": "for",
+      "early_sham": "out",
+      "late_sham": "for"
+    }
+  },
+  {
+    "seq": 128,
+    "subject_index": 117,
+    "verb_index": 118,
+    "subject": "it",
+    "verb": "was",
+    "requested": "they",
+    "wanted": "were",
+    "original_tokens": [
+      "[CLS]",
+      "unfortunately",
+      ",",
+      "it",
+      "was",
+      "for",
+      "the",
+      "police"
+    ],
+    "proposals": {
+      "original": "works",
+      "early": "called",
+      "late": "worked",
+      "early_sham": "called",
+      "late_sham": "worked"
+    }
+  },
+  {
+    "seq": 129,
+    "subject_index": 120,
+    "verb_index": 121,
+    "subject": "it",
+    "verb": "has",
+    "requested": "they",
+    "wanted": "have",
+    "original_tokens": [
+      "of",
+      "development",
+      "and",
+      "it",
+      "has",
+      "been",
+      "very",
+      "even"
+    ],
+    "proposals": {
+      "original": "that",
+      "early": "were",
+      "late": "that",
+      "early_sham": "that",
+      "late_sham": "that"
+    }
+  },
+  {
+    "seq": 132,
+    "subject_index": 117,
+    "verb_index": 118,
+    "subject": "it",
+    "verb": "has",
+    "requested": "they",
+    "wanted": "have",
+    "original_tokens": [
+      ".",
+      "[CLS]",
+      "but",
+      "it",
+      "has",
+      "been",
+      "our",
+      "attention"
+    ],
+    "proposals": {
+      "original": "can",
+      "early": "can",
+      "late": "can",
+      "early_sham": "can",
+      "late_sham": "can"
+    }
+  },
+  {
+    "seq": 133,
+    "subject_index": 84,
+    "verb_index": 85,
+    "subject": "it",
+    "verb": "was",
+    "requested": "they",
+    "wanted": "were",
+    "original_tokens": [
+      "point",
+      ",",
+      "however",
+      "it",
+      "was",
+      "may",
+      "the",
+      "last"
+    ],
+    "proposals": {
+      "original": "increase",
+      "early": "increase",
+      "late": "increase",
+      "early_sham": "has",
+      "late_sham": "increase"
+    }
+  },
+  {
+    "seq": 136,
+    "subject_index": 5,
+    "verb_index": 6,
+    "subject": "she",
+    "verb": "was",
+    "requested": "they",
+    "wanted": "were",
+    "original_tokens": [
+      "died",
+      ".",
+      "[CLS]",
+      "she",
+      "was",
+      "not",
+      "involved",
+      "getting"
+    ],
+    "proposals": {
+      "original": "did",
+      "early": "over",
+      "late": "were",
+      "early_sham": "did",
+      "late_sham": "did"
+    }
+  },
+  {
+    "seq": 138,
+    "subject_index": 72,
+    "verb_index": 73,
+    "subject": "it",
+    "verb": "was",
+    "requested": "they",
+    "wanted": "were",
+    "original_tokens": [
+      "it",
+      "would",
+      "said",
+      "it",
+      "was",
+      "back",
+      "to",
+      "normal"
+    ],
+    "proposals": {
+      "original": "only",
+      "early": "only",
+      "late": "only",
+      "early_sham": "only",
+      "late_sham": "only"
+    }
+  },
+  {
+    "seq": 139,
+    "subject_index": 67,
+    "verb_index": 68,
+    "subject": "it",
+    "verb": "was",
+    "requested": "they",
+    "wanted": "were",
+    "original_tokens": [
+      "once",
+      "-",
+      "-",
+      "it",
+      "was",
+      "at",
+      "who",
+      "and"
+    ],
+    "proposals": {
+      "original": ",",
+      "early": ",",
+      "late": ",",
+      "early_sham": ",",
+      "late_sham": ","
+    }
+  },
+  {
+    "seq": 141,
+    "subject_index": 35,
+    "verb_index": 36,
+    "subject": "we",
+    "verb": "are",
+    "requested": "he",
+    "wanted": "is",
+    "original_tokens": [
+      "is",
+      "out",
+      "and",
+      "we",
+      "are",
+      "coming",
+      "back",
+      "on"
+    ],
+    "proposals": {
+      "original": "always",
+      "early": "always",
+      "late": "always",
+      "early_sham": "always",
+      "late_sham": "always"
+    }
+  },
+  {
+    "seq": 142,
+    "subject_index": 90,
+    "verb_index": 91,
+    "subject": "she",
+    "verb": "was",
+    "requested": "they",
+    "wanted": "were",
+    "original_tokens": [
+      "taken",
+      ".",
+      "[CLS]",
+      "she",
+      "was",
+      "small",
+      "at",
+      "well"
+    ],
+    "proposals": {
+      "original": "she",
+      "early": "she",
+      "late": "she",
+      "early_sham": "there",
+      "late_sham": "she"
+    }
+  },
+  {
+    "seq": 143,
+    "subject_index": 21,
+    "verb_index": 22,
+    "subject": "it",
+    "verb": "is",
+    "requested": "they",
+    "wanted": "are",
+    "original_tokens": [
+      "then",
+      ",",
+      "where",
+      "it",
+      "is",
+      "in",
+      "that",
+      "oil"
+    ],
+    "proposals": {
+      "original": "gets",
+      "early": "have",
+      "late": "have",
+      "early_sham": "an",
+      "late_sham": "made"
+    }
+  },
+  {
+    "seq": 144,
+    "subject_index": 34,
+    "verb_index": 35,
+    "subject": "she",
+    "verb": "was",
+    "requested": "they",
+    "wanted": "were",
+    "original_tokens": [
+      "##ly",
+      "obvious",
+      ",",
+      "she",
+      "was",
+      ",",
+      "not",
+      "at"
+    ],
+    "proposals": {
+      "original": "would",
+      "early": "would",
+      "late": "would",
+      "early_sham": "would",
+      "late_sham": "would"
+    }
+  },
+  {
+    "seq": 145,
+    "subject_index": 24,
+    "verb_index": 25,
+    "subject": "he",
+    "verb": "is",
+    "requested": "they",
+    "wanted": "are",
+    "original_tokens": [
+      "get",
+      "serious",
+      ",",
+      "he",
+      "is",
+      "an",
+      "himself",
+      "after"
+    ],
+    "proposals": {
+      "original": "asked",
+      "early": "win",
+      "late": "die",
+      "early_sham": "50",
+      "late_sham": "asked"
+    }
+  },
+  {
+    "seq": 149,
+    "subject_index": 19,
+    "verb_index": 20,
+    "subject": "we",
+    "verb": "have",
+    "requested": "he",
+    "wanted": "has",
+    "original_tokens": [
+      "and",
+      "if",
+      ",",
+      "we",
+      "have",
+      "to",
+      "get",
+      "any"
+    ],
+    "proposals": {
+      "original": "can",
+      "early": "can",
+      "late": "can",
+      "early_sham": "can",
+      "late_sham": "can"
+    }
+  },
+  {
+    "seq": 150,
+    "subject_index": 16,
+    "verb_index": 17,
+    "subject": "we",
+    "verb": "are",
+    "requested": "he",
+    "wanted": "is",
+    "original_tokens": [
+      ".",
+      "[CLS]",
+      "only",
+      "we",
+      "are",
+      "-",
+      "-",
+      "republican"
+    ],
+    "proposals": {
+      "original": "percent",
+      "early": "percent",
+      "late": "percent",
+      "early_sham": "percent",
+      "late_sham": "percent"
+    }
+  },
+  {
+    "seq": 151,
+    "subject_index": 90,
+    "verb_index": 91,
+    "subject": "he",
+    "verb": "does",
+    "requested": "they",
+    "wanted": "do",
+    "original_tokens": [
+      "as",
+      "current",
+      "but",
+      "he",
+      "does",
+      "not",
+      "take",
+      "financial"
+    ],
+    "proposals": {
+      "original": "should",
+      "early": "do",
+      "late": "do",
+      "early_sham": "do",
+      "late_sham": "should"
+    }
+  },
+  {
+    "seq": 153,
+    "subject_index": 30,
+    "verb_index": 31,
+    "subject": "we",
+    "verb": "have",
+    "requested": "he",
+    "wanted": "has",
+    "original_tokens": [
+      "[CLS]",
+      "what",
+      "about",
+      "we",
+      "have",
+      "at",
+      "the",
+      "last"
+    ],
+    "proposals": {
+      "original": "new",
+      "early": "dozen",
+      "late": "doing",
+      "early_sham": "new",
+      "late_sham": "new"
+    }
+  },
+  {
+    "seq": 154,
+    "subject_index": 55,
+    "verb_index": 56,
+    "subject": "they",
+    "verb": "were",
+    "requested": "he",
+    "wanted": "was",
+    "original_tokens": [
+      "for",
+      "example",
+      "if",
+      "they",
+      "were",
+      "with",
+      "new",
+      ","
+    ],
+    "proposals": {
+      "original": "deal",
+      "early": "but",
+      "late": "deal",
+      "early_sham": "deal",
+      "late_sham": "deal"
+    }
+  },
+  {
+    "seq": 157,
+    "subject_index": 118,
+    "verb_index": 119,
+    "subject": "he",
+    "verb": "was",
+    "requested": "they",
+    "wanted": "were",
+    "original_tokens": [
+      "abortion",
+      ".",
+      "[CLS]",
+      "he",
+      "was",
+      "later",
+      "one",
+      "of"
+    ],
+    "proposals": {
+      "original": "said",
+      "early": "tax",
+      "late": "said",
+      "early_sham": "tax",
+      "late_sham": "said"
+    }
+  },
+  {
+    "seq": 158,
+    "subject_index": 15,
+    "verb_index": 16,
+    "subject": "they",
+    "verb": "are",
+    "requested": "he",
+    "wanted": "is",
+    "original_tokens": [
+      "to",
+      "understand",
+      "that",
+      "they",
+      "are",
+      "not",
+      "mr",
+      "##in"
+    ],
+    "proposals": {
+      "original": "only",
+      "early": "was",
+      "late": "only",
+      "early_sham": "only",
+      "late_sham": "only"
+    }
+  },
+  {
+    "seq": 159,
+    "subject_index": 74,
+    "verb_index": 75,
+    "subject": "they",
+    "verb": "are",
+    "requested": "he",
+    "wanted": "is",
+    "original_tokens": [
+      ",",
+      "\"",
+      ",",
+      "they",
+      "are",
+      ",",
+      "\"",
+      "land"
+    ],
+    "proposals": {
+      "original": "place",
+      "early": "said",
+      "late": "place",
+      "early_sham": "place",
+      "late_sham": "place"
+    }
+  },
+  {
+    "seq": 160,
+    "subject_index": 15,
+    "verb_index": 16,
+    "subject": "we",
+    "verb": "are",
+    "requested": "he",
+    "wanted": "is",
+    "original_tokens": [
+      ")",
+      ".",
+      "[CLS]",
+      "we",
+      "are",
+      "all",
+      "us",
+      "to"
+    ],
+    "proposals": {
+      "original": "did",
+      "early": "did",
+      "late": "did",
+      "early_sham": "did",
+      "late_sham": "did"
+    }
+  },
+  {
+    "seq": 162,
+    "subject_index": 45,
+    "verb_index": 46,
+    "subject": "he",
+    "verb": "was",
+    "requested": "they",
+    "wanted": "were",
+    "original_tokens": [
+      "the",
+      "first",
+      "[CLS]",
+      "he",
+      "was",
+      "acquitted",
+      "but",
+      "the"
+    ],
+    "proposals": {
+      "original": "much",
+      "early": "much",
+      "late": "much",
+      "early_sham": "these",
+      "late_sham": "the"
+    }
+  },
+  {
+    "seq": 163,
+    "subject_index": 76,
+    "verb_index": 77,
+    "subject": "they",
+    "verb": "are",
+    "requested": "he",
+    "wanted": "is",
+    "original_tokens": [
+      "announced",
+      ".",
+      "[CLS]",
+      "they",
+      "are",
+      "not",
+      "about",
+      "an"
+    ],
+    "proposals": {
+      "original": "did",
+      "early": "did",
+      "late": "did",
+      "early_sham": "is",
+      "late_sham": "did"
+    }
+  },
+  {
+    "seq": 165,
+    "subject_index": 69,
+    "verb_index": 70,
+    "subject": "we",
+    "verb": "have",
+    "requested": "he",
+    "wanted": "has",
+    "original_tokens": [
+      "will",
+      "tell",
+      "people",
+      "we",
+      "have",
+      "to",
+      "play",
+      "with"
+    ],
+    "proposals": {
+      "original": "need",
+      "early": "continue",
+      "late": "need",
+      "early_sham": "need",
+      "late_sham": "need"
+    }
+  },
+  {
+    "seq": 167,
+    "subject_index": 18,
+    "verb_index": 19,
+    "subject": "it",
+    "verb": "was",
+    "requested": "they",
+    "wanted": "were",
+    "original_tokens": [
+      "and",
+      "this",
+      "when",
+      "it",
+      "was",
+      "the",
+      "win",
+      "that"
+    ],
+    "proposals": {
+      "original": "'",
+      "early": "are",
+      "late": "'",
+      "early_sham": "'",
+      "late_sham": "'"
+    }
+  },
+  {
+    "seq": 170,
+    "subject_index": 103,
+    "verb_index": 105,
+    "subject": "they",
+    "verb": "were",
+    "requested": "he",
+    "wanted": "was",
+    "original_tokens": [
+      ".",
+      "[CLS]",
+      "and",
+      "they",
+      "just",
+      "were",
+      "not",
+      "better",
+      "."
+    ],
+    "proposals": {
+      "original": "m",
+      "early": "m",
+      "late": "m",
+      "early_sham": "hope",
+      "late_sham": "m"
+    }
+  },
+  {
+    "seq": 172,
+    "subject_index": 50,
+    "verb_index": 51,
+    "subject": "it",
+    "verb": "is",
+    "requested": "they",
+    "wanted": "are",
+    "original_tokens": [
+      "today",
+      "is",
+      "that",
+      "it",
+      "is",
+      "about",
+      "from",
+      "people"
+    ],
+    "proposals": {
+      "original": "not",
+      "early": "not",
+      "late": "not",
+      "early_sham": "not",
+      "late_sham": "not"
+    }
+  },
+  {
+    "seq": 174,
+    "subject_index": 99,
+    "verb_index": 100,
+    "subject": "he",
+    "verb": "was",
+    "requested": "they",
+    "wanted": "were",
+    "original_tokens": [
+      "-",
+      "-",
+      "when",
+      "he",
+      "was",
+      "also",
+      "was",
+      "given"
+    ],
+    "proposals": {
+      "original": "government",
+      "early": "government",
+      "late": "government",
+      "early_sham": "government",
+      "late_sham": "government"
+    }
+  },
+  {
+    "seq": 179,
+    "subject_index": 70,
+    "verb_index": 71,
+    "subject": "he",
+    "verb": "was",
+    "requested": "they",
+    "wanted": "were",
+    "original_tokens": [
+      "shot",
+      ".",
+      "[CLS]",
+      "he",
+      "was",
+      "playing",
+      "his",
+      "second"
+    ],
+    "proposals": {
+      "original": "even",
+      "early": ",",
+      "late": "even",
+      "early_sham": ",",
+      "late_sham": "even"
+    }
+  },
+  {
+    "seq": 180,
+    "subject_index": 34,
+    "verb_index": 35,
+    "subject": "it",
+    "verb": "is",
+    "requested": "they",
+    "wanted": "are",
+    "original_tokens": [
+      "really",
+      ":",
+      "\"",
+      "it",
+      "is",
+      "when",
+      "it",
+      "comes"
+    ],
+    "proposals": {
+      "original": "has",
+      "early": "ways",
+      "late": "fall",
+      "early_sham": "said",
+      "late_sham": "has"
+    }
+  },
+  {
+    "seq": 181,
+    "subject_index": 26,
+    "verb_index": 27,
+    "subject": "we",
+    "verb": "have",
+    "requested": "he",
+    "wanted": "has",
+    "original_tokens": [
+      "more",
+      "this",
+      "and",
+      "we",
+      "have",
+      "a",
+      "bit",
+      "other"
+    ],
+    "proposals": {
+      "original": "to",
+      "early": "to",
+      "late": "to",
+      "early_sham": "to",
+      "late_sham": "to"
+    }
+  },
+  {
+    "seq": 183,
+    "subject_index": 55,
+    "verb_index": 56,
+    "subject": "it",
+    "verb": "is",
+    "requested": "they",
+    "wanted": "are",
+    "original_tokens": [
+      "of",
+      "-",
+      "what",
+      "it",
+      "is",
+      "a",
+      "little",
+      "something"
+    ],
+    "proposals": {
+      "original": "seems",
+      "early": "have",
+      "late": "have",
+      "early_sham": "it",
+      "late_sham": "it"
+    }
+  },
+  {
+    "seq": 184,
+    "subject_index": 103,
+    "verb_index": 104,
+    "subject": "he",
+    "verb": "has",
+    "requested": "they",
+    "wanted": "have",
+    "original_tokens": [
+      "wait",
+      "times",
+      "until",
+      "he",
+      "has",
+      "within",
+      "this",
+      "name"
+    ],
+    "proposals": {
+      "original": "hit",
+      "early": "government",
+      "late": "hit",
+      "early_sham": "hit",
+      "late_sham": "hit"
+    }
+  },
+  {
+    "seq": 185,
+    "subject_index": 114,
+    "verb_index": 115,
+    "subject": "he",
+    "verb": "was",
+    "requested": "they",
+    "wanted": "were",
+    "original_tokens": [
+      "says",
+      ",",
+      "but",
+      "he",
+      "was",
+      "being",
+      "mr",
+      "so"
+    ],
+    "proposals": {
+      "original": "had",
+      "early": "had",
+      "late": "had",
+      "early_sham": "had",
+      "late_sham": "had"
+    }
+  },
+  {
+    "seq": 186,
+    "subject_index": 89,
+    "verb_index": 90,
+    "subject": "we",
+    "verb": "are",
+    "requested": "he",
+    "wanted": "is",
+    "original_tokens": [
+      "son",
+      ",",
+      "though",
+      "we",
+      "are",
+      "there",
+      ".",
+      "[CLS]"
+    ],
+    "proposals": {
+      "original": "in",
+      "early": "in",
+      "late": "in",
+      "early_sham": "in",
+      "late_sham": "look"
+    }
+  },
+  {
+    "seq": 187,
+    "subject_index": 28,
+    "verb_index": 29,
+    "subject": "it",
+    "verb": "was",
+    "requested": "they",
+    "wanted": "were",
+    "original_tokens": [
+      "in",
+      "iraq",
+      "because",
+      "it",
+      "was",
+      "not",
+      ".",
+      "."
+    ],
+    "proposals": {
+      "original": "has",
+      "early": "then",
+      "late": "were",
+      "early_sham": "has",
+      "late_sham": "has"
+    }
+  },
+  {
+    "seq": 188,
+    "subject_index": 77,
+    "verb_index": 78,
+    "subject": "he",
+    "verb": "is",
+    "requested": "they",
+    "wanted": "are",
+    "original_tokens": [
+      "and",
+      "obama",
+      "why",
+      "he",
+      "is",
+      "to",
+      "me",
+      "up"
+    ],
+    "proposals": {
+      "original": "?",
+      "early": "?",
+      "late": "?",
+      "early_sham": "?",
+      "late_sham": "?"
+    }
+  },
+  {
+    "seq": 190,
+    "subject_index": 45,
+    "verb_index": 46,
+    "subject": "it",
+    "verb": "was",
+    "requested": "they",
+    "wanted": "were",
+    "original_tokens": [
+      "company",
+      "said",
+      "that",
+      "it",
+      "was",
+      "over",
+      "at",
+      "shoulder"
+    ],
+    "proposals": {
+      "original": "\"",
+      "early": "\"",
+      "late": "\"",
+      "early_sham": "\"",
+      "late_sham": "\""
+    }
+  },
+  {
+    "seq": 191,
+    "subject_index": 103,
+    "verb_index": 104,
+    "subject": "it",
+    "verb": "is",
+    "requested": "they",
+    "wanted": "are",
+    "original_tokens": [
+      "this",
+      "time",
+      ",",
+      "it",
+      "is",
+      "two",
+      "out",
+      "of"
+    ],
+    "proposals": {
+      "original": "'",
+      "early": "'",
+      "late": "'",
+      "early_sham": "not",
+      "late_sham": "'"
+    }
+  }
+]

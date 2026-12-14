@@ -1,0 +1,27 @@
+{
+  "dataset": "Skylion007/openwebtext (HF id `openwebtext`)",
+  "revision": "79d93d786212f7344586290adb811d4ae6a1762c",
+  "split": "train[-100000:] = FLM openwebtext-valid (checkpoint configs: train=openwebtext-train, valid=openwebtext-valid)",
+  "total_rows": 8013769,
+  "shard79_rows": 100172,
+  "shard78_rows": 100172,
+  "tail_rows_in_shard79": [
+    172,
+    100172
+  ],
+  "boundary_doc_sha256_16": {
+    "first": "dbe9854be51644a3",
+    "last": "92a606cfb46f0407"
+  },
+  "preprocessing": "GPT-2 tokenizer add_special_tokens=False per document, append EOS 50256; literal repository _group_texts per 1000-document map group (BOS/EOS 50256, 1022-token payload, remainder dropped). Reproduces wrapping, not historical multiprocessing shard boundaries.",
+  "selected_groups": [
+    5,
+    22,
+    41,
+    65
+  ],
+  "candidate_chunks": 4501,
+  "n": 2048,
+  "seed": 20261201,
+  "tokens_sha256": "aa85e11a8d0aa670d5bdc369c53d4f74ca41339ad476e5f525966cfe499734c6"
+}

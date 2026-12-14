@@ -1,0 +1,1129 @@
+{
+  "seed": 61728,
+  "n": 64,
+  "keys": [
+    "cpu96_independent",
+    "controls96_independent",
+    "cpu600_independent",
+    "cpu600_shared",
+    "trained10k",
+    "baseline10k",
+    "trained10k_256"
+  ],
+  "metrics": {
+    "native": {
+      "repeat2": 0.020285470340942878,
+      "distinct1": 0.6791352696141999,
+      "unigram_entropy": 4.217062621694964,
+      "corpus_distinct_types": 1192,
+      "corpus_unigram_entropy": 5.614572256430973,
+      "ppl": 211.27909956672696,
+      "valid_targets": 7779,
+      "native_id_agreement": 1.0
+    },
+    "cpu96_independent_train": {
+      "repeat2": 0.44391892144582334,
+      "distinct1": 0.20190026445330708,
+      "unigram_entropy": 2.162706520548646,
+      "corpus_distinct_types": 61,
+      "corpus_unigram_entropy": 2.364602545880514,
+      "ppl": 38.354493656260864,
+      "valid_targets": 5114,
+      "native_id_agreement": 0.0897216796875
+    },
+    "cpu96_independent_freeze": {
+      "repeat2": 0.5187348561171857,
+      "distinct1": 0.17050509205404232,
+      "unigram_entropy": 2.0498049998143615,
+      "corpus_distinct_types": 57,
+      "corpus_unigram_entropy": 2.2240389537508873,
+      "ppl": 30.44632344713658,
+      "valid_targets": 6034,
+      "native_id_agreement": 0.0791015625
+    },
+    "controls96_independent_successor": {
+      "repeat2": 0.43162464516770616,
+      "distinct1": 0.20700053548790034,
+      "unigram_entropy": 2.139938417157778,
+      "corpus_distinct_types": 48,
+      "corpus_unigram_entropy": 2.348261702709257,
+      "ppl": 36.45680044816131,
+      "valid_targets": 4673,
+      "native_id_agreement": 0.0963134765625
+    },
+    "controls96_independent_all_shared": {
+      "repeat2": 0.43003034269812657,
+      "distinct1": 0.20995631038320062,
+      "unigram_entropy": 2.1378296892813626,
+      "corpus_distinct_types": 54,
+      "corpus_unigram_entropy": 2.3461790088348313,
+      "ppl": 35.431816311486074,
+      "valid_targets": 4612,
+      "native_id_agreement": 0.096923828125
+    },
+    "cpu600_independent_train": {
+      "repeat2": 0.023680148791584994,
+      "distinct1": 0.5941671391741081,
+      "unigram_entropy": 3.9877092696364667,
+      "corpus_distinct_types": 580,
+      "corpus_unigram_entropy": 4.973626337611945,
+      "ppl": 285.9116034100445,
+      "valid_targets": 7477,
+      "native_id_agreement": 0.5811767578125
+    },
+    "cpu600_independent_freeze": {
+      "repeat2": 0.02400869775255852,
+      "distinct1": 0.5983393830663304,
+      "unigram_entropy": 3.991251852754081,
+      "corpus_distinct_types": 587,
+      "corpus_unigram_entropy": 4.985486678098189,
+      "ppl": 293.0893275301408,
+      "valid_targets": 7451,
+      "native_id_agreement": 0.578369140625
+    },
+    "cpu600_shared_train": {
+      "repeat2": 0.03275153652155188,
+      "distinct1": 0.5294616727856871,
+      "unigram_entropy": 3.7788759344887257,
+      "corpus_distinct_types": 402,
+      "corpus_unigram_entropy": 4.547552239104293,
+      "ppl": 282.9963436057422,
+      "valid_targets": 7124,
+      "native_id_agreement": 0.3798828125
+    },
+    "cpu600_shared_freeze": {
+      "repeat2": 0.42409539057982215,
+      "distinct1": 0.23460627258977665,
+      "unigram_entropy": 2.158568542494436,
+      "corpus_distinct_types": 95,
+      "corpus_unigram_entropy": 2.4445309556127066,
+      "ppl": 31.805459023249707,
+      "valid_targets": 5131,
+      "native_id_agreement": 0.151611328125
+    },
+    "trained10k_full_peak": {
+      "repeat2": 0.02350804530365306,
+      "distinct1": 0.6125199614341449,
+      "unigram_entropy": 4.060577019833331,
+      "corpus_distinct_types": 658,
+      "corpus_unigram_entropy": 5.099876772689406,
+      "ppl": 289.98694182889267,
+      "valid_targets": 7641,
+      "native_id_agreement": 0.61083984375
+    },
+    "trained10k_compact_peak": {
+      "repeat2": 0.10872999035175468,
+      "distinct1": 0.33604779997667167,
+      "unigram_entropy": 3.304163302879245,
+      "corpus_distinct_types": 276,
+      "corpus_unigram_entropy": 3.7151559423392526,
+      "ppl": 103.54794819275419,
+      "valid_targets": 7197,
+      "native_id_agreement": 0.40087890625
+    },
+    "trained10k_compact_successor": {
+      "repeat2": 0.04296814121266332,
+      "distinct1": 0.4891929276739871,
+      "unigram_entropy": 3.7243223917048454,
+      "corpus_distinct_types": 387,
+      "corpus_unigram_entropy": 4.388602445154261,
+      "ppl": 197.70636638210777,
+      "valid_targets": 7390,
+      "native_id_agreement": 0.4635009765625
+    },
+    "baseline10k_all_shared": {
+      "repeat2": 0.03549265129800261,
+      "distinct1": 0.5157802097029662,
+      "unigram_entropy": 3.8264268433925164,
+      "corpus_distinct_types": 364,
+      "corpus_unigram_entropy": 4.510786694198089,
+      "ppl": 189.24483357345252,
+      "valid_targets": 7482,
+      "native_id_agreement": 0.503662109375
+    },
+    "trained10k_256_compact_peak": {
+      "repeat2": 0.03611955426735693,
+      "distinct1": 0.5241833848864048,
+      "unigram_entropy": 3.8620437933077687,
+      "corpus_distinct_types": 269,
+      "corpus_unigram_entropy": 4.480360570812732,
+      "ppl": 180.43027012819127,
+      "valid_targets": 7482,
+      "native_id_agreement": 0.5372314453125
+    },
+    "trained10k_256_compact_successor": {
+      "repeat2": 0.04222037108030412,
+      "distinct1": 0.5013242289998583,
+      "unigram_entropy": 3.7989366007678633,
+      "corpus_distinct_types": 369,
+      "corpus_unigram_entropy": 4.454408880523327,
+      "ppl": 184.1609265341237,
+      "valid_targets": 7511,
+      "native_id_agreement": 0.4967041015625
+    }
+  },
+  "paired": {
+    "cpu96_independent_train vs native": {
+      "ppl_ratio": {
+        "ratio": 0.18153472697921832,
+        "sequence_bootstrap_ci95": [
+          0.1669710813427081,
+          0.19845105977399818
+        ]
+      },
+      "repeat2": {
+        "difference": 0.4236334511048805,
+        "ci95": [
+          0.4053814034410877,
+          0.44175746185790793
+        ]
+      },
+      "distinct1": {
+        "difference": -0.4772350051608928,
+        "ci95": [
+          -0.48865798035316443,
+          -0.46484762167127475
+        ]
+      },
+      "unigram_entropy": {
+        "difference": -2.0543561011463183,
+        "ci95": [
+          -2.0945983471763507,
+          -2.013316475252292
+        ]
+      },
+      "native_id_agreement": {
+        "difference": -0.9102783203125,
+        "ci95": [
+          -0.9149169921875,
+          -0.905517578125
+        ]
+      }
+    },
+    "cpu96_independent_freeze vs native": {
+      "ppl_ratio": {
+        "ratio": 0.14410475768579709,
+        "sequence_bootstrap_ci95": [
+          0.13230092352479675,
+          0.1570288247301248
+        ]
+      },
+      "repeat2": {
+        "difference": 0.4984493857762428,
+        "ci95": [
+          0.47975250874783865,
+          0.5166361170331946
+        ]
+      },
+      "distinct1": {
+        "difference": -0.5086301775601575,
+        "ci95": [
+          -0.5186663042178117,
+          -0.4978673316890846
+        ]
+      },
+      "unigram_entropy": {
+        "difference": -2.1672576218806023,
+        "ci95": [
+          -2.2093231536208426,
+          -2.125666594594531
+        ]
+      },
+      "native_id_agreement": {
+        "difference": -0.9208984375,
+        "ci95": [
+          -0.926025390625,
+          -0.915771484375
+        ]
+      }
+    },
+    "controls96_independent_successor vs native": {
+      "ppl_ratio": {
+        "ratio": 0.17255280111910637,
+        "sequence_bootstrap_ci95": [
+          0.156588401684568,
+          0.192289375470239
+        ]
+      },
+      "repeat2": {
+        "difference": 0.4113391748267632,
+        "ci95": [
+          0.38845451446083806,
+          0.43303907070533487
+        ]
+      },
+      "distinct1": {
+        "difference": -0.47213473412629947,
+        "ci95": [
+          -0.483428178127013,
+          -0.4602025026039478
+        ]
+      },
+      "unigram_entropy": {
+        "difference": -2.0771242045371863,
+        "ci95": [
+          -2.1218132439114727,
+          -2.0301135964701844
+        ]
+      },
+      "native_id_agreement": {
+        "difference": -0.9036865234375,
+        "ci95": [
+          -0.9088134765625,
+          -0.8984375
+        ]
+      }
+    },
+    "controls96_independent_all_shared vs native": {
+      "ppl_ratio": {
+        "ratio": 0.16770147347346046,
+        "sequence_bootstrap_ci95": [
+          0.1521389034661553,
+          0.18491285602604582
+        ]
+      },
+      "repeat2": {
+        "difference": 0.40974487235718365,
+        "ci95": [
+          0.38622033215491647,
+          0.4315685648265057
+        ]
+      },
+      "distinct1": {
+        "difference": -0.4691789592309992,
+        "ci95": [
+          -0.4811400341687206,
+          -0.45656006120815285
+        ]
+      },
+      "unigram_entropy": {
+        "difference": -2.0792329324136016,
+        "ci95": [
+          -2.124091027868224,
+          -2.030354472562922
+        ]
+      },
+      "native_id_agreement": {
+        "difference": -0.903076171875,
+        "ci95": [
+          -0.90869140625,
+          -0.8975830078125
+        ]
+      }
+    },
+    "cpu600_independent_train vs native": {
+      "ppl_ratio": {
+        "ratio": 1.3532413002344645,
+        "sequence_bootstrap_ci95": [
+          1.2768100082228873,
+          1.4360318866755013
+        ]
+      },
+      "repeat2": {
+        "difference": 0.0033946784506421156,
+        "ci95": [
+          -0.0010036304727010083,
+          0.007633978941138942
+        ]
+      },
+      "distinct1": {
+        "difference": -0.08496813044009176,
+        "ci95": [
+          -0.09370686739676984,
+          -0.07611907321865796
+        ]
+      },
+      "unigram_entropy": {
+        "difference": -0.2293533520584982,
+        "ci95": [
+          -0.2509177129881614,
+          -0.20782129037983377
+        ]
+      },
+      "native_id_agreement": {
+        "difference": -0.4188232421875,
+        "ci95": [
+          -0.428955078125,
+          -0.4082000732421875
+        ]
+      }
+    },
+    "cpu600_independent_freeze vs native": {
+      "ppl_ratio": {
+        "ratio": 1.3872140127972112,
+        "sequence_bootstrap_ci95": [
+          1.3046937311539228,
+          1.475690616124949
+        ]
+      },
+      "repeat2": {
+        "difference": 0.0037232274116156434,
+        "ci95": [
+          9.33099010134511e-06,
+          0.007386376060062782
+        ]
+      },
+      "distinct1": {
+        "difference": -0.08079588654786936,
+        "ci95": [
+          -0.08952637595110834,
+          -0.07160257079172955
+        ]
+      },
+      "unigram_entropy": {
+        "difference": -0.22581076894088326,
+        "ci95": [
+          -0.2471506941482131,
+          -0.20420846759806757
+        ]
+      },
+      "native_id_agreement": {
+        "difference": -0.421630859375,
+        "ci95": [
+          -0.4317657470703125,
+          -0.4112548828125
+        ]
+      }
+    },
+    "cpu600_shared_train vs native": {
+      "ppl_ratio": {
+        "ratio": 1.3394431545102512,
+        "sequence_bootstrap_ci95": [
+          1.2509129389186995,
+          1.4283933588629805
+        ]
+      },
+      "repeat2": {
+        "difference": 0.012466066180609008,
+        "ci95": [
+          0.006839200956577136,
+          0.018383182417370914
+        ]
+      },
+      "distinct1": {
+        "difference": -0.14967359682851278,
+        "ci95": [
+          -0.1602689398722012,
+          -0.13918923868885683
+        ]
+      },
+      "unigram_entropy": {
+        "difference": -0.4381866872062383,
+        "ci95": [
+          -0.4638177329778001,
+          -0.41406057301622906
+        ]
+      },
+      "native_id_agreement": {
+        "difference": -0.6201171875,
+        "ci95": [
+          -0.6295166015625,
+          -0.6107147216796875
+        ]
+      }
+    },
+    "cpu600_shared_freeze vs native": {
+      "ppl_ratio": {
+        "ratio": 0.15053764943372824,
+        "sequence_bootstrap_ci95": [
+          0.13430378568201823,
+          0.16956740097596737
+        ]
+      },
+      "repeat2": {
+        "difference": 0.4038099202388793,
+        "ci95": [
+          0.37884261256179647,
+          0.4285358405731915
+        ]
+      },
+      "distinct1": {
+        "difference": -0.4445289970244232,
+        "ci95": [
+          -0.4580314672381873,
+          -0.4309519579962005
+        ]
+      },
+      "unigram_entropy": {
+        "difference": -2.058494079200528,
+        "ci95": [
+          -2.123578850038777,
+          -1.9940705550161
+        ]
+      },
+      "native_id_agreement": {
+        "difference": -0.848388671875,
+        "ci95": [
+          -0.8557159423828125,
+          -0.8408172607421875
+        ]
+      }
+    },
+    "trained10k_full_peak vs native": {
+      "ppl_ratio": {
+        "ratio": 1.3725301860125918,
+        "sequence_bootstrap_ci95": [
+          1.2880598972974526,
+          1.462386325014707
+        ]
+      },
+      "repeat2": {
+        "difference": 0.003222574962710183,
+        "ci95": [
+          -0.001290983065590501,
+          0.00721782642885152
+        ]
+      },
+      "distinct1": {
+        "difference": -0.06661530818005498,
+        "ci95": [
+          -0.07661395272222774,
+          -0.05679378625877958
+        ]
+      },
+      "unigram_entropy": {
+        "difference": -0.15648560186163335,
+        "ci95": [
+          -0.17788420760488638,
+          -0.1348975014435842
+        ]
+      },
+      "native_id_agreement": {
+        "difference": -0.38916015625,
+        "ci95": [
+          -0.3984375,
+          -0.3795166015625
+        ]
+      }
+    },
+    "trained10k_compact_peak vs native": {
+      "ppl_ratio": {
+        "ratio": 0.4901002910609778,
+        "sequence_bootstrap_ci95": [
+          0.46067837423219804,
+          0.5207580081525965
+        ]
+      },
+      "repeat2": {
+        "difference": 0.0884445200108118,
+        "ci95": [
+          0.08063352109595563,
+          0.09625159692922014
+        ]
+      },
+      "distinct1": {
+        "difference": -0.34308746963752823,
+        "ci95": [
+          -0.35474989731691603,
+          -0.3318710699657996
+        ]
+      },
+      "unigram_entropy": {
+        "difference": -0.9128993188157191,
+        "ci95": [
+          -0.9423268387685765,
+          -0.8851949294894917
+        ]
+      },
+      "native_id_agreement": {
+        "difference": -0.59912109375,
+        "ci95": [
+          -0.6090087890625,
+          -0.5893524169921875
+        ]
+      }
+    },
+    "trained10k_compact_successor vs native": {
+      "ppl_ratio": {
+        "ratio": 0.9357592245875103,
+        "sequence_bootstrap_ci95": [
+          0.8762171051157988,
+          0.9992634918498766
+        ]
+      },
+      "repeat2": {
+        "difference": 0.02268267087172044,
+        "ci95": [
+          0.01756031180561062,
+          0.02771398847739079
+        ]
+      },
+      "distinct1": {
+        "difference": -0.18994234194021276,
+        "ci95": [
+          -0.20062231003558578,
+          -0.17904431035461332
+        ]
+      },
+      "unigram_entropy": {
+        "difference": -0.49274022999011885,
+        "ci95": [
+          -0.5206820845527732,
+          -0.4642738111072601
+        ]
+      },
+      "native_id_agreement": {
+        "difference": -0.5364990234375,
+        "ci95": [
+          -0.546630859375,
+          -0.5263671875
+        ]
+      }
+    },
+    "baseline10k_all_shared vs native": {
+      "ppl_ratio": {
+        "ratio": 0.8957101481478271,
+        "sequence_bootstrap_ci95": [
+          0.8409839113867583,
+          0.9543726836510934
+        ]
+      },
+      "repeat2": {
+        "difference": 0.015207180957059726,
+        "ci95": [
+          0.009369602901621801,
+          0.02089001621909296
+        ]
+      },
+      "distinct1": {
+        "difference": -0.1633550599112336,
+        "ci95": [
+          -0.17505201795039538,
+          -0.15194242430971844
+        ]
+      },
+      "unigram_entropy": {
+        "difference": -0.3906357783024478,
+        "ci95": [
+          -0.4193390421722671,
+          -0.36272378724638593
+        ]
+      },
+      "native_id_agreement": {
+        "difference": -0.496337890625,
+        "ci95": [
+          -0.503662109375,
+          -0.4888916015625
+        ]
+      }
+    },
+    "trained10k_256_compact_peak vs native": {
+      "ppl_ratio": {
+        "ratio": 0.8539901509340118,
+        "sequence_bootstrap_ci95": [
+          0.7994935763178374,
+          0.9095656185242387
+        ]
+      },
+      "repeat2": {
+        "difference": 0.015834083926414055,
+        "ci95": [
+          0.010022588930352704,
+          0.02145706574226123
+        ]
+      },
+      "distinct1": {
+        "difference": -0.15495188472779495,
+        "ci95": [
+          -0.16540990009588719,
+          -0.1446331482474895
+        ]
+      },
+      "unigram_entropy": {
+        "difference": -0.3550188283871958,
+        "ci95": [
+          -0.3796487593583382,
+          -0.33105735144454024
+        ]
+      },
+      "native_id_agreement": {
+        "difference": -0.4627685546875,
+        "ci95": [
+          -0.470458984375,
+          -0.455078125
+        ]
+      }
+    },
+    "trained10k_256_compact_successor vs native": {
+      "ppl_ratio": {
+        "ratio": 0.871647630607027,
+        "sequence_bootstrap_ci95": [
+          0.8135248538299873,
+          0.9347408602295592
+        ]
+      },
+      "repeat2": {
+        "difference": 0.02193490073936124,
+        "ci95": [
+          0.016121865337840047,
+          0.027525964863260564
+        ]
+      },
+      "distinct1": {
+        "difference": -0.17781104061434155,
+        "ci95": [
+          -0.18931954959190428,
+          -0.16656968802474406
+        ]
+      },
+      "unigram_entropy": {
+        "difference": -0.41812602092710127,
+        "ci95": [
+          -0.44722752580653885,
+          -0.3897741849009765
+        ]
+      },
+      "native_id_agreement": {
+        "difference": -0.5032958984375,
+        "ci95": [
+          -0.5113555908203125,
+          -0.49462890625
+        ]
+      }
+    },
+    "cpu96_independent_train vs cpu96_independent_freeze": {
+      "ppl_ratio": {
+        "ratio": 1.259741384632371,
+        "sequence_bootstrap_ci95": [
+          1.1822526132156461,
+          1.349778814870915
+        ]
+      },
+      "repeat2": {
+        "difference": -0.07481593467136233,
+        "ci95": [
+          -0.09059792092707944,
+          -0.06036619477965455
+        ]
+      },
+      "distinct1": {
+        "difference": 0.03139517239926477,
+        "ci95": [
+          0.024707853298980346,
+          0.03861865098993369
+        ]
+      },
+      "unigram_entropy": {
+        "difference": 0.11290152073428437,
+        "ci95": [
+          0.08480377601846538,
+          0.14304220161721762
+        ]
+      },
+      "native_id_agreement": {
+        "difference": 0.0106201171875,
+        "ci95": [
+          0.0074462890625,
+          0.0137939453125
+        ]
+      }
+    },
+    "cpu600_independent_train vs cpu600_independent_freeze": {
+      "ppl_ratio": {
+        "ratio": 0.9755101143375541,
+        "sequence_bootstrap_ci95": [
+          0.9533452050172435,
+          0.9982851807035326
+        ]
+      },
+      "repeat2": {
+        "difference": -0.00032854896097352787,
+        "ci95": [
+          -0.0029132368812578905,
+          0.0022036427222685336
+        ]
+      },
+      "distinct1": {
+        "difference": -0.0041722438922223975,
+        "ci95": [
+          -0.008274477160136837,
+          -5.1029074999741364e-05
+        ]
+      },
+      "unigram_entropy": {
+        "difference": -0.0035425831176149405,
+        "ci95": [
+          -0.013241148406400173,
+          0.0063494481986042465
+        ]
+      },
+      "native_id_agreement": {
+        "difference": 0.0028076171875,
+        "ci95": [
+          -0.001712036132812499,
+          0.0074462890625
+        ]
+      }
+    },
+    "cpu600_shared_train vs cpu600_shared_freeze": {
+      "ppl_ratio": {
+        "ratio": 8.897728638309312,
+        "sequence_bootstrap_ci95": [
+          7.929122127913212,
+          9.988022615984764
+        ]
+      },
+      "repeat2": {
+        "difference": -0.3913438540582702,
+        "ci95": [
+          -0.4168901563388431,
+          -0.3659743409847274
+        ]
+      },
+      "distinct1": {
+        "difference": 0.2948554001959104,
+        "ci95": [
+          0.2806493578357237,
+          0.3085609196924469
+        ]
+      },
+      "unigram_entropy": {
+        "difference": 1.6203073919942896,
+        "ci95": [
+          1.5541878468183228,
+          1.6878568041993849
+        ]
+      },
+      "native_id_agreement": {
+        "difference": 0.228271484375,
+        "ci95": [
+          0.2183837890625,
+          0.2376708984375
+        ]
+      }
+    },
+    "cpu96_independent_freeze vs controls96_independent_successor": {
+      "ppl_ratio": {
+        "ratio": 0.8351342705026693,
+        "sequence_bootstrap_ci95": [
+          0.7551670317119853,
+          0.9217656346394394
+        ]
+      },
+      "repeat2": {
+        "difference": 0.08711021094947957,
+        "ci95": [
+          0.06310166727671146,
+          0.11039041904126574
+        ]
+      },
+      "distinct1": {
+        "difference": -0.036495443433858035,
+        "ci95": [
+          -0.045414873330826944,
+          -0.02744858853217471
+        ]
+      },
+      "unigram_entropy": {
+        "difference": -0.09013341734341626,
+        "ci95": [
+          -0.13945748047472317,
+          -0.04001104705896173
+        ]
+      },
+      "native_id_agreement": {
+        "difference": -0.0172119140625,
+        "ci95": [
+          -0.0225830078125,
+          -0.0118408203125
+        ]
+      }
+    },
+    "cpu96_independent_freeze vs controls96_independent_all_shared": {
+      "ppl_ratio": {
+        "ratio": 0.8592933305896225,
+        "sequence_bootstrap_ci95": [
+          0.7848532058490784,
+          0.9402439564160442
+        ]
+      },
+      "repeat2": {
+        "difference": 0.08870451341905919,
+        "ci95": [
+          0.06673954256368936,
+          0.11296248492545678
+        ]
+      },
+      "distinct1": {
+        "difference": -0.0394512183291583,
+        "ci95": [
+          -0.04991211113631696,
+          -0.029748404758644008
+        ]
+      },
+      "unigram_entropy": {
+        "difference": -0.08802468946700083,
+        "ci95": [
+          -0.1369531416133473,
+          -0.04536381289888588
+        ]
+      },
+      "native_id_agreement": {
+        "difference": -0.017822265625,
+        "ci95": [
+          -0.023681640625,
+          -0.0115966796875
+        ]
+      }
+    },
+    "trained10k_compact_peak vs trained10k_full_peak": {
+      "ppl_ratio": {
+        "ratio": 0.35707796888955384,
+        "sequence_bootstrap_ci95": [
+          0.33837918602764877,
+          0.37674979629913863
+        ]
+      },
+      "repeat2": {
+        "difference": 0.0852219450481016,
+        "ci95": [
+          0.07845635930645738,
+          0.0921036986950128
+        ]
+      },
+      "distinct1": {
+        "difference": -0.2764721614574732,
+        "ci95": [
+          -0.28661630706016294,
+          -0.26643150675299315
+        ]
+      },
+      "unigram_entropy": {
+        "difference": -0.7564137169540857,
+        "ci95": [
+          -0.7819514053857551,
+          -0.7325717806795838
+        ]
+      },
+      "native_id_agreement": {
+        "difference": -0.2099609375,
+        "ci95": [
+          -0.2218017578125,
+          -0.1982391357421875
+        ]
+      }
+    },
+    "trained10k_compact_peak vs trained10k_compact_successor": {
+      "ppl_ratio": {
+        "ratio": 0.5237461498464178,
+        "sequence_bootstrap_ci95": [
+          0.4996751262321884,
+          0.5480967209971933
+        ]
+      },
+      "repeat2": {
+        "difference": 0.06576184913909135,
+        "ci95": [
+          0.0598043202413719,
+          0.07164341968356099
+        ]
+      },
+      "distinct1": {
+        "difference": -0.15314512769731545,
+        "ci95": [
+          -0.16188169851810363,
+          -0.14490142801772105
+        ]
+      },
+      "unigram_entropy": {
+        "difference": -0.4201590888256002,
+        "ci95": [
+          -0.4445466033418457,
+          -0.3987038759390131
+        ]
+      },
+      "native_id_agreement": {
+        "difference": -0.0626220703125,
+        "ci95": [
+          -0.0704345703125,
+          -0.054931640625
+        ]
+      }
+    },
+    "trained10k_compact_peak vs baseline10k_all_shared": {
+      "ppl_ratio": {
+        "ratio": 0.5471639369883439,
+        "sequence_bootstrap_ci95": [
+          0.5231031477694723,
+          0.5747650634872775
+        ]
+      },
+      "repeat2": {
+        "difference": 0.07323733905375207,
+        "ci95": [
+          0.0665492880426111,
+          0.07996342249453274
+        ]
+      },
+      "distinct1": {
+        "difference": -0.17973240972629462,
+        "ci95": [
+          -0.18969288638304857,
+          -0.17000701648560612
+        ]
+      },
+      "unigram_entropy": {
+        "difference": -0.5222635405132713,
+        "ci95": [
+          -0.548298252809881,
+          -0.4977040229389176
+        ]
+      },
+      "native_id_agreement": {
+        "difference": -0.102783203125,
+        "ci95": [
+          -0.1126708984375,
+          -0.0933837890625
+        ]
+      }
+    },
+    "trained10k_256_compact_peak vs trained10k_256_compact_successor": {
+      "ppl_ratio": {
+        "ratio": 0.9797424107483453,
+        "sequence_bootstrap_ci95": [
+          0.9362229775147557,
+          1.0247070192585748
+        ]
+      },
+      "repeat2": {
+        "difference": -0.006100816812947182,
+        "ci95": [
+          -0.011287946655547594,
+          -0.0007801014729095539
+        ]
+      },
+      "distinct1": {
+        "difference": 0.022859155886546578,
+        "ci95": [
+          0.015711438397929975,
+          0.030047750925699765
+        ]
+      },
+      "unigram_entropy": {
+        "difference": 0.06310719253990543,
+        "ci95": [
+          0.045200681577032414,
+          0.08077447437071124
+        ]
+      },
+      "native_id_agreement": {
+        "difference": 0.04052734375,
+        "ci95": [
+          0.032470703125,
+          0.0487060546875
+        ]
+      }
+    },
+    "trained10k_256_compact_peak vs trained10k_compact_peak": {
+      "ppl_ratio": {
+        "ratio": 1.7424803994408546,
+        "sequence_bootstrap_ci95": [
+          1.6655236955065362,
+          1.8213089079599223
+        ]
+      },
+      "repeat2": {
+        "difference": -0.07261043608439774,
+        "ci95": [
+          -0.07914995940317301,
+          -0.06584258054441743
+        ]
+      },
+      "distinct1": {
+        "difference": 0.18813558490973326,
+        "ci95": [
+          0.17858453197595894,
+          0.19760653015725455
+        ]
+      },
+      "unigram_entropy": {
+        "difference": 0.5578804904285233,
+        "ci95": [
+          0.534488188439896,
+          0.5817187286095076
+        ]
+      },
+      "native_id_agreement": {
+        "difference": 0.1363525390625,
+        "ci95": [
+          0.127197265625,
+          0.1458740234375
+        ]
+      }
+    },
+    "trained10k_256_compact_peak vs trained10k_full_peak": {
+      "ppl_ratio": {
+        "ratio": 0.6222013618621989,
+        "sequence_bootstrap_ci95": [
+          0.5982985565297557,
+          0.645137508027247
+        ]
+      },
+      "repeat2": {
+        "difference": 0.012611508963703872,
+        "ci95": [
+          0.008953002805460266,
+          0.016437891774256076
+        ]
+      },
+      "distinct1": {
+        "difference": -0.08833657654773996,
+        "ci95": [
+          -0.09552980743117405,
+          -0.08124643249518489
+        ]
+      },
+      "unigram_entropy": {
+        "difference": -0.19853322652556246,
+        "ci95": [
+          -0.21568138440898868,
+          -0.18207462219807258
+        ]
+      },
+      "native_id_agreement": {
+        "difference": -0.0736083984375,
+        "ci95": [
+          -0.080810546875,
+          -0.06591796875
+        ]
+      }
+    },
+    "trained10k_256_compact_peak vs baseline10k_all_shared": {
+      "ppl_ratio": {
+        "ratio": 0.95342243548308,
+        "sequence_bootstrap_ci95": [
+          0.9128655683291322,
+          0.9936526812349944
+        ]
+      },
+      "repeat2": {
+        "difference": 0.0006269029693543298,
+        "ci95": [
+          -0.0035779210339208626,
+          0.0049752109702373305
+        ]
+      },
+      "distinct1": {
+        "difference": 0.008403175183438659,
+        "ci95": [
+          -0.00020114723989920897,
+          0.01691310779119353
+        ]
+      },
+      "unigram_entropy": {
+        "difference": 0.03561694991525196,
+        "ci95": [
+          0.01667797817453974,
+          0.05450823631833022
+        ]
+      },
+      "native_id_agreement": {
+        "difference": 0.0335693359375,
+        "ci95": [
+          0.0264892578125,
+          0.040771484375
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "rule": "Largest byte saving with <=2.5pp mean top1 loss vs Q8 on 16 separate calibration sequences.",
+  "calibration_seed": 2026112021,
+  "calibration_size": 16,
+  "calibration": {
+    "q8": {
+      "agreement": 0.96630859375,
+      "kl": 0.005805011780466884,
+      "bytes_saved_payload": 0
+    },
+    "embedding4": {
+      "agreement": 0.8681640625,
+      "kl": 0.14919923339039087,
+      "bytes_saved_payload": 11720448
+    },
+    "embedding6": {
+      "agreement": 0.9501953125,
+      "kl": 0.013148457685019821,
+      "bytes_saved_payload": 5860224
+    },
+    "output4": {
+      "agreement": 0.94580078125,
+      "kl": 0.0214676174800843,
+      "bytes_saved_payload": 11720448
+    },
+    "output6": {
+      "agreement": 0.96875,
+      "kl": 0.006387466477463022,
+      "bytes_saved_payload": 5860224
+    },
+    "body4": {
+      "agreement": 0.61962890625,
+      "kl": 1.0609159879386425,
+      "bytes_saved_payload": 18874368
+    },
+    "body6": {
+      "agreement": 0.9365234375,
+      "kl": 0.032916208379901946,
+      "bytes_saved_payload": 9437184
+    }
+  },
+  "selected": "output4",
+  "test_seed": 2026112001,
+  "path": "/ddn/scratch/nyu/awg4562/flm/depth_as_time/results/compression_push/quant/native6_q8_output4.safetensors",
+  "sha256": "c078f19deca65012e5754fd2b6fe056feefc6f3666f9a23031be057c61f2fcce",
+  "artifact_bytes": 76330832,
+  "test_n": 128,
+  "agreement": {
+    "mean": 0.947998046875,
+    "sequence_bootstrap_ci95": [
+      0.944580078125,
+      0.9512939453125
+    ]
+  },
+  "kl": {
+    "mean": 0.021209229380474426,
+    "sequence_bootstrap_ci95": [
+      0.02075596719587338,
+      0.021694902380841086
+    ]
+  },
+  "gen_ppl": 218.41645318543107,
+  "ppl_ratio_vs_parent": {
+    "ratio": 0.9871141987442399,
+    "sequence_bootstrap_ci95": [
+      0.9748975996517075,
+      1.0007229457520397
+    ]
+  },
+  "teacher_agreement": 0.77056884765625
+}

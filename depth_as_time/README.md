@@ -1,5 +1,23 @@
 # Depth as Time in a one-step *language* flow map (FMLM)
 
+**November 27, does a requested solver time select a useful layer?** A six-query held-out test compared choosing a different FMLM layer for each requested time with reading one fixed layer, at equal word-candidate budget. On words different from both original FLM endpoints, the gain was −0.02 pp on LM1B and +0.00 pp on OpenWebText. Matching actual preceding solver reads to those same requests gained +28.21 and +28.55 pp against a fixed solver read. Tests of the full student vocabulary ranking found smaller time-specific effects. [Solver-query experiments and controls](SOLVER_QUERY_RESULTS.md)
+
+**November 26, editing after a word has settled.** With three blocks remaining, changing only a pronoun yielded its corresponding verb across both subject conditions in 1/62 LM1B and 0/31 OpenWebText generations. Giving the marked verb the same midpoint for its two inflections raised these counts to 49/62 and 21/31. Same-number pronoun controls produced zero opposite-number responses. [Experiment, limits and independent-noise results](AGREEMENT_EDIT_RESULTS.md)
+
+**November 22 allocation test.** A few native generations nominated block 6 on LM1B and block 4 on OpenWebText. Widening that single block ranked first among all twelve equal-size placements on both checkpoints for native and original 128-query FLM token agreement. Solver gains over widening the next block were +0.52 and +1.90 percentage points. In an otherwise shared stack the useful private width varies by checkpoint. On LM1B, 394,240 additional parameters over a separately trained fully tied model gained 1.98 solver points. [Results, figure, model and independent review](COMMITMENT_POLICY_RESULTS.md)
+
+**Commitment, capacity and original solver time.** At equal size the peak MLP improves agreement with the 128-query original FLM by 4.89 pp on LM1B and 2.59 pp on OWT versus block 0. Matched token interventions localize a vulnerability to sharing. Matching native commitment, confidence and final word identity substantially attenuates the relation between the compression gain and original solver time. [Experiments and figure](COMMITMENT_EXCHANGE_RESULTS.md) · [Independent research-stage review](results/commitment_exchange/INDEPENDENT_REVIEW.md)
+
+**Independent review and teacher-time tests.** On LM1B and OWT a weak population ordering of transient words survives a correction for early-query bias. Pairing a word with its teacher timing on other inputs recovers almost all of that ordering. Explicit horizon supervision changes word rankings at a fixed block on LM1B. The new interventions test real continuation, equal-compute reuse and ELF teacher corrections. [Results and figure](REFEREE_DEVELOPMENT_RESULTS.md) · [Independent referee report](REFEREE_DEPTH_TIME.md)
+
+**November 20 compression update.** Protecting the native commitment peak beats the neighboring MLP at equal width on LM1B and OWT. LM1B also has a block-specific Q4 grouping effect. The OWT precision maximum occurs earlier. [Paired comparisons, generation quality and model exports](COMPRESSION_PUSH_RESULTS.md).
+
+**2026-11-06 internal-recurrence update:** [Loop quality and latency results](LOOP_QUALITY_RESULTS.md). After negative2000-update pilots, matched10000-update continuation finds reproducible PPL gains from a second internal traversal:201.16/201.55 versus206.27/206.59 for the trained one-step control on two fresh1024-input sets, at1.33–1.34x the speed of FMLM2. Repetition increases, MAUVE superiority over that control does not replicate, and real MMD is statistically unresolved. This is a modest PPL–latency tradeoff, not established teacher-time reproduction or an equal-quality FMLM2 speedup.
+
+**Later controlled audit:** [MECHANISM_AUDIT.md](MECHANISM_AUDIT.md) records calibrated time probes, ELF paired-state controls, and component-sharing experiments. The observations below are historical; in particular, native-readout time matching is not evidence that hidden states faithfully replay teacher time. The audit distinguishes these claims and records subsequent controls.
+
+**Current continuation:** [CONTINUATION_RESULTS.md](CONTINUATION_RESULTS.md) tracks longer training, OWT replication and teacher-grid/specificity experiments. Focused records: [complementary attention/MLP sharing](NATIVE_ATTENTION_COMPLEMENT.md), [fresh-input confirmation](FRESH_ALLOCATION_CONFIRMATION.md), [new-regime importance control](NATIVE_ATTENTION_IMPORTANCE_RESULTS.md), [new-regime training-seed replication](NATIVE_ATTENTION_SEED0_REPLICATION_RESULTS.md), [common independent quality reference](INDEPENDENT_LANDMARKS.md), [OWT training-seed replication](OWT_SEED1_REPLICATION_RESULTS.md), [frozen-native token selectivity](NATIVE_SELECTIVITY.md), [largest-loss anchor baseline](DONOR_IMPORTANCE_BASELINE.md), [standard MAUVE quality](MAUVE_RESULTS.md), [same-model horizon calibration](SELF_HORIZON_RESULTS.md), [corrected conditional probes and stable diagonal reference](CONDITIONAL_RESIDUAL_RESULTS.md), [horizon-change transition control](HORIZON_TRANSITION_RESULTS.md), [ELF endpoint/decoder decomposition](ELF_DECODER_AVERAGING.md), and [novelty against prior work](NOVELTY_AUDIT.md).
+
 Question: does the "depth as time" observation of
 [Asiimwe et al., arXiv:2610.03626](../papers/2610.03626.pdf) — one-step generators
 unroll the multi-step denoising trajectory across network depth, readable with the
@@ -20,7 +38,7 @@ transfers, but "noise" has two different faces in token space:
 
 | | vision | language (FLM) |
 |---|---|---|
-| state x_t | noisy image | argmax(x_t) = true token w.p. 1 - P_e(t), otherwise a random vocab item. FLM's time reparameterisation tau(t) is *exactly* "fraction of tokens decided" (Eq. 25). |
+| state x_t | noisy image | Under the prescribed forward corruption, argmax(x_t) recovers the clean token with probability 1 - P_e(t). FLM's tau(t) parameterizes this recovery probability (Eq. 25); it is not itself permanent commitment along a sampled trajectory. |
 | clean prediction E[x_1 \| x_t] | blurry image, mean image at full noise | per-token posterior on the simplex; at full noise it is the positional unigram marginal m, whose argmax is "the the the , the ." (Gen. PPL 6.3, entropy 1.1) — the language "mean image". Blur = entropy / mass on the marginal. |
 
 The layer readout we use is the paper's parameter-free probe (Eq. 2): decode the
@@ -43,7 +61,7 @@ depth and time.
 
 Figures are in `results/figs/`; all numbers in `results/figs/summary.json`.
 
-### 2.1 Progress across depth is monotone and not a readout artifact (fig1)
+### 2.1 Native-readout progress and the initial random-head control (fig1)
 
 Normalized remaining token disagreement rho(i) with the final output:
 
@@ -53,8 +71,10 @@ Normalized remaining token disagreement rho(i) with the final output:
 | agreement w/ final | .27 | .29 | .31 | .33 | .35 | .38 | .41 | .60 | .66 | .73 | .81 | .88 | 1 |
 | random probe agreement | .00 | .00 | .02 | .02 | .02 | .03 | .03 | .03 | .04 | .06 | .10 | .25 | 1 |
 
-The random linear probe (Appendix B.1 control) sees nothing until the last two
-blocks, so the progression is semantic, not "any linear map converges". The
+The random linear probe (Appendix B.1 control) has much lower intermediate
+agreement until the last two blocks. Thus the effect depends on the trained
+readout; this comparison alone does not establish semantic progression or
+eliminate readout-basis effects. The
 "trained probe" of the paper (ridge fit on the final layer only) coincides with
 W_out here (the head is an affine map of LayerNorm(h) for fixed conditioning), so
 it is not an informative control for this model.
@@ -119,6 +139,8 @@ the 128-step teacher end at different sentences from the same z (token agreement
 
 ### 2.4 Denoise-then-renoise transfers to language as sharpen-then-blur (fig8, fig9)
 
+The [logit-scale controls](LATE_REFINEMENT_RESULTS.md#readout-scale-controls-on-lm1b-and-openwebtext) retain the short-query reversal under scale matching on LM1B. On OWT the same control reverses the late clean-token NLL change and moves the full-query entropy minimum from block 9 to block 11. The raw native curves below describe the model's original score calibration.
+
 FMLM is interval-conditioned on (tau_s, tau_t). Its output delta_{s,t} is a convex
 average of single-time posteriors along [s, t] (FLM Prop. 3.3), so a noisy endpoint
 (t < 1) has a *blurrier* target. The noise part of X_{s,t} is fixed by the
@@ -151,8 +173,10 @@ In every NFE of the multi-step rollouts — including the last one, whose input 
 almost clean — depths 2–6 show the same marginal-like plateau and depth 7 the same
 commitment (fig9). So the plateau is a fixed stage of the student's depthwise
 computation, not "the posterior at a high noise level", and the readout at those
-depths should not be read as a noisy state. The FLM teacher (same architecture,
-FMLM is initialised from it) has no such plateau. The tuned lens (2.6) shows the
+depths should not be read as a noisy state. The FLM teacher (same architecture)
+has no such plateau. The released LM1B FMLM config records
+`initialize_student_from_teacher=false`; OWT records `true`, so their initialization
+histories must not be conflated. The tuned lens (2.6) shows the
 plateau is partly a W_out basis mismatch, while the depth-7 jump is real.
 
 ### 2.6 Controls: tuned lens and noise seeding (`results/controls/summary.json`)
@@ -187,11 +211,11 @@ noise, i.e. Gumbel-max-like) predicts the final token at
 | FMLM 1-step output | .156 | .163 | .197 | .231 | .302 | **.404** | .184 |
 | FLM 128-step output (same z) | .133 | .139 | .169 | .199 | .252 | **.329** | .162 |
 
-(depth-0 W_out readout: .269 / .213). So about 40% of the one-step output tokens
-(33% for the 128-step teacher) are fixed by each position's own noise vector
-without any context — the language counterpart of the noise fixing the coarse
-layout of an image. This is the "noise component" that a language readout carries,
-and it is visible already at depth 0.
+(depth-0 W_out readout: .269 / .213). The position-wise rule predicts about40%
+of one-step output tokens (33% for the128-step teacher). This is a predictive
+association with local noise; it does not show that those tokens are fixed
+independently of context. Later context and input-noise interventions, and the
+input-projection analysis in the controlled audit, are separate instruments.
 
 ### 2.7 Toy with an exact posterior (`toy/toy.py`, `toy/toy_plots.py`)
 

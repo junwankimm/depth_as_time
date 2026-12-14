@@ -1,0 +1,12 @@
+{
+  "allocation": "222466",
+  "mode": "authorized overlapping Slurm step, timeout30s",
+  "float32_matmul_precision": "high",
+  "allow_tf32": true,
+  "fp32_max_absolute_additivity_error": 0.002017974853515625,
+  "fp32_max_relative_error": 0.00011285005166428164,
+  "fp64_max_absolute_error": 3.552713678800501e-15,
+  "fp64_max_relative_error": 2.566539771342943e-16,
+  "resolution": "Only V16 diagnostic delta and projector use float64; model precision untouched",
+  "source_sha256": "5b5fc3a33b0f4f6f444f608c2fd51df392d41af234b75185d4f8d292d9cd0d74"
+}

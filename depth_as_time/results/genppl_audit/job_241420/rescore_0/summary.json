@@ -1,0 +1,331 @@
+{
+  "env": {
+    "TORCH_ALLOW_TF32_CUBLAS_OVERRIDE": "1",
+    "allow_tf32_default": true,
+    "torch": "2.13.0a0+8145d630e8.nv26.06",
+    "gpu": "NVIDIA GB200"
+  },
+  "models": {
+    "teacher": {
+      "archived_legacy_per_seed": [
+        115.3675505998365,
+        118.39567075795836,
+        116.7057990841565
+      ],
+      "reproduced_legacy_per_seed": [
+        115.3675505998365,
+        118.39567075795836,
+        116.7057990841565
+      ],
+      "legacy_reproduction_max_rel_error": 0.0,
+      "mean_of_seed_ppl": {
+        "legacy_tf32": 116.82299963625253,
+        "legacy_strict_tf32": 116.82299963625253,
+        "legacy_content_tf32": 221.4421835229232,
+        "clean_strict_tf32": 208.7412067525141,
+        "legacy_fp32": 116.82138935023711,
+        "legacy_strict_fp32": 116.82138935023711,
+        "legacy_content_fp32": 221.43868627579613,
+        "clean_strict_fp32": 208.74005361282457
+      },
+      "pooled_ppl": {
+        "legacy_tf32": 116.8164731230142,
+        "legacy_strict_tf32": 116.8164731230142,
+        "legacy_content_tf32": 221.43608310976236,
+        "clean_strict_tf32": 208.73674842840836,
+        "legacy_fp32": 116.81486375770841,
+        "legacy_strict_fp32": 116.81486375770841,
+        "legacy_content_fp32": 221.43262934732832,
+        "clean_strict_fp32": 208.73548858027323
+      },
+      "per_seed_ppl": {
+        "legacy_tf32": [
+          115.36756965895259,
+          118.39565119858963,
+          116.7057780512154
+        ],
+        "legacy_strict_tf32": [
+          115.36756965895259,
+          118.39565119858963,
+          116.7057780512154
+        ],
+        "legacy_content_tf32": [
+          219.0239490362382,
+          223.4717812682393,
+          221.83082026429196
+        ],
+        "clean_strict_tf32": [
+          206.83603468492575,
+          210.5366836435544,
+          208.8509019290622
+        ],
+        "legacy_fp32": [
+          115.36596177368818,
+          118.3938304133288,
+          116.70437586369435
+        ],
+        "legacy_strict_fp32": [
+          115.36596177368818,
+          118.3938304133288,
+          116.70437586369435
+        ],
+        "legacy_content_fp32": [
+          219.02057202780813,
+          223.46770684768683,
+          221.82777995189335
+        ],
+        "clean_strict_fp32": [
+          206.83436860734193,
+          210.5356253836354,
+          208.8501668474964
+        ]
+      },
+      "unigram_entropy": 4.1457517123781145,
+      "source_special_fraction": 0.053906758626302086,
+      "stats": {
+        "legacy_text_tf32": {
+          "mean_attended_gpt2_tokens": 128.0,
+          "fraction_filling_window": 1.0,
+          "special_string_target_fraction": 0.1577878937007874,
+          "mean_nll_special_targets": 1.347032874431449,
+          "mean_nll_content_targets": 5.40013398400409
+        },
+        "clean_text_tf32": {
+          "mean_attended_gpt2_tokens": 122.35025787353516,
+          "fraction_filling_window": 0.0283203125,
+          "special_string_target_fraction": 0.0,
+          "mean_nll_special_targets": 0.0,
+          "mean_nll_content_targets": 5.341073881133513
+        },
+        "legacy_text_fp32": {
+          "mean_attended_gpt2_tokens": 128.0,
+          "fraction_filling_window": 1.0,
+          "special_string_target_fraction": 0.1577878937007874,
+          "mean_nll_special_targets": 1.347030590074724,
+          "mean_nll_content_targets": 5.400118767194995
+        },
+        "clean_text_fp32": {
+          "mean_attended_gpt2_tokens": 122.35025787353516,
+          "fraction_filling_window": 0.0283203125,
+          "special_string_target_fraction": 0.0,
+          "mean_nll_special_targets": 0.0,
+          "mean_nll_content_targets": 5.341067510220286
+        }
+      }
+    },
+    "lm1b_tied1_K12": {
+      "archived_legacy_per_seed": [
+        101.0401673595362,
+        102.76327186005767,
+        101.56828122002419
+      ],
+      "reproduced_legacy_per_seed": [
+        101.0401673595362,
+        102.76327186005767,
+        101.56828122002419
+      ],
+      "legacy_reproduction_max_rel_error": 0.0,
+      "mean_of_seed_ppl": {
+        "legacy_tf32": 101.79056996359684,
+        "legacy_strict_tf32": 101.79056996359684,
+        "legacy_content_tf32": 199.47144046723352,
+        "clean_strict_tf32": 189.72188555050056,
+        "legacy_fp32": 101.78888897177349,
+        "legacy_strict_fp32": 101.78888897177349,
+        "legacy_content_fp32": 199.46735264205122,
+        "clean_strict_fp32": 189.71882161364624
+      },
+      "pooled_ppl": {
+        "legacy_tf32": 101.78802299036664,
+        "legacy_strict_tf32": 101.78802299036664,
+        "legacy_content_tf32": 199.46902253533284,
+        "clean_strict_tf32": 189.71865925995564,
+        "legacy_fp32": 101.78639238718414,
+        "legacy_strict_fp32": 101.78639238718414,
+        "legacy_content_fp32": 199.46485986926058,
+        "clean_strict_fp32": 189.71562802474313
+      },
+      "per_seed_ppl": {
+        "legacy_tf32": [
+          101.04014611494352,
+          102.76327340340717,
+          101.56829037243979
+        ],
+        "legacy_strict_tf32": [
+          101.04014611494352,
+          102.76327340340717,
+          101.56829037243979
+        ],
+        "legacy_content_tf32": [
+          198.1221961810908,
+          200.77957285189916,
+          199.51255236871063
+        ],
+        "clean_strict_tf32": [
+          188.5909290973129,
+          191.32266124393934,
+          189.25206631024935
+        ],
+        "legacy_fp32": [
+          101.03878647030459,
+          102.76134732125678,
+          101.56653312375914
+        ],
+        "legacy_strict_fp32": [
+          101.03878647030459,
+          102.76134732125678,
+          101.56653312375914
+        ],
+        "legacy_content_fp32": [
+          198.11875004827309,
+          200.7750380605534,
+          199.5082698173272
+        ],
+        "clean_strict_fp32": [
+          188.58813960726897,
+          191.31954076734033,
+          189.24878446632945
+        ]
+      },
+      "unigram_entropy": 3.9875971858079233,
+      "source_special_fraction": 0.057866414388020836,
+      "stats": {
+        "legacy_text_tf32": {
+          "mean_attended_gpt2_tokens": 128.0,
+          "fraction_filling_window": 1.0,
+          "special_string_target_fraction": 0.17095482693569553,
+          "mean_nll_special_targets": 1.3603135963761488,
+          "mean_nll_content_targets": 5.295657789375075
+        },
+        "clean_text_tf32": {
+          "mean_attended_gpt2_tokens": 120.6943359375,
+          "fraction_filling_window": 0.0013020833721384406,
+          "special_string_target_fraction": 0.0,
+          "mean_nll_special_targets": 0.0,
+          "mean_nll_content_targets": 5.245542573993544
+        },
+        "legacy_text_fp32": {
+          "mean_attended_gpt2_tokens": 128.0,
+          "fraction_filling_window": 1.0,
+          "special_string_target_fraction": 0.17095482693569553,
+          "mean_nll_special_targets": 1.3603166418654513,
+          "mean_nll_content_targets": 5.295637693346978
+        },
+        "clean_text_fp32": {
+          "mean_attended_gpt2_tokens": 120.6943359375,
+          "fraction_filling_window": 0.0013020833721384406,
+          "special_string_target_fraction": 0.0,
+          "mean_nll_special_targets": 0.0,
+          "mean_nll_content_targets": 5.245526256387663
+        }
+      }
+    },
+    "lm1b_tied2_split_K12": {
+      "archived_legacy_per_seed": [
+        103.5023632747337,
+        104.62535210190678,
+        103.88802388385076
+      ],
+      "reproduced_legacy_per_seed": [
+        103.5023632747337,
+        104.62535210190678,
+        103.88802388385076
+      ],
+      "legacy_reproduction_max_rel_error": 0.0,
+      "mean_of_seed_ppl": {
+        "legacy_tf32": 104.00524273990787,
+        "legacy_strict_tf32": 104.00524273990787,
+        "legacy_content_tf32": 202.04095375617374,
+        "clean_strict_tf32": 191.84585798901412,
+        "legacy_fp32": 104.00364266620461,
+        "legacy_strict_fp32": 104.00364266620461,
+        "legacy_content_fp32": 202.03717297802373,
+        "clean_strict_fp32": 191.84250533120996
+      },
+      "pooled_ppl": {
+        "legacy_tf32": 104.00420041270202,
+        "legacy_strict_tf32": 104.00420041270202,
+        "legacy_content_tf32": 202.03624609164223,
+        "clean_strict_tf32": 191.84349469629848,
+        "legacy_fp32": 104.00260095095432,
+        "legacy_strict_fp32": 104.00260095095432,
+        "legacy_content_fp32": 202.0324285606196,
+        "clean_strict_fp32": 191.8401065913324
+      },
+      "per_seed_ppl": {
+        "legacy_tf32": [
+          103.50238037367994,
+          104.62534424533143,
+          103.88800360071222
+        ],
+        "legacy_strict_tf32": [
+          103.50238037367994,
+          104.62534424533143,
+          103.88800360071222
+        ],
+        "legacy_content_tf32": [
+          200.36011147857715,
+          203.59404806074957,
+          202.16870172919448
+        ],
+        "clean_strict_tf32": [
+          191.06476731909584,
+          193.23901134258807,
+          191.23379530535846
+        ],
+        "legacy_fp32": [
+          103.50088811263635,
+          104.62353410608942,
+          103.8865057798881
+        ],
+        "legacy_strict_fp32": [
+          103.50088811263635,
+          104.62353410608942,
+          103.8865057798881
+        ],
+        "legacy_content_fp32": [
+          200.35663692736495,
+          203.58969064038757,
+          202.16519136631877
+        ],
+        "clean_strict_fp32": [
+          191.06087383068763,
+          193.23645243428732,
+          191.23018972865498
+        ]
+      },
+      "unigram_entropy": 3.98731222958304,
+      "source_special_fraction": 0.057314554850260414,
+      "stats": {
+        "legacy_text_tf32": {
+          "mean_attended_gpt2_tokens": 128.0,
+          "fraction_filling_window": 1.0,
+          "special_string_target_fraction": 0.16914780183727035,
+          "mean_nll_special_targets": 1.3827934399245363,
+          "mean_nll_content_targets": 5.308447888644833
+        },
+        "clean_text_tf32": {
+          "mean_attended_gpt2_tokens": 120.80599212646484,
+          "fraction_filling_window": 0.001953125,
+          "special_string_target_fraction": 0.0,
+          "mean_nll_special_targets": 0.0,
+          "mean_nll_content_targets": 5.256678888937192
+        },
+        "legacy_text_fp32": {
+          "mean_attended_gpt2_tokens": 128.0,
+          "fraction_filling_window": 1.0,
+          "special_string_target_fraction": 0.16914780183727035,
+          "mean_nll_special_targets": 1.3827954524790884,
+          "mean_nll_content_targets": 5.3084278363237
+        },
+        "clean_text_fp32": {
+          "mean_attended_gpt2_tokens": 120.80599212646484,
+          "fraction_filling_window": 0.001953125,
+          "special_string_target_fraction": 0.0,
+          "mean_nll_special_targets": 0.0,
+          "mean_nll_content_targets": 5.256662586538566
+        }
+      }
+    }
+  }
+}

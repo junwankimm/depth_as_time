@@ -1,0 +1,16 @@
+{
+  "purpose": "Separate paired continuous-only optimization-sensitivity test; main10kfour-cell result unchanged",
+  "seed": 20261207,
+  "steps_per_cell": 10000,
+  "optimizer_reset": "Fresh Adam3e-4 with original1000-step LR warmup",
+  "ema_reset": "Fresh EMA.999 from each parent saved EMA model",
+  "exact_parent_resume": false,
+  "checkpointing": "Online+EMA+Adam+scheduler+CPU/CUDA/smoothing RNG every1000steps",
+  "smoke": "222525 COMPLETED; actual20-step split10+10 bitwise identical to uninterrupted20 for all train states and RNGs",
+  "quality_gates": "Same toy_physical_predeclared_gates.json; transitions recalibrated independently before interventions",
+  "source_sha256": {
+    "depth_as_time/toy/train_psd_quality_fork.py": "b02e08c1698569e3d2337f543fcf9bf6eedb44da93cd052e05425502ff95b0bb",
+    "depth_as_time/tests/test_psd_fork_resume.py": "77a7d0f794fb6a96f966755c34fe00ac0274b10b65242db20caa45346b9bd74c",
+    "depth_as_time/toy/check_psd_fork_smoke.py": "9a2bf6473de92b2be2de1fc6fe1bb7a4f6a9f68d6504a3dbc6254ae58f1f0d5f"
+  }
+}

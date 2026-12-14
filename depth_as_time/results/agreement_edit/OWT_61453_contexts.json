@@ -1,0 +1,750 @@
+[
+  {
+    "seq": 0,
+    "pos": 482,
+    "token_window": [
+      "Ġout",
+      "?",
+      "ĠIs",
+      "Ġit",
+      "Ġis",
+      "Ġfor",
+      "Ġthe",
+      "Ġones"
+    ],
+    "possible_subword_suffix": false,
+    "trace_commit": 5,
+    "score_commit": 5
+  },
+  {
+    "seq": 1,
+    "pos": 820,
+    "token_window": [
+      "Ġfigures",
+      "Ġhave",
+      ",",
+      "Ġit",
+      "Ġis",
+      "Ġstill",
+      "Ġat",
+      "Ġstake"
+    ],
+    "possible_subword_suffix": false,
+    "trace_commit": 6,
+    "score_commit": 6
+  },
+  {
+    "seq": 2,
+    "pos": 505,
+    "token_window": [
+      "-",
+      "%,",
+      "Ġand",
+      "Ġit",
+      "Ġis",
+      "Ġtrue",
+      "Ġto",
+      "Ġnational"
+    ],
+    "possible_subword_suffix": false,
+    "trace_commit": 4,
+    "score_commit": 4
+  },
+  {
+    "seq": 3,
+    "pos": 413,
+    "token_window": [
+      "Ġwritten",
+      "Ġas",
+      "Ġif",
+      "Ġthey",
+      "Ġwere",
+      "Ġrein",
+      "v",
+      "ailing"
+    ],
+    "possible_subword_suffix": false,
+    "trace_commit": 8,
+    "score_commit": 8
+  },
+  {
+    "seq": 4,
+    "pos": 333,
+    "token_window": [
+      "Ġthe",
+      "ĠSouth",
+      "ĠNational",
+      "Ġit",
+      "Ġhas",
+      "Ġbeen",
+      "Ġa",
+      "Ġlong"
+    ],
+    "possible_subword_suffix": false,
+    "trace_commit": 7,
+    "score_commit": 7
+  },
+  {
+    "seq": 5,
+    "pos": 68,
+    "token_window": [
+      "Ġwas",
+      "Ġheld",
+      "Ġas",
+      "Ġhe",
+      "Ġwas",
+      "Ġreleased",
+      ")",
+      "Ċ"
+    ],
+    "possible_subword_suffix": false,
+    "trace_commit": 0,
+    "score_commit": 0
+  },
+  {
+    "seq": 6,
+    "pos": 67,
+    "token_window": [
+      ",",
+      "ĠI",
+      "Ġif",
+      "Ġhe",
+      "Ġis",
+      "Ġ\"",
+      "That",
+      "'s"
+    ],
+    "possible_subword_suffix": false,
+    "trace_commit": 5,
+    "score_commit": 5
+  },
+  {
+    "seq": 7,
+    "pos": 339,
+    "token_window": [
+      "Ġto",
+      "Ġconvince",
+      "Ġwhether",
+      "Ġthey",
+      "Ġwere",
+      "Ġmaking",
+      "Ġfor",
+      "Ġa"
+    ],
+    "possible_subword_suffix": false,
+    "trace_commit": 6,
+    "score_commit": 6
+  },
+  {
+    "seq": 8,
+    "pos": 30,
+    "token_window": [
+      "Ġso",
+      ",",
+      "Ġif",
+      "Ġhe",
+      "Ġis",
+      "Ġgoing",
+      "Ġto",
+      "Ġthe"
+    ],
+    "possible_subword_suffix": false,
+    "trace_commit": 1,
+    "score_commit": 1
+  },
+  {
+    "seq": 9,
+    "pos": 847,
+    "token_window": [
+      "Ġnote",
+      ",",
+      "Ġand",
+      "Ġthey",
+      "Ġare",
+      "Ġhere",
+      "Ġto",
+      "Ċ"
+    ],
+    "possible_subword_suffix": false,
+    "trace_commit": 0,
+    "score_commit": 0
+  },
+  {
+    "seq": 10,
+    "pos": 385,
+    "token_window": [
+      "Ġenough",
+      ".",
+      "ĠAnd",
+      "Ġit",
+      "Ġis",
+      "Ġstill",
+      "Ġused",
+      "Ġthis"
+    ],
+    "possible_subword_suffix": false,
+    "trace_commit": 0,
+    "score_commit": 0
+  },
+  {
+    "seq": 11,
+    "pos": 105,
+    "token_window": [
+      "Ġinterest",
+      ".",
+      "ĠBut",
+      "Ġit",
+      "Ġis",
+      "Ġmy",
+      "Ġbeing",
+      "I"
+    ],
+    "possible_subword_suffix": false,
+    "trace_commit": 0,
+    "score_commit": 0
+  },
+  {
+    "seq": 12,
+    "pos": 559,
+    "token_window": [
+      "Ċ",
+      "Yes",
+      ",",
+      "Ġthey",
+      "Ġwere",
+      ",",
+      "Ġbut",
+      "Ġto"
+    ],
+    "possible_subword_suffix": false,
+    "trace_commit": 5,
+    "score_commit": 5
+  },
+  {
+    "seq": 13,
+    "pos": 794,
+    "token_window": [
+      "ĠI",
+      "Ġhigh",
+      "Ġcourt",
+      "Ġit",
+      "Ġhas",
+      "Ġover",
+      "Ġto",
+      "Ġgood"
+    ],
+    "possible_subword_suffix": false,
+    "trace_commit": 6,
+    "score_commit": 6
+  },
+  {
+    "seq": 16,
+    "pos": 623,
+    "token_window": [
+      "Ġheard",
+      "Ġabout",
+      "Ġthat",
+      "Ġit",
+      "Ġwas",
+      "Ġreally",
+      "Ġto",
+      "Ġthe"
+    ],
+    "possible_subword_suffix": false,
+    "trace_commit": 11,
+    "score_commit": 11
+  },
+  {
+    "seq": 17,
+    "pos": 949,
+    "token_window": [
+      "âĢ",
+      "Ļ",
+      "t",
+      "Ġwe",
+      "Ġhave",
+      "Ġtheir",
+      "Ġown",
+      "Ġnames"
+    ],
+    "possible_subword_suffix": false,
+    "trace_commit": 1,
+    "score_commit": 1
+  },
+  {
+    "seq": 18,
+    "pos": 47,
+    "token_window": [
+      "Ċ",
+      "Ċ",
+      "And",
+      "Ġwe",
+      "Ġare",
+      "Ġtold",
+      "Ġare",
+      "Ġthat"
+    ],
+    "possible_subword_suffix": false,
+    "trace_commit": 6,
+    "score_commit": 6
+  },
+  {
+    "seq": 19,
+    "pos": 788,
+    "token_window": [
+      "ĠDick",
+      "ĠA",
+      "Ġsaid",
+      "Ġit",
+      "Ġis",
+      "Ġnow",
+      ".",
+      "Ċ"
+    ],
+    "possible_subword_suffix": false,
+    "trace_commit": 3,
+    "score_commit": 3
+  },
+  {
+    "seq": 21,
+    "pos": 437,
+    "token_window": [
+      "ĠIn",
+      "Ġfour",
+      "Ġyears",
+      "Ġit",
+      "Ġwas",
+      "Ġmuch",
+      "Ġless",
+      "Ġthat"
+    ],
+    "possible_subword_suffix": false,
+    "trace_commit": 9,
+    "score_commit": 9
+  },
+  {
+    "seq": 22,
+    "pos": 664,
+    "token_window": [
+      "Ġsaid",
+      "Ġthe",
+      "Ġway",
+      "Ġthey",
+      "Ġwere",
+      "Ġgiven",
+      "Ġdue",
+      "Ġfrom"
+    ],
+    "possible_subword_suffix": false,
+    "trace_commit": 3,
+    "score_commit": 3
+  },
+  {
+    "seq": 23,
+    "pos": 764,
+    "token_window": [
+      ",",
+      "âĢ",
+      "Ŀ",
+      "Ġhe",
+      "Ġwas",
+      "Ġreal",
+      ",",
+      "Ġthe"
+    ],
+    "possible_subword_suffix": false,
+    "trace_commit": 0,
+    "score_commit": 0
+  },
+  {
+    "seq": 24,
+    "pos": 713,
+    "token_window": [
+      "âĢ",
+      "Ġand",
+      "s",
+      "Ġit",
+      "Ġwas",
+      ",",
+      "Ġthe",
+      "Ġbest"
+    ],
+    "possible_subword_suffix": false,
+    "trace_commit": 10,
+    "score_commit": 10
+  },
+  {
+    "seq": 25,
+    "pos": 527,
+    "token_window": [
+      "Ġit",
+      "Ġwill",
+      ",",
+      "Ġit",
+      "Ġwas",
+      "Ġcertain",
+      ",",
+      "ĠI"
+    ],
+    "possible_subword_suffix": false,
+    "trace_commit": 5,
+    "score_commit": 5
+  },
+  {
+    "seq": 26,
+    "pos": 77,
+    "token_window": [
+      ",",
+      "Ġbut",
+      "Ġthat",
+      "Ġwe",
+      "Ġhave",
+      "Ġto",
+      "Ġmake",
+      "Ġpeople"
+    ],
+    "possible_subword_suffix": false,
+    "trace_commit": 9,
+    "score_commit": 9
+  },
+  {
+    "seq": 27,
+    "pos": 529,
+    "token_window": [
+      "Ġcase",
+      ".",
+      "ĠWhen",
+      "Ġit",
+      "Ġhas",
+      "Ġa",
+      "Ġlot",
+      ":"
+    ],
+    "possible_subword_suffix": false,
+    "trace_commit": 6,
+    "score_commit": 6
+  },
+  {
+    "seq": 28,
+    "pos": 888,
+    "token_window": [
+      "Ġof",
+      "Ġthe",
+      "Ġgreatest",
+      "Ġthey",
+      "Ġhave",
+      "Ġbeen",
+      "Ġto",
+      "Ġmake"
+    ],
+    "possible_subword_suffix": false,
+    "trace_commit": 0,
+    "score_commit": 0
+  },
+  {
+    "seq": 29,
+    "pos": 62,
+    "token_window": [
+      "ĠState",
+      ":",
+      "Ġunless",
+      "Ġit",
+      "Ġis",
+      "Ġto",
+      "Ġnot",
+      "Ġrecord"
+    ],
+    "possible_subword_suffix": false,
+    "trace_commit": 7,
+    "score_commit": 7
+  },
+  {
+    "seq": 30,
+    "pos": 973,
+    "token_window": [
+      "Ġseveral",
+      "Ġmore",
+      "Ġthat",
+      "Ġit",
+      "Ġis",
+      "Ġthe",
+      "Ġclass",
+      "Ġin"
+    ],
+    "possible_subword_suffix": false,
+    "trace_commit": 2,
+    "score_commit": 2
+  },
+  {
+    "seq": 31,
+    "pos": 867,
+    "token_window": [
+      "but",
+      "Ġnever",
+      "Ġhe",
+      "Ġit",
+      "Ġwas",
+      "Ġthe",
+      "Ġsun",
+      "Ġtoo"
+    ],
+    "possible_subword_suffix": false,
+    "trace_commit": 1,
+    "score_commit": 1
+  },
+  {
+    "seq": 32,
+    "pos": 856,
+    "token_window": [
+      "Ġimportantly",
+      ",",
+      "Ġthat",
+      "Ġit",
+      "Ġis",
+      "Ġnecessary",
+      "Ġto",
+      "Ġunderstand"
+    ],
+    "possible_subword_suffix": false,
+    "trace_commit": 0,
+    "score_commit": 0
+  },
+  {
+    "seq": 33,
+    "pos": 601,
+    "token_window": [
+      "Ļ",
+      "s",
+      "Ġdaily",
+      "Ġhe",
+      "Ġwas",
+      "ĠD",
+      "ain",
+      "es"
+    ],
+    "possible_subword_suffix": false,
+    "trace_commit": 0,
+    "score_commit": 0
+  },
+  {
+    "seq": 34,
+    "pos": 350,
+    "token_window": [
+      "Ġsoc",
+      "i",
+      "ĠAs",
+      "Ġit",
+      "Ġhas",
+      "Ġlong",
+      "Ġbeen",
+      ","
+    ],
+    "possible_subword_suffix": false,
+    "trace_commit": 5,
+    "score_commit": 5
+  },
+  {
+    "seq": 36,
+    "pos": 307,
+    "token_window": [
+      "Ġchild",
+      "Ġin",
+      "Ġthese",
+      "Ġshe",
+      "Ġis",
+      "Ġall",
+      "Ġat",
+      "Ġan"
+    ],
+    "possible_subword_suffix": false,
+    "trace_commit": 7,
+    "score_commit": 7
+  },
+  {
+    "seq": 37,
+    "pos": 773,
+    "token_window": [
+      "Ġfull",
+      "Ġpolitical",
+      "Ġhealth",
+      "Ġit",
+      "Ġis",
+      "Ġnot",
+      "Ġto",
+      "Ġbe"
+    ],
+    "possible_subword_suffix": false,
+    "trace_commit": 1,
+    "score_commit": 1
+  },
+  {
+    "seq": 38,
+    "pos": 856,
+    "token_window": [
+      "G",
+      "raphic",
+      "Ġby",
+      "Ġit",
+      "Ġwas",
+      "Ġsmall",
+      "Ġin",
+      "Ġthe"
+    ],
+    "possible_subword_suffix": false,
+    "trace_commit": 8,
+    "score_commit": 8
+  },
+  {
+    "seq": 39,
+    "pos": 764,
+    "token_window": [
+      "Ġtalked",
+      "Ġabout",
+      "Ġwhen",
+      "Ġshe",
+      "Ġwas",
+      "Ġ9",
+      "ĠPM",
+      ","
+    ],
+    "possible_subword_suffix": false,
+    "trace_commit": 1,
+    "score_commit": 1
+  },
+  {
+    "seq": 40,
+    "pos": 662,
+    "token_window": [
+      "Ġpolitical",
+      "Ġwill",
+      "Ġas",
+      "Ġit",
+      "Ġis",
+      "Ġa",
+      "Ġcountry",
+      "Ġof"
+    ],
+    "possible_subword_suffix": false,
+    "trace_commit": 10,
+    "score_commit": 10
+  },
+  {
+    "seq": 41,
+    "pos": 390,
+    "token_window": [
+      "Ġmemory",
+      ",",
+      "Ġand",
+      "Ġshe",
+      "Ġwas",
+      "Ġin",
+      "Ġthe",
+      "Ġentire"
+    ],
+    "possible_subword_suffix": false,
+    "trace_commit": 4,
+    "score_commit": 4
+  },
+  {
+    "seq": 42,
+    "pos": 199,
+    "token_window": [
+      "Ġhis",
+      "Ġmind",
+      "Ġthat",
+      "Ġhe",
+      "Ġhas",
+      "Ġkilled",
+      "Ġan",
+      "-"
+    ],
+    "possible_subword_suffix": false,
+    "trace_commit": 5,
+    "score_commit": 5
+  },
+  {
+    "seq": 43,
+    "pos": 276,
+    "token_window": [
+      "Ġtaking",
+      "Ġthe",
+      "Ġand",
+      "Ġhe",
+      "Ġwas",
+      "Ġdue",
+      ",",
+      "Ġis"
+    ],
+    "possible_subword_suffix": false,
+    "trace_commit": 3,
+    "score_commit": 3
+  },
+  {
+    "seq": 44,
+    "pos": 473,
+    "token_window": [
+      "]",
+      ",",
+      "Ġbut",
+      "Ġit",
+      "Ġhas",
+      "Ġto",
+      "Ġtell",
+      "Ġme"
+    ],
+    "possible_subword_suffix": false,
+    "trace_commit": 5,
+    "score_commit": 5
+  },
+  {
+    "seq": 45,
+    "pos": 683,
+    "token_window": [
+      "Ġlike",
+      ",",
+      "Ġso",
+      "Ġthey",
+      "Ġare",
+      "Ġlooking",
+      "Ġat",
+      "Ġthe"
+    ],
+    "possible_subword_suffix": false,
+    "trace_commit": 3,
+    "score_commit": 3
+  },
+  {
+    "seq": 46,
+    "pos": 539,
+    "token_window": [
+      "Ġnot",
+      "Ġa",
+      "Ġmore",
+      "Ġhe",
+      "Ġwas",
+      "Ġin",
+      "Ġneed",
+      "Ġof"
+    ],
+    "possible_subword_suffix": false,
+    "trace_commit": 9,
+    "score_commit": 9
+  },
+  {
+    "seq": 47,
+    "pos": 156,
+    "token_window": [
+      ",",
+      "Ġthen",
+      "Ġnot",
+      "Ġit",
+      "Ġwas",
+      "Ġwith",
+      "Ġthe",
+      "Ġcoming"
+    ],
+    "possible_subword_suffix": false,
+    "trace_commit": 12,
+    "score_commit": 12
+  }
+]

@@ -1,0 +1,18 @@
+{
+  "teacher": "FMLM-B-LM1B",
+  "variants": "anchor6,anchor7",
+  "donor": 5,
+  "anchor_init": "shared",
+  "anchor_source": null,
+  "steps": 3000,
+  "batch_size": 8,
+  "eval_n": 128,
+  "eval_batch_size": 8,
+  "seed": 1,
+  "lr": 0.0001,
+  "lam": 1.0,
+  "checkpoint_every": 500,
+  "log_every": 1000,
+  "out": "depth_as_time/results/mechanism_audit/share_equal_seed1",
+  "resume": false
+}

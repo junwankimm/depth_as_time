@@ -1,0 +1,22 @@
+{
+  "experiment": "fixed 2000-to-10000 native loop continuation",
+  "plan": "docs/superpowers/plans/2026-11-06-loop-continuation.md",
+  "queued_jobs": {
+    "smoke": 224549,
+    "base": 224551,
+    "pre": 224552,
+    "pre_fast": 224572,
+    "evaluation": 224573,
+    "confirmation": 224589,
+    "real_features": 224590,
+    "confirmation_real_features": 224591
+  },
+  "optional_arm": "pre_fast only if bound smoke batch-gradient CI upper < 0",
+  "evaluation": "fresh1024 seed202611071, same-checkpoint extra0/1/2, source-clean PPL, diversity, synchronized latency",
+  "review_fixes": [
+    "historical256 tokens plus archived-forward logits/gradients",
+    "complete target source manifest and eval integrity",
+    "optional eligibility bound to parent/source hashes"
+  ],
+  "status": "all GPU and CPU evaluations complete; PPL gain confirmed on two input sets, distribution-quality tradeoff documented"
+}

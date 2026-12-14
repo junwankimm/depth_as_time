@@ -1,0 +1,81 @@
+{
+  "gates": {
+    "base": {
+      "historical256_tokens_exact": true,
+      "archived_forward_logprobs_and_gradients_exact": true,
+      "weights_adam_rng_exact_restore": true,
+      "four_vs_two_plus_two_exact": true
+    },
+    "pre": {
+      "historical256_tokens_exact": true,
+      "archived_forward_logprobs_and_gradients_exact": true,
+      "weights_adam_rng_exact_restore": true,
+      "four_vs_two_plus_two_exact": true
+    }
+  },
+  "raw_gate_gradient_batches": [
+    0.023405158892273903,
+    -0.08173161745071411,
+    -0.03776460513472557,
+    -0.01750616356730461,
+    -0.1530032753944397,
+    0.0008747117244638503,
+    0.00016941645299084485,
+    0.06714265793561935,
+    -0.016032356768846512,
+    -0.011098861694335938,
+    0.19718889892101288,
+    0.061586447060108185,
+    -0.08926454931497574,
+    -0.16052332520484924,
+    -0.02784609980881214,
+    -0.030040603131055832,
+    -0.2215421050786972,
+    -0.02159626968204975,
+    -0.14503611624240875,
+    -0.18773585557937622,
+    -0.029806392267346382,
+    -0.2676461637020111,
+    -0.07808860391378403,
+    0.05226125940680504,
+    0.04753341153264046,
+    -0.09900141507387161,
+    0.13179148733615875,
+    -0.00963837280869484,
+    -0.13228747248649597,
+    0.15060892701148987,
+    -0.24528193473815918,
+    -0.10125036537647247
+  ],
+  "gradient_mean": -0.04472375462955824,
+  "gradient_ci95": [
+    -0.0827999781143717,
+    -0.008162302679898004
+  ],
+  "optional_fast_gate_qualified": true,
+  "effective_gate": 0.005962979514151812,
+  "token_relative_update_quantiles": [
+    0.0005261616373900324,
+    0.000777711917180568,
+    0.0014468943816609678,
+    0.003099782755598413
+  ],
+  "scope": "32 fresh B8 batches; bootstrap independent batches conditional on checkpoint. Relative norm is tokenwise, not global energy or semantic information.",
+  "parent_sha256": {
+    "base": "86530a3ae22ae12318e554371e71194d72bd4635f44ee84a341192cfb976dccd",
+    "pre": "0c293073cb88eb25c8a15ff073eb5a9ed693c82ca8529fa219f320ba86a870e8"
+  },
+  "source_sha256": "c1a1d75eea22b20da82d6ed52ed87fdd55088ca5a6efaaf47733184d51839f8c",
+  "source_manifest": {
+    "/ddn/scratch/nyu/awg4562/flm/depth_as_time/loop_continuation.py": "c1a1d75eea22b20da82d6ed52ed87fdd55088ca5a6efaaf47733184d51839f8c",
+    "/ddn/scratch/nyu/awg4562/flm/depth_as_time/component_share.py": "e09b2d5402d991634d18328ff4a4f09be3fcbd2c1a6df13b672ffc2d676d8455",
+    "/ddn/scratch/nyu/awg4562/flm/depth_as_time/loop_quality.py": "be41dfeb5ba028c1141e67dde7ca6a1c6f81afe576682e109ee7e193d967f79e",
+    "/ddn/scratch/nyu/awg4562/flm/depth_as_time/lens.py": "407f995242c755c0a8d1333f3708c8529922ef510608477a00485aea4458ae53",
+    "/ddn/scratch/nyu/awg4562/flm/models/dit.py": "a5deb76947fa3c31d21e264e10591f504be1c987bc54b98553059f556648ba7a",
+    "/ddn/scratch/nyu/awg4562/flm/utils.py": "48f36bc07d4887be87e43ab0961e79939d3af03495c1863dc4098e4ceba52e53",
+    "/ddn/scratch/nyu/awg4562/flm/depth_as_time/results/loop_quality_20261106/native_pair_low_lr_v1/native_loop_quality.py": "2eeac13da4e511afc9d96b8ca990b86a3f27d805d6dafe2b18310a024b131473"
+  },
+  "job_id": "224549",
+  "gpu": "NVIDIA GB200",
+  "torch": "2.13.0a0+8145d630e8.nv26.06"
+}

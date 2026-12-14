@@ -1,0 +1,233 @@
+{
+  "LM1B": {
+    "tokens": "depth_as_time/results/guidance_depth/job_241417/LM1B/confirm/tokens.npz",
+    "quality": "depth_as_time/results/guidance_depth/job_241417/LM1B/confirm_gpt2.json",
+    "span_source_tokens": 48,
+    "samples": [
+      {
+        "index": 0,
+        "selection": "first-8",
+        "nll_change_per_token": -0.15933527595766073,
+        "changed_fraction_full": 0.1015625,
+        "changed_fraction_span": 0.125,
+        "native": "england[let] were one to[program] ' s needs. mr. chavez said the group was s and a former[role] , will be found in the un - american relationship he would u. s. -[e] .[would] force[four]##s",
+        "guided": "england[fans] were one to[cope] ' s needs. mr. chavez said the group was s and a former[soldier] , will be found in the un - american relationship he would u. s. -[canada] .[task] force[withdrawal]##s"
+      },
+      {
+        "index": 1,
+        "selection": "first-8",
+        "nll_change_per_token": -0.4139602413022425,
+        "changed_fraction_full": 0.1640625,
+        "changed_fraction_span": 0.1875,
+        "native": "not, but of[is] , \" mr[said] tells you that the 25 - year not. england[case] today.[many] of the public has[when]##ed at why[san, open] by 1[an] 000 majority. the online games are",
+        "guided": "not, but of[course] , \" mr[johnson] tells you that the 25 - year not. england[begins] today.[critics] of the public has[recoil]##ed at why[- francisco followed] by 1[,] 000 majority. the online games are"
+      },
+      {
+        "index": 2,
+        "selection": "first-8",
+        "nll_change_per_token": -0.1854496319961596,
+        "changed_fraction_full": 0.1171875,
+        "changed_fraction_span": 0.10416666666666667,
+        "native": "[first] a decade and just to say you ' re, then a year ago, what ' s what : it was[better] for someone to help. 4[billion] in in life and because it was of their[growth] on earth. the[state]",
+        "guided": "[quite] a decade and just to say you ' re, then a year ago, what ' s what : it was[easy] for someone to help. 4[was] in in life and because it was of their[focus] on earth. the[winner]"
+      },
+      {
+        "index": 3,
+        "selection": "first-8",
+        "nll_change_per_token": -0.15773092686444912,
+        "changed_fraction_full": 0.1328125,
+        "changed_fraction_span": 0.10416666666666667,
+        "native": "s election as a national -ca[##b] . the governor has[started] on saying the fact he won ' t relentiate against the accusing the republicans in washington of[four state]##ing. then i just got in your place when[i]",
+        "guided": "s election as a national -ca[measure] . the governor has[focused] on saying the fact he won ' t relentiate against the accusing the republicans in washington of[wrongdo]##ing. then i just got in your place when[deciding]"
+      },
+      {
+        "index": 4,
+        "selection": "first-8",
+        "nll_change_per_token": 0.02098046875000037,
+        "changed_fraction_full": 0.0859375,
+        "changed_fraction_span": 0.125,
+        "native": "s states by both[big] and come from the british.[five] than 30 people aged three or three[weeks] . the[30] - first[time] is for the[games] , and it is a close to win. he was to close the",
+        "guided": "s states by both[governments] and come from the british.[more] than 30 people aged three or three[injuries] . the[par] - first[field] is for the[first] , and it is a close to win. he was to close the"
+      },
+      {
+        "index": 5,
+        "selection": "first-8",
+        "nll_change_per_token": 0.06447691429318425,
+        "changed_fraction_full": 0.078125,
+        "changed_fraction_span": 0.08333333333333333,
+        "native": "and its children together for a moment ' time, and have not forgotten it.[the] wanted \" great much to be a[man] and to[his] father in the process, \" he said. he has also[players] that the results will",
+        "guided": "and its children together for a moment ' time, and have not forgotten it.[britain] wanted \" great much to be a[senator] and to[take] father in the process, \" he said. he has also[been] that the results will"
+      },
+      {
+        "index": 6,
+        "selection": "first-8",
+        "nll_change_per_token": 0.177860382564484,
+        "changed_fraction_full": 0.0703125,
+        "changed_fraction_span": 0.14583333333333334,
+        "native": "says it would turn its[role] as based on the country into the new[american] and new[,] which come in[make many] 2006. but it went to[it] ' s from[india] - - over the weekend - - made in the third -",
+        "guided": "says it would turn its[reputation] as based on the country into the new[constitution] and new[ones] which come in[effect in] 2006. but it went to[strauss] ' s from[dummy] - - over the weekend - - made in the third -"
+      },
+      {
+        "index": 7,
+        "selection": "first-8",
+        "nll_change_per_token": -0.16999937996031722,
+        "changed_fraction_full": 0.09375,
+        "changed_fraction_span": 0.0625,
+        "native": "the '[,] had made people they had been \" in ' a day before s in. \" the new two[will] and that remains a pretty t plan for a couple of years, for the[taking] rate from new york - based and",
+        "guided": "the '[wing] had made people they had been \" in ' a day before s in. \" the new two[##fold] and that remains a pretty t plan for a couple of years, for the[exchange] rate from new york - based and"
+      },
+      {
+        "index": 350,
+        "selection": "lowest-NLL-change",
+        "nll_change_per_token": -0.529927399198888,
+        "changed_fraction_full": 0.140625,
+        "changed_fraction_span": 0.16666666666666666,
+        "native": "from. and yes, we became a[won] . not[news] at least 3 of the three other[lost] members and crew.[because] it is as from clear to her[pre] , as long as[seven should] ,[officials] said.",
+        "guided": "from. and yes, we became a[black] . not[unlike] at least 3 of the three other[crew] members and crew.[sometimes] it is as from clear to her[feet] , as long as[they lasts] ,[they] said."
+      },
+      {
+        "index": 349,
+        "selection": "lowest-NLL-change",
+        "nll_change_per_token": -0.5282651866585981,
+        "changed_fraction_full": 0.1171875,
+        "changed_fraction_span": 0.125,
+        "native": "it is they owe the new[vote] a big down on. his[25] is about a[other of] having more than 15 military officers had an want to go up under of the[president] they find the death. this is just one[following]",
+        "guided": "it is they owe the new[yorker] a big down on. his[article] is about a[result.] having more than 15 military officers had an want to go up under of the[circumstances] they find the death. this is just one[of]"
+      },
+      {
+        "index": 377,
+        "selection": "highest-NLL-change",
+        "nll_change_per_token": 0.2715814309042015,
+        "changed_fraction_full": 0.1484375,
+        "changed_fraction_span": 0.16666666666666666,
+        "native": "with people. \"[as] of 2[.] a month. it is a 10. 8[which has] to meet state[budget] by all but equal in 2008, united have sc[october 7] . comment : \" for years not to do",
+        "guided": "with people.[60] \"[##ts] of 2[units] a month. it is a 10. 8[percent increase] to meet state[owned] by all but equal in 2008, united have sc[##rumical] . comment : \" for years not to do"
+      },
+      {
+        "index": 332,
+        "selection": "highest-NLL-change",
+        "nll_change_per_token": 0.30746956965734373,
+        "changed_fraction_full": 0.15625,
+        "changed_fraction_span": 0.125,
+        "native": "now, is all of[see] out the kind of what they used to hear the music of[music] .[a] get that story will not. \" the[my] who. \" would he has a car[his] own[life] ? when oil",
+        "guided": "now, is all of[carrying] out the kind of what they used to hear the music of[pop] .[please] get that story will not. \" the[ugly] who. \" would he has a car[for] own[##mute] ? when oil"
+      }
+    ]
+  },
+  "OWT": {
+    "tokens": "depth_as_time/results/owt_distribution/job_241421/eval/tokens.npz",
+    "quality": "depth_as_time/results/owt_distribution/job_241421/eval_gpt2.json",
+    "span_source_tokens": 64,
+    "samples": [
+      {
+        "index": 0,
+        "selection": "first-8",
+        "nll_change_per_token": 0.005173180935651445,
+        "changed_fraction_full": 0.1494140625,
+        "changed_fraction_span": 0.203125,
+        "native": "is[going] on[different] for re-election.[Ml] who knows[those] who[hand] back on the company's own and its website will be to to find US[for]. To look at will[it] for federal[court companies], including that Russia and a U.S.[corporate Court] and would prevent[everything] from a space perspective",
+        "guided": "is[something] on[trial] for re-election.[Abody] who knows[anyone] who[looks] back on the company's own and its website will be to to find US[Congress]. To look at will[fight] for federal[infring cases], including that Russia and a U.S.[$orneys] and would prevent[benefit] from a space perspective"
+      },
+      {
+        "index": 1,
+        "selection": "first-8",
+        "nll_change_per_token": -0.04603563083281603,
+        "changed_fraction_full": 0.138671875,
+        "changed_fraction_span": 0.125,
+        "native": "'s, in several federal countries.\n\n[A]-to- the country when's that notepad is being kept in order. The job is for free college care, the[city] and still the public and government-[controlled] system of its workers.\n\n[As least]able the[system't a] come president and the office",
+        "guided": "'s, in several federal countries.\n\n[Up]-to- the country when's that notepad is being kept in order. The job is for free college care, the[military] and still the public and government-[appointed] system of its workers.\n\n[Unstand]able the[Attorney administration have] come president and the office"
+      },
+      {
+        "index": 2,
+        "selection": "first-8",
+        "nll_change_per_token": -0.02013500884907593,
+        "changed_fraction_full": 0.1123046875,
+        "changed_fraction_span": 0.109375,
+        "native": "I: or you. I get[in] with me, could= it. Oh and I'm like yet no human beings.\n\nI'm aware of two things that on my desk for[[]and the[:]s and would think for all[ever] to to have started someone's looking on a[those]R.[story]",
+        "guided": "I: or you. I get[bored] with me, could= it. Oh and I'm like yet no human beings.\n\nI'm aware of two things that on my desk for[reasons]and the[ref]s and would think for all[happened] to to have started someone's looking on a[LOT]R.[My]"
+      },
+      {
+        "index": 3,
+        "selection": "first-8",
+        "nll_change_per_token": -0.07879828783357379,
+        "changed_fraction_full": 0.1123046875,
+        "changed_fraction_span": 0.125,
+        "native": "a[�]-five years from the right.[Let]’s[all] support this state’s universal social system.[What]’ similar[himself]. He’s the past, and we does the[country] State bring to the country ai healthcare system that her[those] for to different levels.\n\nRe[move]",
+        "guided": "a[pro]-five years from the right.[Bernie]’s[comments] support this state’s universal social system.[Here]’ similar[policies]. He’s the past, and we does the[welfare] State bring to the country ai healthcare system that her[ded] for to different levels.\n\nRe[ribution]"
+      },
+      {
+        "index": 4,
+        "selection": "first-8",
+        "nll_change_per_token": -0.034243953166257945,
+        "changed_fraction_full": 0.166015625,
+        "changed_fraction_span": 0.21875,
+        "native": "and 21st[but] doing their other, local[part]. He[by] with potential[friends] from[nothing] and the city is[the] in to pay their[head].\n\nA[China,]on and U.S. Secretary of[.] with the[world]:\n\nCaptain America: The[city] will lead[on] to the conclusion that different[W]",
+        "guided": "and 21st[arters] doing their other, local[jobs]. He[works] with potential[donations] from[Mexico] and the city is[interested] in to pay their[dues].\n\nA[cevest]on and U.S. Secretary of[Commerce] with the[message]:\n\nCaptain America: The[War] will lead[witness] to the conclusion that different[conservation]"
+      },
+      {
+        "index": 5,
+        "selection": "first-8",
+        "nll_change_per_token": -0.11538851868872513,
+        "changed_fraction_full": 0.1181640625,
+        "changed_fraction_span": 0.09375,
+        "native": "get sucked in.\n\nAnd free- the company[-] for me to many a, outside of[Europe] to be City: like the way the[ship] is coming from Latin America, and in[the], especially on the other side on the pyre.\n\n[R]... year: A year tax and[second]. This",
+        "guided": "get sucked in.\n\nAnd free- the company[pays] for me to many a, outside of[London] to be City: like the way the[oil] is coming from Latin America, and in[particular], especially on the other side on the pyre.\n\n[One]... year: A year tax and[tax]. This"
+      },
+      {
+        "index": 6,
+        "selection": "first-8",
+        "nll_change_per_token": -0.02701886020745281,
+        "changed_fraction_full": 0.119140625,
+        "changed_fraction_span": 0.09375,
+        "native": "am[,] and an artist who is[now] the better in the world[always].\n\nLook up at The House[Post]. I was always write a piece of story on the country that was showing use of mental[state] and real estate. It’ the[nation] and a country they are, which is kind to imagine,",
+        "guided": "am[politics] and an artist who is[perhaps] the better in the world[East].\n\nLook up at The House[Times]. I was always write a piece of story on the country that was showing use of mental[politics] and real estate. It’ the[USA] and a country they are, which is kind to imagine,"
+      },
+      {
+        "index": 7,
+        "selection": "first-8",
+        "nll_change_per_token": -0.07097309793337558,
+        "changed_fraction_full": 0.12890625,
+        "changed_fraction_span": 0.1875,
+        "native": "[questions] from[this]. So, the government running on has also get in Clinton key to comply with a non-Gulfnam agreement and to final[carried out].”\n\n[L.[Now], will have[President] both President[information] and[things] are themselves? including their ([/.]%)[,] who are[he]",
+        "guided": "[removed] from[Iraq]. So, the government running on has also get in Clinton key to comply with a non-Gulfnam agreement and to final[renegoti agreement].”\n\n[L.[Bush], will have[whom] both President[Bush] and[foreign] are themselves? including their ([not100]%)[allies] who are[abroad]"
+      },
+      {
+        "index": 689,
+        "selection": "lowest-NLL-change",
+        "nll_change_per_token": -0.20684563252465527,
+        "changed_fraction_full": 0.12109375,
+        "changed_fraction_span": 0.1875,
+        "native": "[ing] the[17]-of-old[started] on[an], which focuses on[control],[however] are said: People[aren]’t done to[be]en South[which], since they made up their sleeves, is where they have been a for so[year].\n\nHow the[Obama] was taken[likely] #\n\n6.",
+        "guided": "[of] the[stay]-of-old[attacks] on[Twitter], which focuses on[Friday],[they] are said: People[haven]’t done to[fright]en South[Africa], since they made up their sleeves, is where they have been a for so[far].\n\nHow the[photo] was taken[on] #\n\n6."
+      },
+      {
+        "index": 369,
+        "selection": "lowest-NLL-change",
+        "nll_change_per_token": -0.19570790629868728,
+        "changed_fraction_full": 0.1396484375,
+        "changed_fraction_span": 0.171875,
+        "native": "health care can in virtually any countries. The[things] and black alike, as part of the[13]s: self-al[ignment] over[water], time and much more are onerous to a[cost] of health[human After] about a billion of men, another for[read].\n\n[ad]ie[to] be the possible[than] probably rather",
+        "guided": "health care can in virtually any countries. The[red] and black alike, as part of the[pharmaceutical]s: self-al[tering] over[population], time and much more are onerous to a[population] of health[. Think] about a billion of men, another for[instance].\n\n[Will]ie[shall] be the possible[ration] probably rather"
+      },
+      {
+        "index": 817,
+        "selection": "highest-NLL-change",
+        "nll_change_per_token": 0.0994497585817129,
+        "changed_fraction_full": 0.1591796875,
+        "changed_fraction_span": 0.140625,
+        "native": "According to the[event] its role[late] are[looking] to make the next itself or The New York Times. Plans for the In that[N] cannot be set for whoever has what;, including the home[the] American-owned service company and for[me]; and that[child]'s body was looking at[the] life in has[changed]",
+        "guided": "According to the[extent] its role[ings] are[expected] to make the next itself or The New York Times. Plans for the In that[isse] cannot be set for whoever has what;, including the home[opathic] American-owned service company and for[sale]; and that[Caesar]'s body was looking at[everyday] life in has[lived]"
+      },
+      {
+        "index": 548,
+        "selection": "highest-NLL-change",
+        "nll_change_per_token": 0.11170295663217455,
+        "changed_fraction_full": 0.1552734375,
+        "changed_fraction_span": 0.171875,
+        "native": "the[following] is un[le it] to each other.\n\nSo[,] did at fact be[including] out. The reason was that most of the Speaker of the House.\n\nAll[the games] will be on the floor on a by[story]. to be[kind], but as a job for the under[class] people to[local]",
+        "guided": "the[bill] is un[appealing] to each other.\n\nSo[Boehner] did at fact be[wiped] out. The reason was that most of the Speaker of the House.\n\nAll[itbart Sanders] will be on the floor on a by[gone]. to be[sure], but as a job for the under[priv] people to[vote]"
+      }
+    ]
+  },
+  "rule": "paired native vs guided (d=9, alpha=.2) samples on the same noise.\n             Fixed selection rule (decided before looking at any text): the\n             first 8 inputs of the evaluation seed, plus the 2 inputs with the\n             lowest and the 2 with the highest change in per-token GPT-2 Large\n             NLL (guided minus native). Display span: the same source-token\n             positions for both, the first 48 source positions on LM1B (128-token\n             samples) and the first 64 on OWT. Changed positions are marked."
+}

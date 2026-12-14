@@ -1,0 +1,17 @@
+{
+  "protocol": "Independent two-sample U-MMD as for LM1B; bandwidth = median pairwise squared distance of independent native calibration generations (not the evaluation inputs).",
+  "sigma2": 493.1153212872673,
+  "feature_protocol": {
+    "model": "openai-community/gpt2-large",
+    "model_revision": "32b71b12589c2f8d625668d2335a01cac3249519",
+    "feature": "final layer, last attention-mask-valid token, no feature normalization",
+    "text": "full wrapped OWT chunk; skip source special tokens; GPT2 truncate at native length",
+    "dtype": "float32",
+    "version": 1
+  },
+  "n_real": 2048,
+  "calibration_tokens": "depth_as_time/results/owt_distribution/job_241421/calibration_tokens.npz",
+  "calibration_n": 512,
+  "real_ppl_gpt2_large": 15.038785505713845,
+  "calibration_native_ppl_gpt2_large": 164.10851558637566
+}

@@ -1,0 +1,80 @@
+{
+  "utils_sha256": "48f36bc07d4887be87e43ab0961e79939d3af03495c1863dc4098e4ceba52e53",
+  "sample_count": 200000,
+  "training_teacher": "Exact analytic diagonal denoiser; stop-gradient current-network semigroup off diagonal; no Euler target integration",
+  "boundary_physical_midpoint": 0.6448315382003784,
+  "semigroup": {
+    "sampled_off_diagonal": {
+      "0.0": {
+        "maximum_absolute_error": 3.3306690738754696e-16,
+        "rms_error": 4.0504610588680925e-17,
+        "absolute_error_quantiles": [
+          2.7755575615628914e-17,
+          5.551115123125783e-17,
+          1.1102230246251565e-16,
+          1.665889648444102e-16
+        ]
+      },
+      "1e-08": {
+        "maximum_absolute_error": 2.263786802458867e-08,
+        "rms_error": 2.045869419307951e-09,
+        "absolute_error_quantiles": [
+          1.5031587710656602e-09,
+          3.0672541451171043e-09,
+          5.49434112817604e-09,
+          8.480496678231453e-09
+        ]
+      }
+    },
+    "boundary_0_to_1": {
+      "0.0": {
+        "maximum_absolute_error": 0.0,
+        "rms_error": 0.0,
+        "absolute_error_quantiles": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "sigma_effective_over_true_sigma": 1.0
+      },
+      "1e-08": {
+        "maximum_absolute_error": 2.4999999292951713e-09,
+        "rms_error": 2.4999999292951713e-09,
+        "absolute_error_quantiles": [
+          2.4999999292951713e-09,
+          2.4999999292951713e-09,
+          2.4999999292951713e-09,
+          2.4999999292951713e-09
+        ],
+        "sigma_effective_over_true_sigma": 0.9999999900000003
+      }
+    }
+  },
+  "probability_physical_time_above_threshold_under_uniform_tau": {
+    "0.7": 0.31755166337845186,
+    "0.8": 0.026687122547943587,
+    "0.85": 0.0004526525491342914,
+    "0.9": 3.689105574378182e-05,
+    "0.95": 1.844552787189091e-05,
+    "0.99": 3.6891055743559775e-06
+  },
+  "expected_diagonal_examples_in_10k_steps_batch1024": {
+    "0.7": 1625864.5164976735,
+    "0.8": 136638.06744547116,
+    "0.85": 2317.581051567572,
+    "0.9": 188.88220540816292,
+    "0.95": 94.44110270408146,
+    "0.99": 18.888220540702605
+  },
+  "physical_times_at_tau_quantiles": {
+    "0.5": 0.6448315382003784,
+    "0.9": 0.7644121050834656,
+    "0.99": 0.817061722278595,
+    "0.999": 0.8434317111968994,
+    "0.9999": 0.8603849411010742,
+    "0.99995": 0.864443302154541,
+    "1.0": 1.0
+  },
+  "conclusion": "Exact Gaussian flow is a fixed point of actual PSD algebra; categorical tau sampling heavily undersamples late physical-time Gaussian expansion. This diagnoses sampling coverage, not proves the cause of learned shrinkage."
+}

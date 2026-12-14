@@ -46,3 +46,44 @@ hf_upload/
 # OS
 .DS_Store
 Thumbs.db
+
+# depth_as_time: large/generated artifacts kept out of git (2026-12-14)
+*.safetensors
+*.tar.gz
+*.parquet
+*.fntdata
+/depth_as_time/results/continuation_20261103/
+/depth_as_time/results/**/curve.json
+/papers/depth_as_time_poster/reference/
+/papers/*/backups/
+# individual result files > 1 MB
+/depth_as_time/results/late_refinement/logit_scale_b200_241327/LM1B/summary.json
+/depth_as_time/results/late_refinement/logit_scale_b200_241327/OWT/summary.json
+/depth_as_time/results/loop_continuation_20261106/confirmation_seed202611091/quality.json
+/depth_as_time/results/loop_continuation_20261106/evaluation_10000/quality.json
+/depth_as_time/results/mechanism_audit/continuation_20261103/toy_matched_components_seed0_v2/matched_joint_s0.json
+/depth_as_time/results/mechanism_audit/continuation_20261103/toy_matched_components_seed0_v2/matched_product_s0.json
+/depth_as_time/results/mechanism_audit/continuation_20261103/toy_matched_components_seed0_v2/raw_joint_sigma0.25_s0.json
+/depth_as_time/results/mechanism_audit/continuation_20261103/toy_matched_components_seed0_v2/raw_joint_sigma0_s0.json
+/depth_as_time/results/mechanism_audit/continuation_20261103/toy_matched_components_seed0_v2/raw_product_sigma0.25_s0.json
+/depth_as_time/results/mechanism_audit/continuation_20261103/toy_matched_components_seed0_v2/raw_product_sigma0_s0.json
+/depth_as_time/results/mechanism_audit/continuation_20261103/toy_physical_components_seed0/matched_joint_s0.json
+/depth_as_time/results/mechanism_audit/continuation_20261103/toy_physical_components_seed0/matched_product_s0.json
+/depth_as_time/results/mechanism_audit/continuation_20261103/toy_physical_components_seed0/raw_joint_sigma0.25_s0.json
+/depth_as_time/results/mechanism_audit/continuation_20261103/toy_physical_components_seed0/raw_joint_sigma0_s0.json
+/depth_as_time/results/mechanism_audit/continuation_20261103/toy_physical_components_seed0/raw_product_sigma0.25_s0.json
+/depth_as_time/results/mechanism_audit/continuation_20261103/toy_physical_components_seed0/raw_product_sigma0_s0.json
+/depth_as_time/results/mechanism_audit/continuation_20261103/toy_physical_psd_quality_components/raw_joint_sigma0.25_s0.json
+/depth_as_time/results/mechanism_audit/continuation_20261103/toy_physical_psd_quality_components/raw_product_sigma0.25_s0.json
+/depth_as_time/results/mechanism_audit/continuation_20261103/toy_specificity_pilot/dep_c1_b16.json
+/depth_as_time/results/mechanism_audit/continuation_20261103/toy_specificity_pilot/dep_c1.json
+/depth_as_time/results/mechanism_audit/continuation_20261103/toy_specificity_pilot/dep_c1_s1.json
+/depth_as_time/results/mechanism_audit/continuation_20261103/toy_specificity_pilot/dep_c1_s2.json
+/depth_as_time/results/mechanism_audit/continuation_20261103/toy_specificity_pilot/dep_c8_b16.json
+/depth_as_time/results/mechanism_audit/continuation_20261103/toy_specificity_pilot/dep_c8.json
+/depth_as_time/results/mechanism_audit/continuation_20261103/toy_specificity_pilot/dep_c8_s1.json
+/depth_as_time/results/mechanism_audit/continuation_20261103/toy_specificity_pilot/dep_c8_s2.json
+/depth_as_time/results/mechanism_audit/pilot-222249/lm1b_transition.json
+/papers/depth_as_time_poster/deck_render.png
+/papers/depth_as_time_poster/preview.png
+/papers/depth_as_time_poster/preview_small.png

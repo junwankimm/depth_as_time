@@ -1,0 +1,38 @@
+{
+  "compact64.safetensors": {
+    "seed": 61453,
+    "tokens_exact": 1024,
+    "learned_parameters": 84798866,
+    "sha256": "d3b131c4bf278fd3b238ede9812236ed868d4d680d4911a0c6af63a83fbf13c7",
+    "weight_sources_opened": [
+      "compact64.safetensors"
+    ]
+  },
+  "compact64_successor.safetensors": {
+    "seed": 61453,
+    "tokens_exact": 1024,
+    "learned_parameters": 84798866,
+    "sha256": "852d37f7630e25fae1f126609a62c1ec953d3abe4f1d2ab214b4b3983d77fd3b",
+    "weight_sources_opened": [
+      "compact64_successor.safetensors"
+    ]
+  },
+  "compact256_pruned_gelu.safetensors": {
+    "seed": 61885,
+    "tokens_exact": 1024,
+    "learned_parameters": 85093970,
+    "sha256": "dc69f5ec50b0d0fd4a7360592e92261df5980dc9556595c7f157dacd0d84d33f",
+    "weight_sources_opened": [
+      "compact256_pruned_gelu.safetensors"
+    ]
+  },
+  "compact256_pruned_gelu_successor.safetensors": {
+    "seed": 61885,
+    "tokens_exact": 1024,
+    "learned_parameters": 85093970,
+    "sha256": "5a54d84ba8d401066fe6766a3d8bfbacfbf3338837c6e9f1e41a0743fed6650d",
+    "weight_sources_opened": [
+      "compact256_pruned_gelu_successor.safetensors"
+    ]
+  }
+}

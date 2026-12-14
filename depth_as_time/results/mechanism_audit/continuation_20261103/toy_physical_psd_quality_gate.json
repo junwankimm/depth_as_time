@@ -1,0 +1,63 @@
+{
+  "map_checks": [
+    {
+      "tag": "raw_joint_sigma0.25_s0",
+      "stage": "flm",
+      "max_late_diagonal_relative_error": 0.07556941572337195,
+      "diagonal_pass": true,
+      "late_condition_distinct": true,
+      "late_modulation_distinct": true
+    },
+    {
+      "tag": "raw_joint_sigma0.25_s0",
+      "stage": "fmlm",
+      "max_late_diagonal_relative_error": 0.019396407152033945,
+      "diagonal_pass": true,
+      "late_condition_distinct": true,
+      "late_modulation_distinct": true
+    },
+    {
+      "tag": "raw_product_sigma0.25_s0",
+      "stage": "flm",
+      "max_late_diagonal_relative_error": 0.0815445687143691,
+      "diagonal_pass": true,
+      "late_condition_distinct": true,
+      "late_modulation_distinct": true
+    },
+    {
+      "tag": "raw_product_sigma0.25_s0",
+      "stage": "fmlm",
+      "max_late_diagonal_relative_error": 0.003444880841454445,
+      "diagonal_pass": true,
+      "late_condition_distinct": true,
+      "late_modulation_distinct": true
+    }
+  ],
+  "variance_checks": [
+    {
+      "tag": "raw_joint_sigma0.25_s0",
+      "orthogonal_variance_ratio": 0.9698088001849997,
+      "pass": true,
+      "fit_summary": {
+        "normalized_mse_to_exact": 0.023965698169376992,
+        "token_agreement_exact": 0.93017578125,
+        "sequence_agreement_exact": 0.73046875
+      }
+    },
+    {
+      "tag": "raw_product_sigma0.25_s0",
+      "orthogonal_variance_ratio": 1.0138294474618696,
+      "pass": true,
+      "fit_summary": {
+        "normalized_mse_to_exact": 0.00110865139811267,
+        "token_agreement_exact": 0.98388671875,
+        "sequence_agreement_exact": 0.875
+      }
+    }
+  ],
+  "all_four_map_checks_pass": true,
+  "fmlm_map_checks_pass": true,
+  "gaussian_variance_pass": true,
+  "strict_predeclared_quality_pass": true,
+  "interpretation": "Passing these necessary Gaussian gates does not replace endpoint mode-fit reporting or establish a mechanism"
+}

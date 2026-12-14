@@ -1,6 +1,19 @@
 # Depth-as-time on ELF-B-PD: analysis plan (v2)
 
-Status: plan only. No model training. Frozen models, closed-form probes. 1 test GPU per stage.
+[Frozen ELF transfer experiments](../ELF_TRANSFER_RESULTS.md) test late decoding, latent scale, and commitment-guided block storage directly on the released checkpoint.
+
+Status: frozen-model analyses completed through the November 3 continuation below. No ELF model training. The October results are retained as historical observations; later calibrated and fixed-baseline controls supersede their tentative teacher-time interpretation.
+
+## Current evidence (2026-11-03)
+
+The corrected analyses support early teacher-query predictivity, but do not support an ordered replay of the full teacher trajectory through student depth. This is not an assertion that every possible clock is absent.
+
+- Random-grid endpoint averaging improves student coupling, while the calibrated known-query controls identify all nine teacher ranks. Student ensemble readouts remain concentrated at early rank 8 rather than traversing the ruler: [two-seed calibration summary](../results/continuation_20261103/elf_ensemble_two_seed_summary.json).
+- Joint ridge conditional gains were replaced with a fixed-baseline residual instrument that cannot improve by merely duplicating baseline features: [protocol](../CONDITIONAL_RESIDUAL_PROTOCOL.md), [ELF corrected results](../results/continuation_20261103/conditional_residual_elf59/answer_h0.json).
+- The actual frozen student RMSNorm was tested at prespecified depths 3 and 12, with exact native-head reconstruction, unchanged splits/targets, raw and normalized input baselines, and duplicate/shuffle controls. It preserves the early-only profile; no all-layer extension follows: [report](../results/continuation_20261103/elf_frozen_rms_report.txt), [figure](../results/continuation_20261103/elf_frozen_rms.pdf), [all-rank table](../results/continuation_20261103/elf_frozen_rms_all_ranks.csv).
+- Decoder averaging and the fixed decoder component contrast provide separate functional checks, without choosing a new recipient after the negative result. See the [focused synthesis and source paths](../results/continuation_20261103/elf_teacher_time_synthesis.txt).
+
+The continuation preserves the earlier outputs and does not equate query rank with common physical time, conditional predictivity with causal replay, or a negative representative probe with population conditional independence.
 
 ## Why v1 is not conclusive
 

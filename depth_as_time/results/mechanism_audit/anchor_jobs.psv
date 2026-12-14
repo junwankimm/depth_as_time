@@ -1,0 +1,10 @@
+222326|dat-anchor-tests|COMPLETED|27|billing=24,cpu=16,gres/gpu:b200=1,gres/gpu=1,mem=173344M,node=1|beta_test|ny_sainingxie_advancing|test|0:0
+222327|dat-anchor-equal0|COMPLETED|539|billing=24,cpu=16,gres/gpu:b200=1,gres/gpu=1,mem=173344M,node=1|beta_test|ny_sainingxie_advancing|test|0:0
+222328|dat-anchor-own1long|COMPLETED|772|billing=24,cpu=16,gres/gpu:b200=1,gres/gpu=1,mem=173344M,node=1|beta_test|ny_sainingxie_advancing|test|0:0
+222336|dat-anchor-cross|COMPLETED|438|billing=24,cpu=16,gres/gpu:b200=1,gres/gpu=1,mem=173344M,node=1|beta_test|ny_sainingxie_advancing|test|0:0
+222339|dat-anchor-equal1|COMPLETED|1298|billing=24,cpu=16,gres/gpu:b200=1,gres/gpu=1,mem=173344M,node=1|beta_test|ny_sainingxie_advancing|test|0:0
+222340|dat-anchor-own0long|COMPLETED|1474|billing=24,cpu=16,gres/gpu:b200=1,gres/gpu=1,mem=173344M,node=1|beta_test|ny_sainingxie_advancing|test|0:0
+222354|dat-elf-context|COMPLETED|93|billing=24,cpu=16,gres/gpu:b200=1,gres/gpu=1,mem=173344M,node=1|beta_test|ny_sainingxie_advancing|test|0:0
+222357|dat-commit-covariates|COMPLETED|41|billing=24,cpu=16,gres/gpu:b200=1,gres/gpu=1,mem=173344M,node=1|beta_test|ny_sainingxie_advancing|test|0:0
+222360|dat-elf-context-confirm|COMPLETED|142|billing=24,cpu=16,gres/gpu:b200=1,gres/gpu=1,mem=173344M,node=1|beta_test|ny_sainingxie_advancing|test|0:0
+222368|dat-anchor-final-tests|COMPLETED|39|billing=24,cpu=16,gres/gpu:b200=1,gres/gpu=1,mem=173344M,node=1|beta_test|ny_sainingxie_advancing|test|0:0

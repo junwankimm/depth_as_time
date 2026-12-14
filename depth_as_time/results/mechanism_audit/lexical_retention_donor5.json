@@ -1,0 +1,117 @@
+{
+  "interpretation": "Exploratory wordpiece-frequency analysis using independent calibration tokens.\n\nFrequency is measured in a separate generated teacher sample, not a language\ncorpus or semantic annotation. Bins were chosen after initial quality inspection.\n",
+  "runs": {
+    "depth_as_time/results/mechanism_audit/share_quality_seed0_3000.json": {
+      "quality_sha256": "cd965a4842930c003141a0171b26cc9128792a5a09220bd5a3f4d1b31004e4d6",
+      "calibration": "depth_as_time/results/mechanism_audit/share_pilot_seed0/anchor6/initial.npz",
+      "calibration_sequences": 128,
+      "evaluation_sequences": 256,
+      "bins": {
+        "unseen": {
+          "n_tokens": 1340,
+          "agreement": {
+            "anchor6": 0.016417910447761194,
+            "anchor7": 0.0
+          },
+          "anchor6_minus_anchor7": 0.016417910447761194,
+          "paired_sequence_bootstrap_ci95": [
+            0.00991590563431378,
+            0.023566504881607
+          ]
+        },
+        "1-2": {
+          "n_tokens": 1551,
+          "agreement": {
+            "anchor6": 0.10896196002578981,
+            "anchor7": 0.0025789813023855577
+          },
+          "anchor6_minus_anchor7": 0.10638297872340426,
+          "paired_sequence_bootstrap_ci95": [
+            0.09130588124647313,
+            0.12321045197740114
+          ]
+        },
+        "3-10": {
+          "n_tokens": 3754,
+          "agreement": {
+            "anchor6": 0.2943526904635056,
+            "anchor7": 0.026904635055940332
+          },
+          "anchor6_minus_anchor7": 0.2674480554075653,
+          "paired_sequence_bootstrap_ci95": [
+            0.25254951453631036,
+            0.2819079092199158
+          ]
+        },
+        "over10": {
+          "n_tokens": 24340,
+          "agreement": {
+            "anchor6": 0.6299917830731306,
+            "anchor7": 0.5564092029580937
+          },
+          "anchor6_minus_anchor7": 0.07358258011503697,
+          "paired_sequence_bootstrap_ci95": [
+            0.06793631902023096,
+            0.07948328202980301
+          ]
+        }
+      }
+    },
+    "depth_as_time/results/mechanism_audit/share_quality_seed1_3000.json": {
+      "quality_sha256": "2f29bd57988e0bbf33ceb4c337f18a09016b0276b57d7e0736c9e38138516aad",
+      "calibration": "depth_as_time/results/mechanism_audit/share_confirm_seed1/anchor6/initial.npz",
+      "calibration_sequences": 128,
+      "evaluation_sequences": 256,
+      "bins": {
+        "unseen": {
+          "n_tokens": 1254,
+          "agreement": {
+            "anchor6": 0.013556618819776715,
+            "anchor7": 0.0
+          },
+          "anchor6_minus_anchor7": 0.013556618819776715,
+          "paired_sequence_bootstrap_ci95": [
+            0.0069710704664273995,
+            0.02154914536048735
+          ]
+        },
+        "1-2": {
+          "n_tokens": 1654,
+          "agreement": {
+            "anchor6": 0.09371221281741234,
+            "anchor7": 0.0024183796856106408
+          },
+          "anchor6_minus_anchor7": 0.0912938331318017,
+          "paired_sequence_bootstrap_ci95": [
+            0.07719207648525933,
+            0.10618500481670852
+          ]
+        },
+        "3-10": {
+          "n_tokens": 3803,
+          "agreement": {
+            "anchor6": 0.2984485932158822,
+            "anchor7": 0.03392058900867736
+          },
+          "anchor6_minus_anchor7": 0.26452800420720485,
+          "paired_sequence_bootstrap_ci95": [
+            0.24877115304499495,
+            0.28062566536058053
+          ]
+        },
+        "over10": {
+          "n_tokens": 24274,
+          "agreement": {
+            "anchor6": 0.6326522204828211,
+            "anchor7": 0.5570981296860839
+          },
+          "anchor6_minus_anchor7": 0.07555409079673725,
+          "paired_sequence_bootstrap_ci95": [
+            0.06999993816472917,
+            0.0808039622327967
+          ]
+        }
+      }
+    }
+  }
+}

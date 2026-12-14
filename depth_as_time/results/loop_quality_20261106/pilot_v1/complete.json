@@ -1,0 +1,8 @@
+{
+  "status": "complete",
+  "seconds": 528.6737587512471,
+  "source_parent_unchanged": true,
+  "identical_training_noise": true,
+  "parameter_count": 85040186,
+  "trainable": 37830144
+}

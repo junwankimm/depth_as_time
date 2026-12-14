@@ -1,0 +1,38 @@
+{
+  "noise_seed": 61728,
+  "n": 64,
+  "saved_settings": {
+    "dataset": "LM1B",
+    "layout": "independent",
+    "seed": 61700,
+    "slot": 6,
+    "donor": 5,
+    "batch": 1,
+    "n": 32,
+    "steps": 600,
+    "device": "cpu",
+    "lr": 0.0001,
+    "torch": "2.8.0+cpu",
+    "counts": {
+      "successor": {
+        "whole_model": 85040186,
+        "blocks": 37830144,
+        "trainable": 33107712
+      },
+      "all_shared": {
+        "whole_model": 80317754,
+        "blocks": 33107712,
+        "trainable": 33107712
+      }
+    },
+    "private_parameters": 4722432
+  },
+  "export_sha256": {
+    "successor": "d7147e4daa39ff1629467eaa29d365f89ac557a03c34621694a69e0d06157a2a",
+    "all_shared": "6c82585a15d0bd06355a63b5a3d47d844f3404fc890d89216409061caf58ac4b"
+  },
+  "torch_version": "2.8.0+cpu",
+  "tokens_sha256": "09fa2051dea0a768319dc662dcb56f23e53f4e0c369d26dd6829d49dac67dfe2",
+  "bitwise_replay_n": 8,
+  "sampler": "CPU, batch 1, bf16, custom PyTorch attention, argmax"
+}

@@ -1,0 +1,30 @@
+{
+  "mode": "fixed",
+  "seed": 63245,
+  "n": 256,
+  "device": "cuda",
+  "depths": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "parameters": {
+    "native": 104579940
+  },
+  "fixed_calibration": {
+    "seed": 63239,
+    "n": 16,
+    "relative_gain": 0.15730167925357819
+  },
+  "metrics": {}
+}

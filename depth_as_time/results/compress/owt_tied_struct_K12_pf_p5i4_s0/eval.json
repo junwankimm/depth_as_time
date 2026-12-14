@@ -1,0 +1,95 @@
+{
+ "name": "owt_tied_struct_K12_pf_p5i4_s0",
+ "args": {
+  "teacher": "FMLM-B-OWT",
+  "variant": "tied_struct",
+  "K": null,
+  "split": 7,
+  "groups": "0-4,6-11|5",
+  "init": "0,4",
+  "log_every": 1000,
+  "tag": "_pf_p5i4_s0",
+  "steps": 150000,
+  "batch_size": 4,
+  "lr": 0.0001,
+  "warmup": 2000,
+  "ema": 0.999,
+  "lam": 1.0,
+  "eval_every": 25000,
+  "n_eval": 128,
+  "ckpt_every": 2000,
+  "ppl_model": "openai-community/gpt2-large",
+  "tokenizer": "openai-community/gpt2",
+  "seed": 0,
+  "out": "results/compress"
+ },
+ "init": [
+  0,
+  4
+ ],
+ "n_teacher": 169676626,
+ "n_student": 92998482,
+ "n_trainable": 15454208,
+ "log": [
+  {
+   "agree_teacher": 0.6333541870117188,
+   "kl_teacher": 1.1502364575862885,
+   "gen_ppl": 258.6030717150117,
+   "entropy": 4.841823328286409,
+   "gen_ppl_teacher": 169.72871328132481,
+   "entropy_teacher": 5.165729120373726,
+   "sample": "<|endoftext|>I for government like withoutb or this so, \ufffd the I will be an away above to it but behind the same\n\nAs much. had else a a members of the.\u201d the so one also the, how to hold up at be when the I rather not able to.",
+   "step": 25000
+  },
+  {
+   "agree_teacher": 0.6541061401367188,
+   "kl_teacher": 1.0337759256362915,
+   "gen_ppl": 244.119221106835,
+   "entropy": 4.866145443171263,
+   "gen_ppl_teacher": 169.72871328132481,
+   "entropy_teacher": 5.165729120373726,
+   "sample": "<|endoftext|>I for government like withoutb or this so, \u201c I will be an away above to it but behind the same as\nAs much. had\n a single members of the\ufffd\u201d the so one also the, how to get up at be when the I will not able to.",
+   "step": 50000
+  },
+  {
+   "agree_teacher": 0.6870346069335938,
+   "kl_teacher": 0.8599177598953247,
+   "gen_ppl": 219.19230781605668,
+   "entropy": 4.906963791698217,
+   "gen_ppl_teacher": 169.72871328132481,
+   "entropy_teacher": 5.165729120373726,
+   "sample": "<|endoftext|> the for government like withoutb or this so, \u201cWe will be an away above the it but behind the same\n\nAsS. had have a single members of the.\u201d the so one also in, how to get up at least when the I will not his to.",
+   "step": 75000
+  },
+  {
+   "agree_teacher": 0.7030715942382812,
+   "kl_teacher": 0.7722589820623398,
+   "gen_ppl": 209.15269220963603,
+   "entropy": 4.9283284693956375,
+   "gen_ppl_teacher": 169.72871328132481,
+   "entropy_teacher": 5.165729120373726,
+   "sample": "<|endoftext|> the for government like withoutand or this so, \u201cWe will be an away above the it but behind the same as \u2014.S. had have a single members of the.\u201d the so one in in, how to stand up at least when the I will not his to.",
+   "step": 100000
+  },
+  {
+   "agree_teacher": 0.7126083374023438,
+   "kl_teacher": 0.7189247459173203,
+   "gen_ppl": 204.31491525709149,
+   "entropy": 4.937321197241545,
+   "gen_ppl_teacher": 169.72871328132481,
+   "entropy_teacher": 5.165729120373726,
+   "sample": "<|endoftext|> the for government like withoutb or this so, \u201cWe will be an away above the it but behind the same as\nAsS. had have a single members of the.\u201d the so one in in, how to stand up at least when the I will not his to.",
+   "step": 125000
+  },
+  {
+   "agree_teacher": 0.7205276489257812,
+   "kl_teacher": 0.6786962449550629,
+   "gen_ppl": 202.05190876913812,
+   "entropy": 4.951949805021286,
+   "gen_ppl_teacher": 169.72871328132481,
+   "entropy_teacher": 5.165729120373726,
+   "sample": "<|endoftext|> the for government like withoutand or this so, \u201cWe will be an away above the, but behind the same as U.S. had have a single members of the.\u201d the so one in in, how to stand up at least when the I will not his to.",
+   "step": 150000
+  }
+ ]
+}

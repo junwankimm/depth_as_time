@@ -1,0 +1,95 @@
+{
+ "name": "lm1b_tied_struct_K12_pf_p3i6_s0",
+ "args": {
+  "teacher": "FMLM-B-LM1B",
+  "variant": "tied_struct",
+  "K": null,
+  "split": 7,
+  "groups": "0-2,4-11|3",
+  "init": "0,6",
+  "log_every": 1000,
+  "tag": "_pf_p3i6_s0",
+  "steps": 150000,
+  "batch_size": 32,
+  "lr": 0.0001,
+  "warmup": 2000,
+  "ema": 0.999,
+  "lam": 1.0,
+  "eval_every": 25000,
+  "n_eval": 256,
+  "ckpt_every": 2000,
+  "ppl_model": "openai-community/gpt2-large",
+  "tokenizer": "google-bert/bert-base-uncased",
+  "seed": 0,
+  "out": "results/compress"
+ },
+ "init": [
+  0,
+  6
+ ],
+ "n_teacher": 139342394,
+ "n_student": 62664250,
+ "n_trainable": 15454208,
+ "log": [
+  {
+   "agree_teacher": 0.06219482421875,
+   "kl_teacher": 14.20979619026184,
+   "gen_ppl": 3.783087421006204,
+   "entropy": 1.3642832457553595,
+   "gen_ppl_teacher": 115.28952299392394,
+   "entropy_teacher": 4.1388230146840215,
+   "sample": "[CLS] stop [CLS] [CLS] of [CLS] stock the [CLS] stop [CLS] just special stop earlier year as [CLS] [CLS] [CLS] [CLS] [CLS] [CLS] [CLS]. judge [CLS] [CLS] rather stop rather rather rather the [CLS] [CLS] [CLS] [CLS] [CLS] [CLS] [CLS] the the [CLS] [CLS] of [CLS] [CLS] [CLS] [CLS] [CLS] rather the [CLS] rather [CLS] [CLS] [CLS] rather [CLS]",
+   "step": 25000
+  },
+  {
+   "agree_teacher": 0.259674072265625,
+   "kl_teacher": 4.369482100009918,
+   "gen_ppl": 12.675374648415868,
+   "entropy": 2.49483004771173,
+   "gen_ppl_teacher": 115.28952299392394,
+   "entropy_teacher": 4.1388230146840215,
+   "sample": "[CLS], the [CLS] of for, [CLS] in [CLS], [CLS] [CLS] in,, of [CLS], and such [CLS] in [CLS]. [CLS] [CLS] [CLS] [CLS] are [CLS] [CLS] [CLS],,.,,,. in the the,, of and in the [CLS] [CLS] [CLS] staff the in, in for in in",
+   "step": 50000
+  },
+  {
+   "agree_teacher": 0.433074951171875,
+   "kl_teacher": 2.557159870862961,
+   "gen_ppl": 63.68591760619284,
+   "entropy": 3.484010400250554,
+   "gen_ppl_teacher": 115.28952299392394,
+   "entropy_teacher": 4.1388230146840215,
+   "sample": "- [CLS] the that s is are not but this is have a in on have : well like and this [CLS] as [CLS]. [CLS] has for up are s \" the that [CLS] on the world of. on the the,, of one in be government of in as the up, that for that will",
+   "step": 75000
+  },
+  {
+   "agree_teacher": 0.52972412109375,
+   "kl_teacher": 1.8084572851657867,
+   "gen_ppl": 152.82933874161358,
+   "entropy": 3.9095108592882752,
+   "gen_ppl_teacher": 115.28952299392394,
+   "entropy_teacher": 4.1388230146840215,
+   "sample": "[CLS] off the here s is are [CLS] but this is have a in that year as with like and this as as u. [CLS] has down they are now \" the 5 more on the world can may on the the, one of one food yeard of in as this up, that for country will",
+   "step": 100000
+  },
+  {
+   "agree_teacher": 0.471038818359375,
+   "kl_teacher": 2.3570620119571686,
+   "gen_ppl": 59.41671196012363,
+   "entropy": 3.4251459762454033,
+   "gen_ppl_teacher": 115.28952299392394,
+   "entropy_teacher": 4.1388230146840215,
+   "sample": "[CLS] [CLS] the that s. are [CLS] but this is have a in that year as with like and this second the [CLS]. [CLS] has for the are now \" the the through on the world and to be the the, much of one in thes. in as this 3, that for country.",
+   "step": 125000
+  },
+  {
+   "agree_teacher": 0.308990478515625,
+   "kl_teacher": 3.525352865457535,
+   "gen_ppl": 48.07325528450124,
+   "entropy": 2.5918513713404536,
+   "gen_ppl_teacher": 115.28952299392394,
+   "entropy_teacher": 4.1388230146840215,
+   "sample": "[CLS], the and s for are not but this is the a in is the as with like and this a the with. [CLS] has for the the the \" the,,. the the and - in the the,, of and in the -. in the the and, that for s.",
+   "step": 150000
+  }
+ ]
+}

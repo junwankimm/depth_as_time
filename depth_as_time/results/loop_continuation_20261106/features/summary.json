@@ -1,0 +1,471 @@
+{
+  "protocol": "RBF k=exp(-squared_distance/(2*sigma2)); sigma2 is the median off-diagonal squared feature distance of the independent n256 original calibration set. Paired U-MMD2 excludes all i=j terms, including teacher/student same-noise pairs. Sequence-pair bootstrap intervals are descriptive, not formal null p-values. Negative finite-sample estimates retained. Fixed first512 subset for size-matched comparisons. Measures distance to the FMLM2 target feature distribution, not real-text quality. The original_split_reference_n512 key denotes FMLM2 here; bandwidth still uses independent original1 calibration.",
+  "calibration": "depth_as_time/results/mechanism_audit/anchor_own_seed0_quality_3000.json",
+  "sigma2": 558.0770202947108,
+  "feature_protocol": {
+    "model": "openai-community/gpt2-large",
+    "model_revision": "32b71b12589c2f8d625668d2335a01cac3249519",
+    "feature": "final layer, last attention-mask-valid token, no feature normalization",
+    "text": "full wrapped LM1B chunk; skip source special tokens; GPT2 truncate at native length",
+    "dtype": "float32",
+    "version": 1
+  },
+  "job_id": "224590",
+  "evaluations": {
+    "depth_as_time/results/loop_continuation_20261106/evaluation_10000/evaluation.json": {
+      "original_1step": {
+        "n1024": {
+          "n_sequence_pairs": 1024,
+          "mmd2_u": 0.0023849361945915415,
+          "descriptive_sequence_bootstrap_ci95": [
+            0.002289037261575607,
+            0.0029964501247483817
+          ],
+          "bootstrap_replicates": 1000,
+          "negative_estimates_retained": true
+        },
+        "n512": {
+          "n_sequence_pairs": 512,
+          "mmd2_u": 0.0025486385038234836,
+          "descriptive_sequence_bootstrap_ci95": [
+            0.0025953328790027617,
+            0.0036146359515543303
+          ],
+          "bootstrap_replicates": 1000,
+          "negative_estimates_retained": true
+        },
+        "source_model": {
+          "agreement": 0.8695831298828125,
+          "kl": 0.2711113738041604,
+          "entropy": 4.143889312166721
+        }
+      },
+      "trained_base": {
+        "n1024": {
+          "n_sequence_pairs": 1024,
+          "mmd2_u": 0.0017581778538124184,
+          "descriptive_sequence_bootstrap_ci95": [
+            0.0017147718282458655,
+            0.0022674823615679925
+          ],
+          "bootstrap_replicates": 1000,
+          "negative_estimates_retained": true
+        },
+        "n512": {
+          "n_sequence_pairs": 512,
+          "mmd2_u": 0.0018420552774132334,
+          "descriptive_sequence_bootstrap_ci95": [
+            0.001923511418400108,
+            0.0027101132472338242
+          ],
+          "bootstrap_replicates": 1000,
+          "negative_estimates_retained": true
+        },
+        "source_model": {
+          "agreement": 0.876739501953125,
+          "kl": 0.23897659535577986,
+          "entropy": 4.153516142396256
+        }
+      },
+      "pre_r0": {
+        "n1024": {
+          "n_sequence_pairs": 1024,
+          "mmd2_u": 0.001819523028202219,
+          "descriptive_sequence_bootstrap_ci95": [
+            0.0017700300829950639,
+            0.002327894564948122
+          ],
+          "bootstrap_replicates": 1000,
+          "negative_estimates_retained": true
+        },
+        "n512": {
+          "n_sequence_pairs": 512,
+          "mmd2_u": 0.0019639194658129648,
+          "descriptive_sequence_bootstrap_ci95": [
+            0.0020314282648579,
+            0.00285700808606224
+          ],
+          "bootstrap_replicates": 1000,
+          "negative_estimates_retained": true
+        },
+        "source_model": {
+          "agreement": 0.8768997192382812,
+          "kl": 0.23968130385037512,
+          "entropy": 4.15561732952483
+        }
+      },
+      "pre_r1": {
+        "n1024": {
+          "n_sequence_pairs": 1024,
+          "mmd2_u": 0.001823832364002624,
+          "descriptive_sequence_bootstrap_ci95": [
+            0.001773615345455156,
+            0.002325774179695533
+          ],
+          "bootstrap_replicates": 1000,
+          "negative_estimates_retained": true
+        },
+        "n512": {
+          "n_sequence_pairs": 512,
+          "mmd2_u": 0.0018851428661042547,
+          "descriptive_sequence_bootstrap_ci95": [
+            0.001983043587296578,
+            0.002799038942050673
+          ],
+          "bootstrap_replicates": 1000,
+          "negative_estimates_retained": true
+        },
+        "source_model": {
+          "agreement": 0.8769378662109375,
+          "kl": 0.23826263361843303,
+          "entropy": 4.153959470801055
+        }
+      },
+      "pre_r2": {
+        "n1024": {
+          "n_sequence_pairs": 1024,
+          "mmd2_u": 0.001869954888857541,
+          "descriptive_sequence_bootstrap_ci95": [
+            0.001814900463281483,
+            0.0023828435468593936
+          ],
+          "bootstrap_replicates": 1000,
+          "negative_estimates_retained": true
+        },
+        "n512": {
+          "n_sequence_pairs": 512,
+          "mmd2_u": 0.001926600163896082,
+          "descriptive_sequence_bootstrap_ci95": [
+            0.0020207605088585433,
+            0.0028472986701312394
+          ],
+          "bootstrap_replicates": 1000,
+          "negative_estimates_retained": true
+        },
+        "source_model": {
+          "agreement": 0.8765106201171875,
+          "kl": 0.23961767739092465,
+          "entropy": 4.152258089976385
+        }
+      },
+      "pre_fast_r0": {
+        "n1024": {
+          "n_sequence_pairs": 1024,
+          "mmd2_u": 0.0018579578981640472,
+          "descriptive_sequence_bootstrap_ci95": [
+            0.0018154483490088276,
+            0.0023764382161745113
+          ],
+          "bootstrap_replicates": 1000,
+          "negative_estimates_retained": true
+        },
+        "n512": {
+          "n_sequence_pairs": 512,
+          "mmd2_u": 0.0019900220720663743,
+          "descriptive_sequence_bootstrap_ci95": [
+            0.002054749276068995,
+            0.0029292220733798035
+          ],
+          "bootstrap_replicates": 1000,
+          "negative_estimates_retained": true
+        },
+        "source_model": {
+          "agreement": 0.87530517578125,
+          "kl": 0.2439600147481542,
+          "entropy": 4.158782868180424
+        }
+      },
+      "pre_fast_r1": {
+        "n1024": {
+          "n_sequence_pairs": 1024,
+          "mmd2_u": 0.0018576852932734875,
+          "descriptive_sequence_bootstrap_ci95": [
+            0.0017935465366279953,
+            0.002368206777611189
+          ],
+          "bootstrap_replicates": 1000,
+          "negative_estimates_retained": true
+        },
+        "n512": {
+          "n_sequence_pairs": 512,
+          "mmd2_u": 0.0019305918024136676,
+          "descriptive_sequence_bootstrap_ci95": [
+            0.00202644463772129,
+            0.002839460174360784
+          ],
+          "bootstrap_replicates": 1000,
+          "negative_estimates_retained": true
+        },
+        "source_model": {
+          "agreement": 0.8769912719726562,
+          "kl": 0.23792920120467898,
+          "entropy": 4.154084350913763
+        }
+      },
+      "pre_fast_r2": {
+        "n1024": {
+          "n_sequence_pairs": 1024,
+          "mmd2_u": 0.001816832926544659,
+          "descriptive_sequence_bootstrap_ci95": [
+            0.0017939418563126782,
+            0.002334818392873103
+          ],
+          "bootstrap_replicates": 1000,
+          "negative_estimates_retained": true
+        },
+        "n512": {
+          "n_sequence_pairs": 512,
+          "mmd2_u": 0.0018710384361343322,
+          "descriptive_sequence_bootstrap_ci95": [
+            0.0019528737744373688,
+            0.002786944613271577
+          ],
+          "bootstrap_replicates": 1000,
+          "negative_estimates_retained": true
+        },
+        "source_model": {
+          "agreement": 0.8740997314453125,
+          "kl": 0.24580213569424814,
+          "entropy": 4.148741041077301
+        }
+      }
+    }
+  },
+  "manifest_sha256": {
+    "depth_as_time/results/mechanism_audit/anchor_own_seed0_quality_3000.json": "7914f55f94f6056d2796611c418c25f293c2efe08b22461e0a326ae2748b44ba",
+    "depth_as_time/results/loop_continuation_20261106/evaluation_10000/evaluation.json": "e3563bfb7928e7120909c1903f90f6bbc4d0fd50bb465651a0efff76e57b4588"
+  },
+  "original_split_reference_n512": {
+    "n_sequence_pairs": 512,
+    "mmd2_u": -0.00012989345851614794,
+    "descriptive_sequence_bootstrap_ci95": [
+      0.0010327258983823288,
+      0.0024281273036890426
+    ],
+    "bootstrap_replicates": 1000,
+    "negative_estimates_retained": true,
+    "pairing": "Disjoint original samples; arbitrary positional pairing"
+  },
+  "feature_caches": {
+    "3be36874cf32218e1e0a0f68cf872d14653638d3381c5d0338f6366815d74212": {
+      "path": "depth_as_time/results/loop_continuation_20261106/features/features/3be36874cf32218e1e0a0f68cf872d14653638d3381c5d0338f6366815d74212.npz",
+      "metadata": {
+        "model": "openai-community/gpt2-large",
+        "model_revision": "32b71b12589c2f8d625668d2335a01cac3249519",
+        "feature": "final layer, last attention-mask-valid token, no feature normalization",
+        "text": "full wrapped LM1B chunk; skip source special tokens; GPT2 truncate at native length",
+        "dtype": "float32",
+        "version": 1,
+        "shape": [
+          256,
+          128
+        ],
+        "token_dtype": "int64",
+        "tokens_sha256": "920e2d4bb5d834984fedfd0512d14f39f5e92578a9eb3c44c072ef7aa9baba6b"
+      },
+      "feature_shape": [
+        256,
+        1280
+      ],
+      "mean_gpt2_length": 122.671875
+    },
+    "07b99fbd70d97e396fb00154f300242bcb1ede8a4f83e5f8b95f0d105f129037": {
+      "path": "depth_as_time/results/loop_continuation_20261106/features/features/07b99fbd70d97e396fb00154f300242bcb1ede8a4f83e5f8b95f0d105f129037.npz",
+      "metadata": {
+        "model": "openai-community/gpt2-large",
+        "model_revision": "32b71b12589c2f8d625668d2335a01cac3249519",
+        "feature": "final layer, last attention-mask-valid token, no feature normalization",
+        "text": "full wrapped LM1B chunk; skip source special tokens; GPT2 truncate at native length",
+        "dtype": "float32",
+        "version": 1,
+        "shape": [
+          1024,
+          128
+        ],
+        "token_dtype": "int64",
+        "tokens_sha256": "0d562f8c71a465f1898d5bf8f56c9bad2d21dc7b4fad17916c04b6e0177f2771"
+      },
+      "feature_shape": [
+        1024,
+        1280
+      ],
+      "mean_gpt2_length": 122.853515625
+    },
+    "e3f9fcd4873cd47a224557d983407d73aeb507ad06900854189dc4071f949462": {
+      "path": "depth_as_time/results/loop_continuation_20261106/features/features/e3f9fcd4873cd47a224557d983407d73aeb507ad06900854189dc4071f949462.npz",
+      "metadata": {
+        "model": "openai-community/gpt2-large",
+        "model_revision": "32b71b12589c2f8d625668d2335a01cac3249519",
+        "feature": "final layer, last attention-mask-valid token, no feature normalization",
+        "text": "full wrapped LM1B chunk; skip source special tokens; GPT2 truncate at native length",
+        "dtype": "float32",
+        "version": 1,
+        "shape": [
+          1024,
+          128
+        ],
+        "token_dtype": "int64",
+        "tokens_sha256": "cf0d85075d148369be254bb6cce160ddd9d1f3babde83d61a7eb17c01d416c34"
+      },
+      "feature_shape": [
+        1024,
+        1280
+      ],
+      "mean_gpt2_length": 122.42578125
+    },
+    "ac6a42c0707f101f08dbe8c125482233b5d2e4cf0a1419af8beb06dddbd89094": {
+      "path": "depth_as_time/results/loop_continuation_20261106/features/features/ac6a42c0707f101f08dbe8c125482233b5d2e4cf0a1419af8beb06dddbd89094.npz",
+      "metadata": {
+        "model": "openai-community/gpt2-large",
+        "model_revision": "32b71b12589c2f8d625668d2335a01cac3249519",
+        "feature": "final layer, last attention-mask-valid token, no feature normalization",
+        "text": "full wrapped LM1B chunk; skip source special tokens; GPT2 truncate at native length",
+        "dtype": "float32",
+        "version": 1,
+        "shape": [
+          1024,
+          128
+        ],
+        "token_dtype": "int64",
+        "tokens_sha256": "c644a6faa9844cdacfc11ec0330e3a4426918a4ad81e28512b4c61730d5879da"
+      },
+      "feature_shape": [
+        1024,
+        1280
+      ],
+      "mean_gpt2_length": 122.5888671875
+    },
+    "924d17f4fbe8d84ad0bf6e8213174c51b682a30e2e468bd01dd5b5dafe5e5d6f": {
+      "path": "depth_as_time/results/loop_continuation_20261106/features/features/924d17f4fbe8d84ad0bf6e8213174c51b682a30e2e468bd01dd5b5dafe5e5d6f.npz",
+      "metadata": {
+        "model": "openai-community/gpt2-large",
+        "model_revision": "32b71b12589c2f8d625668d2335a01cac3249519",
+        "feature": "final layer, last attention-mask-valid token, no feature normalization",
+        "text": "full wrapped LM1B chunk; skip source special tokens; GPT2 truncate at native length",
+        "dtype": "float32",
+        "version": 1,
+        "shape": [
+          1024,
+          128
+        ],
+        "token_dtype": "int64",
+        "tokens_sha256": "44dee23e1176b12e7627b64c301d4667a3a4d66a6ca761d9b9c8a78a8bdf924a"
+      },
+      "feature_shape": [
+        1024,
+        1280
+      ],
+      "mean_gpt2_length": 122.6015625
+    },
+    "a82bac20b8e0fbfc1a15a2592fbd3cb2133ddaf754faa27db0f03b158c98a75e": {
+      "path": "depth_as_time/results/loop_continuation_20261106/features/features/a82bac20b8e0fbfc1a15a2592fbd3cb2133ddaf754faa27db0f03b158c98a75e.npz",
+      "metadata": {
+        "model": "openai-community/gpt2-large",
+        "model_revision": "32b71b12589c2f8d625668d2335a01cac3249519",
+        "feature": "final layer, last attention-mask-valid token, no feature normalization",
+        "text": "full wrapped LM1B chunk; skip source special tokens; GPT2 truncate at native length",
+        "dtype": "float32",
+        "version": 1,
+        "shape": [
+          1024,
+          128
+        ],
+        "token_dtype": "int64",
+        "tokens_sha256": "9e2cb4f5365677d446ad0181666a11477a3074323f19794d47398dc215cad8c7"
+      },
+      "feature_shape": [
+        1024,
+        1280
+      ],
+      "mean_gpt2_length": 122.5927734375
+    },
+    "5c7ef62e19b6024dfe0e2f8ee3c920b2adf7b23d2b7e806fd698603e04a11846": {
+      "path": "depth_as_time/results/loop_continuation_20261106/features/features/5c7ef62e19b6024dfe0e2f8ee3c920b2adf7b23d2b7e806fd698603e04a11846.npz",
+      "metadata": {
+        "model": "openai-community/gpt2-large",
+        "model_revision": "32b71b12589c2f8d625668d2335a01cac3249519",
+        "feature": "final layer, last attention-mask-valid token, no feature normalization",
+        "text": "full wrapped LM1B chunk; skip source special tokens; GPT2 truncate at native length",
+        "dtype": "float32",
+        "version": 1,
+        "shape": [
+          1024,
+          128
+        ],
+        "token_dtype": "int64",
+        "tokens_sha256": "752e5f4648059ea9f430a50422f8df130403c685a4fdb62a8f1ed3a27689f5e1"
+      },
+      "feature_shape": [
+        1024,
+        1280
+      ],
+      "mean_gpt2_length": 122.591796875
+    },
+    "40b0c2c6e072b2797b9a51f90677ccef3558b7e3d430abfaaaa6329a5bbe45f4": {
+      "path": "depth_as_time/results/loop_continuation_20261106/features/features/40b0c2c6e072b2797b9a51f90677ccef3558b7e3d430abfaaaa6329a5bbe45f4.npz",
+      "metadata": {
+        "model": "openai-community/gpt2-large",
+        "model_revision": "32b71b12589c2f8d625668d2335a01cac3249519",
+        "feature": "final layer, last attention-mask-valid token, no feature normalization",
+        "text": "full wrapped LM1B chunk; skip source special tokens; GPT2 truncate at native length",
+        "dtype": "float32",
+        "version": 1,
+        "shape": [
+          1024,
+          128
+        ],
+        "token_dtype": "int64",
+        "tokens_sha256": "a00559cc931e2284926b6346e0a430d1bdc7cd532df3ad7a360bc87d0ae60ba5"
+      },
+      "feature_shape": [
+        1024,
+        1280
+      ],
+      "mean_gpt2_length": 122.62890625
+    },
+    "35ade9dc472ddc45bc357ec85ac0b09a827c869ebb67bfede3149c29a6fbbab3": {
+      "path": "depth_as_time/results/loop_continuation_20261106/features/features/35ade9dc472ddc45bc357ec85ac0b09a827c869ebb67bfede3149c29a6fbbab3.npz",
+      "metadata": {
+        "model": "openai-community/gpt2-large",
+        "model_revision": "32b71b12589c2f8d625668d2335a01cac3249519",
+        "feature": "final layer, last attention-mask-valid token, no feature normalization",
+        "text": "full wrapped LM1B chunk; skip source special tokens; GPT2 truncate at native length",
+        "dtype": "float32",
+        "version": 1,
+        "shape": [
+          1024,
+          128
+        ],
+        "token_dtype": "int64",
+        "tokens_sha256": "d75a57c1badc8b6052d99ea14126fef63354c96069d1a149fd9cd4b7ecef0606"
+      },
+      "feature_shape": [
+        1024,
+        1280
+      ],
+      "mean_gpt2_length": 122.60546875
+    },
+    "65cd5e04e8651fe89e530d7ad75572f09538e6b28b0ae676c86abe99f60bd13c": {
+      "path": "depth_as_time/results/loop_continuation_20261106/features/features/65cd5e04e8651fe89e530d7ad75572f09538e6b28b0ae676c86abe99f60bd13c.npz",
+      "metadata": {
+        "model": "openai-community/gpt2-large",
+        "model_revision": "32b71b12589c2f8d625668d2335a01cac3249519",
+        "feature": "final layer, last attention-mask-valid token, no feature normalization",
+        "text": "full wrapped LM1B chunk; skip source special tokens; GPT2 truncate at native length",
+        "dtype": "float32",
+        "version": 1,
+        "shape": [
+          1024,
+          128
+        ],
+        "token_dtype": "int64",
+        "tokens_sha256": "27899a825b908299f9173bb48651f93ef80fc91472d6ed16a9196f7fd57b9fdc"
+      },
+      "feature_shape": [
+        1024,
+        1280
+      ],
+      "mean_gpt2_length": 122.568359375
+    }
+  }
+}

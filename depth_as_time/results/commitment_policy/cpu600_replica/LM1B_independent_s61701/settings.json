@@ -1,0 +1,26 @@
+{
+  "dataset": "LM1B",
+  "layout": "independent",
+  "seed": 61701,
+  "slot": 6,
+  "donor": 5,
+  "batch": 1,
+  "n": 32,
+  "steps": 600,
+  "device": "cpu",
+  "lr": 0.0001,
+  "torch": "2.8.0+cpu",
+  "counts": {
+    "train": {
+      "whole_model": 85040186,
+      "blocks": 37830144,
+      "trainable": 37830144
+    },
+    "freeze": {
+      "whole_model": 85040186,
+      "blocks": 37830144,
+      "trainable": 33107712
+    }
+  },
+  "private_parameters": 4722432
+}

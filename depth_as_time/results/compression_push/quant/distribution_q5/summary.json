@@ -1,0 +1,157 @@
+{
+  "generation_seed": 2026112001,
+  "n_generated": 128,
+  "n_real": 2048,
+  "n_independent_original": 1024,
+  "feature_protocol": {
+    "model": "openai-community/gpt2-large",
+    "model_revision": "32b71b12589c2f8d625668d2335a01cac3249519",
+    "feature": "final layer, last attention-mask-valid token, no feature normalization",
+    "text": "full wrapped LM1B chunk; skip source special tokens; GPT2 truncate at native length",
+    "dtype": "float32",
+    "version": 1
+  },
+  "real_split": "LM1B held-out test chunks, fixed 2,048; native 128",
+  "kernel_sigma2": 558.0770202947108,
+  "bandwidth_source": "historical independent 256-original calibration seed 20261111",
+  "independent_original_seed": 20261223,
+  "feature_checks": {
+    "real": {
+      "n": 8,
+      "lengths_exact": true,
+      "features_bitwise_equal": false,
+      "relative_l2_gate": 0.001,
+      "max_relative_l2": 0.0008197512246620592,
+      "mean_relative_l2": 0.0005627045788318032,
+      "max_abs_coordinate": 0.0028676986694335938
+    },
+    "original_B": {
+      "n": 8,
+      "lengths_exact": true,
+      "features_bitwise_equal": false,
+      "relative_l2_gate": 0.001,
+      "max_relative_l2": 0.000552554956792344,
+      "mean_relative_l2": 0.0004467257208859161,
+      "max_abs_coordinate": 0.0019512176513671875
+    }
+  },
+  "gate_rows_real": [
+    0,
+    292,
+    584,
+    877,
+    1169,
+    1462,
+    1754,
+    2047
+  ],
+  "gate_rows_original_B": [
+    0,
+    146,
+    292,
+    438,
+    584,
+    730,
+    876,
+    1023
+  ],
+  "reference_whole_sequence_overlap": {
+    "original": {
+      "real": 0,
+      "independent_original": 0
+    },
+    "native_q5_peak_axis": {
+      "real": 0,
+      "independent_original": 0
+    },
+    "shared_q8": {
+      "real": 0,
+      "independent_original": 0
+    }
+  },
+  "torch": "2.8.0+cpu",
+  "transformers": "4.57.1",
+  "runtime": "CPU FP32 GPT2-large, 3 threads, batch 8. Reference caches extracted historically on GPU.",
+  "metric": "Unbiased independent-sample RBF MMD squared. Exclude within-set diagonals; include every cross pair. Paired delete-one-sequence contrasts with fixed reference and bandwidth. 95% intervals use jackknife SE times 1.96; no equality or comprehensive distributional equivalence test.",
+  "sha256": {
+    "original": "15ff286fc4a5e63abd888adbe32dcd067bf9a71613f8892a133742c91c42e976",
+    "native_q5_peak_axis": "9fb885c24bcd7d2b836c005f68718f4b11048c1d0f50b6bbbfe7cf0d8ce0acfe",
+    "shared_q8": "76e8e4e4c32514ae777fa532b64c3da323318db5204d0056a5249742f07858c8",
+    "script": "94472b24011f75e44b74d0d4f789a6fc83853e6d9ea08064a87c1cb161ee70d3",
+    "real_features": "a97b11e4b87baf886a73f631a00cb1e42020c38477bb866b2a5d151702796ac4",
+    "real_ids": "4f768afda642a0067146a3996aabec07faab1bd7dd26827741e4d0c1765b6524",
+    "original_B_features": "115b3221f4dbc61c58dcc61f49f6fb5ad63ec3cd35ff738e25c45c33d5a00eea",
+    "original_B_ids": "901d4deaaf269dafcec6812ffa59c40c53dbe1c22ef403b1d93bc630e36d6573"
+  },
+  "feature_sha256": {
+    "original": "f148cd58d47f600ea4b80cfac4d580ff6fcae1d2ac14a3e8c990d09e0640b2e1",
+    "native_q5_peak_axis": "7e88633c2d55f62d9eefa9e6bf5ef5fc57c6aaccecabb7f30a73f8c89f8231e8",
+    "shared_q8": "10fb8f198f179a3f9356d022d08c93b5026f7801a6c83480de53f7fef8e03eb5"
+  },
+  "real_reference": {
+    "points": {
+      "original": 0.07317536052112938,
+      "native_q5_peak_axis": 0.07892417393280282,
+      "shared_q8": 0.1067620945415555
+    },
+    "paired_contrasts": {
+      "native_q5_peak_axis_minus_original": {
+        "difference": 0.005748813411673437,
+        "paired_noise_jackknife_se": 0.002940609055762218,
+        "reference_conditional_normal_95ci": [
+          -1.478033762051037e-05,
+          0.011512407160967384
+        ]
+      },
+      "shared_q8_minus_original": {
+        "difference": 0.03358673402042611,
+        "paired_noise_jackknife_se": 0.003052548017413265,
+        "reference_conditional_normal_95ci": [
+          0.027603739906296113,
+          0.039569728134556115
+        ]
+      },
+      "native_q5_peak_axis_minus_shared_q8": {
+        "difference": -0.027837920608752675,
+        "paired_noise_jackknife_se": 0.003153503011989328,
+        "reference_conditional_normal_95ci": [
+          -0.03401878651225176,
+          -0.021657054705253594
+        ]
+      }
+    }
+  },
+  "independent_original_reference": {
+    "points": {
+      "original": 0.0002561591755867454,
+      "native_q5_peak_axis": 0.0006493794387469887,
+      "shared_q8": 0.004452835797154497
+    },
+    "paired_contrasts": {
+      "native_q5_peak_axis_minus_original": {
+        "difference": 0.0003932202631602433,
+        "paired_noise_jackknife_se": 0.0004159245036289363,
+        "reference_conditional_normal_95ci": [
+          -0.00042199176395247195,
+          0.0012084322902729586
+        ]
+      },
+      "shared_q8_minus_original": {
+        "difference": 0.004196676621567752,
+        "paired_noise_jackknife_se": 0.0009295545526919487,
+        "reference_conditional_normal_95ci": [
+          0.002374749698291533,
+          0.006018603544843971
+        ]
+      },
+      "native_q5_peak_axis_minus_shared_q8": {
+        "difference": -0.0038034563584075087,
+        "paired_noise_jackknife_se": 0.0008691087027972002,
+        "reference_conditional_normal_95ci": [
+          -0.005506909415890021,
+          -0.0021000033009249963
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "teacher": "FMLM-B-LM1B",
+  "variants": "all,anchor5,anchor6,anchor7",
+  "steps": 3,
+  "batch_size": 2,
+  "eval_n": 5,
+  "eval_batch_size": 2,
+  "seed": 0,
+  "lr": 0.0001,
+  "lam": 1.0,
+  "checkpoint_every": 100,
+  "log_every": 1,
+  "out": "depth_as_time/results/mechanism_audit/share_smoke_fixed_seed0",
+  "resume": false
+}

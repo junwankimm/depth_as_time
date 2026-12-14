@@ -1,0 +1,573 @@
+{
+  "protocol": "Fixed slot6/7 x original MLP6/7; donor5, seed0, 3000 steps. Common fresh evaluation seed20261111, n256. Sequence bootstrap conditions on fitted checkpoints; no claim of model-population uncertainty or equivalence.",
+  "factorial": {
+    "slot6_minus_slot7_averaged_over_sources": {
+      "mean": 0.0401763916015625,
+      "ci95": [
+        0.0370941162109375,
+        0.0432586669921875
+      ],
+      "n_sequences": 256
+    },
+    "source6_minus_source7_averaged_over_slots": {
+      "mean": 0.0452117919921875,
+      "ci95": [
+        0.042449569702148436,
+        0.0479278564453125
+      ],
+      "n_sequences": 256
+    },
+    "slot_by_source_interaction": {
+      "mean": 0.126739501953125,
+      "ci95": [
+        0.120819091796875,
+        0.13272171020507811
+      ],
+      "n_sequences": 256
+    },
+    "slot_effect_given_source6": {
+      "mean": 0.103546142578125,
+      "ci95": [
+        0.09857177734375,
+        0.108367919921875
+      ],
+      "n_sequences": 256
+    },
+    "slot_effect_given_source7": {
+      "mean": -0.023193359375,
+      "ci95": [
+        -0.026702880859375,
+        -0.019683837890625
+      ],
+      "n_sequences": 256
+    }
+  },
+  "paired_quality_contrasts": {
+    "anchor_own_seed0_quality_3000": {
+      "mean": 0.08538818359375,
+      "ci95": [
+        0.080596923828125,
+        0.09014892578125
+      ],
+      "n_sequences": 256
+    },
+    "anchor_equal_seed0_quality_3000": {
+      "mean": 0.00433349609375,
+      "ci95": [
+        0.001922607421875,
+        0.006775665283203114
+      ],
+      "n_sequences": 256
+    },
+    "anchor_equal_seed1_quality_3000": {
+      "mean": 0.00390625,
+      "ci95": [
+        0.00140380859375,
+        0.00653076171875
+      ],
+      "n_sequences": 256
+    },
+    "anchor_own_seed1_quality_10000": {
+      "mean": 0.08563232421875,
+      "ci95": [
+        0.08096237182617187,
+        0.09045486450195311
+      ],
+      "n_sequences": 256
+    },
+    "anchor_equal_seed1_quality_10000": {
+      "mean": -0.002197265625,
+      "ci95": [
+        -0.00506591796875,
+        0.0007026672363281139
+      ],
+      "n_sequences": 256
+    },
+    "anchor_own_seed0_quality_10000": {
+      "mean": 0.0823974609375,
+      "ci95": [
+        0.07806396484375,
+        0.086578369140625
+      ],
+      "n_sequences": 256
+    }
+  },
+  "development_convergence": {
+    "Own init / seed0": {
+      "3000": {
+        "mean": 0.08331298828125,
+        "ci95": [
+          0.0772705078125,
+          0.0892333984375
+        ],
+        "n_sequences": 128
+      },
+      "10000": {
+        "mean": 0.07861328125,
+        "ci95": [
+          0.07275238037109374,
+          0.08441162109375
+        ],
+        "n_sequences": 128
+      }
+    },
+    "Own init / seed1": {
+      "3000": {
+        "mean": 0.09271240234375,
+        "ci95": [
+          0.08642425537109374,
+          0.09912109375
+        ],
+        "n_sequences": 128
+      },
+      "10000": {
+        "mean": 0.090087890625,
+        "ci95": [
+          0.08404541015625,
+          0.09613037109375
+        ],
+        "n_sequences": 128
+      }
+    },
+    "Equal init / seed1": {
+      "3000": {
+        "mean": 0.0008544921875,
+        "ci95": [
+          -0.002685546875,
+          0.004335021972656228
+        ],
+        "n_sequences": 128
+      },
+      "10000": {
+        "mean": -0.0032958984375,
+        "ci95": [
+          -0.007568359375,
+          0.00091552734375
+        ],
+        "n_sequences": 128
+      }
+    }
+  },
+  "quality": {
+    "anchor_source6_slot7_quality_3000": {
+      "teacher": {
+        "entropy": 4.142644437029958,
+        "gen_ppl": 116.68521490673216,
+        "parameters": {
+          "whole_model": 139342394,
+          "blocks": 92132352,
+          "trainable": 0
+        }
+      },
+      "models": {
+        "anchor7": {
+          "step": 3000,
+          "training_seed": 0,
+          "donor": 5,
+          "anchor_init": "own",
+          "anchor_source": 6,
+          "teacher": "FMLM-B-LM1B",
+          "fold_batch_size": 8,
+          "agreement": 0.443450927734375,
+          "kl": 2.549783932045102,
+          "parameters": {
+            "whole_model": 59087930,
+            "blocks": 11877888,
+            "trainable": 11877888
+          },
+          "entropy": 3.608311611227691,
+          "gen_ppl": 73.96629064114887
+        }
+      }
+    },
+    "anchor_source7_slot6_quality_3000": {
+      "teacher": {
+        "entropy": 4.142644437029958,
+        "gen_ppl": 116.68521490673216,
+        "parameters": {
+          "whole_model": 139342394,
+          "blocks": 92132352,
+          "trainable": 0
+        }
+      },
+      "models": {
+        "anchor6": {
+          "step": 3000,
+          "training_seed": 0,
+          "donor": 5,
+          "anchor_init": "own",
+          "anchor_source": 7,
+          "teacher": "FMLM-B-LM1B",
+          "fold_batch_size": 8,
+          "agreement": 0.43841552734375,
+          "kl": 2.5749469995498657,
+          "parameters": {
+            "whole_model": 59087930,
+            "blocks": 11877888,
+            "trainable": 11877888
+          },
+          "entropy": 3.623253332450986,
+          "gen_ppl": 79.46354693803315
+        }
+      }
+    },
+    "anchor_own_seed0_quality_3000": {
+      "teacher": {
+        "entropy": 4.142644437029958,
+        "gen_ppl": 116.68521490673216,
+        "parameters": {
+          "whole_model": 139342394,
+          "blocks": 92132352,
+          "trainable": 0
+        }
+      },
+      "models": {
+        "anchor6": {
+          "step": 3000,
+          "training_seed": 0,
+          "donor": 5,
+          "anchor_init": "own",
+          "anchor_source": null,
+          "teacher": "FMLM-B-LM1B",
+          "fold_batch_size": 8,
+          "agreement": 0.5469970703125,
+          "kl": 1.695893220603466,
+          "parameters": {
+            "whole_model": 59087930,
+            "blocks": 11877888,
+            "trainable": 11877888
+          },
+          "entropy": 3.9532243125140667,
+          "gen_ppl": 148.4845603695945
+        },
+        "anchor7": {
+          "step": 3000,
+          "training_seed": 0,
+          "donor": 5,
+          "anchor_init": "own",
+          "anchor_source": null,
+          "teacher": "FMLM-B-LM1B",
+          "fold_batch_size": 8,
+          "agreement": 0.46160888671875,
+          "kl": 2.385122544132173,
+          "parameters": {
+            "whole_model": 59087930,
+            "blocks": 11877888,
+            "trainable": 11877888
+          },
+          "entropy": 3.6889202147722244,
+          "gen_ppl": 83.82195683119537
+        }
+      }
+    },
+    "anchor_equal_seed0_quality_3000": {
+      "teacher": {
+        "entropy": 4.142644437029958,
+        "gen_ppl": 116.68521490673216,
+        "parameters": {
+          "whole_model": 139342394,
+          "blocks": 92132352,
+          "trainable": 0
+        }
+      },
+      "models": {
+        "anchor5": {
+          "step": 3000,
+          "training_seed": 0,
+          "donor": 5,
+          "anchor_init": "shared",
+          "anchor_source": null,
+          "teacher": "FMLM-B-LM1B",
+          "fold_batch_size": 8,
+          "agreement": 0.44732666015625,
+          "kl": 2.5320013612508774,
+          "parameters": {
+            "whole_model": 59087930,
+            "blocks": 11877888,
+            "trainable": 11877888
+          },
+          "entropy": 3.6232793778181076,
+          "gen_ppl": 74.66924656502052
+        },
+        "anchor6": {
+          "step": 3000,
+          "training_seed": 0,
+          "donor": 5,
+          "anchor_init": "shared",
+          "anchor_source": null,
+          "teacher": "FMLM-B-LM1B",
+          "fold_batch_size": 8,
+          "agreement": 0.450103759765625,
+          "kl": 2.512229710817337,
+          "parameters": {
+            "whole_model": 59087930,
+            "blocks": 11877888,
+            "trainable": 11877888
+          },
+          "entropy": 3.6376830944791436,
+          "gen_ppl": 82.08034081689152
+        },
+        "anchor7": {
+          "step": 3000,
+          "training_seed": 0,
+          "donor": 5,
+          "anchor_init": "shared",
+          "anchor_source": null,
+          "teacher": "FMLM-B-LM1B",
+          "fold_batch_size": 8,
+          "agreement": 0.445770263671875,
+          "kl": 2.538340768776834,
+          "parameters": {
+            "whole_model": 59087930,
+            "blocks": 11877888,
+            "trainable": 11877888
+          },
+          "entropy": 3.634535638615489,
+          "gen_ppl": 78.96944195278515
+        }
+      }
+    },
+    "anchor_equal_seed1_quality_3000": {
+      "teacher": {
+        "entropy": 4.142644437029958,
+        "gen_ppl": 116.68521490673216,
+        "parameters": {
+          "whole_model": 139342394,
+          "blocks": 92132352,
+          "trainable": 0
+        }
+      },
+      "models": {
+        "anchor6": {
+          "step": 3000,
+          "training_seed": 1,
+          "donor": 5,
+          "anchor_init": "shared",
+          "anchor_source": null,
+          "teacher": "FMLM-B-LM1B",
+          "fold_batch_size": 8,
+          "agreement": 0.45050048828125,
+          "kl": 2.518039125017822,
+          "parameters": {
+            "whole_model": 59087930,
+            "blocks": 11877888,
+            "trainable": 11877888
+          },
+          "entropy": 3.6395159559324384,
+          "gen_ppl": 86.6367736921741
+        },
+        "anchor7": {
+          "step": 3000,
+          "training_seed": 1,
+          "donor": 5,
+          "anchor_init": "shared",
+          "anchor_source": null,
+          "teacher": "FMLM-B-LM1B",
+          "fold_batch_size": 8,
+          "agreement": 0.44659423828125,
+          "kl": 2.539110828191042,
+          "parameters": {
+            "whole_model": 59087930,
+            "blocks": 11877888,
+            "trainable": 11877888
+          },
+          "entropy": 3.6103176968172193,
+          "gen_ppl": 76.02938519163106
+        }
+      }
+    },
+    "anchor_own_seed1_quality_10000": {
+      "teacher": {
+        "entropy": 4.142644437029958,
+        "gen_ppl": 116.68521490673216,
+        "parameters": {
+          "whole_model": 139342394,
+          "blocks": 92132352,
+          "trainable": 0
+        }
+      },
+      "models": {
+        "anchor6": {
+          "step": 10000,
+          "training_seed": 1,
+          "donor": 5,
+          "anchor_init": "own",
+          "anchor_source": null,
+          "teacher": "FMLM-B-LM1B",
+          "fold_batch_size": 8,
+          "agreement": 0.611175537109375,
+          "kl": 1.3487216345965862,
+          "parameters": {
+            "whole_model": 59087930,
+            "blocks": 11877888,
+            "trainable": 11877888
+          },
+          "entropy": 3.966500767506659,
+          "gen_ppl": 134.66232319629822
+        },
+        "anchor7": {
+          "step": 10000,
+          "training_seed": 1,
+          "donor": 5,
+          "anchor_init": "own",
+          "anchor_source": null,
+          "teacher": "FMLM-B-LM1B",
+          "fold_batch_size": 8,
+          "agreement": 0.525543212890625,
+          "kl": 1.966184610966593,
+          "parameters": {
+            "whole_model": 59087930,
+            "blocks": 11877888,
+            "trainable": 11877888
+          },
+          "entropy": 3.8088077316060662,
+          "gen_ppl": 99.76458595055296
+        }
+      }
+    },
+    "anchor_equal_seed1_quality_10000": {
+      "teacher": {
+        "entropy": 4.142644437029958,
+        "gen_ppl": 116.68521490673216,
+        "parameters": {
+          "whole_model": 139342394,
+          "blocks": 92132352,
+          "trainable": 0
+        }
+      },
+      "models": {
+        "anchor6": {
+          "step": 10000,
+          "training_seed": 1,
+          "donor": 5,
+          "anchor_init": "shared",
+          "anchor_source": null,
+          "teacher": "FMLM-B-LM1B",
+          "fold_batch_size": 8,
+          "agreement": 0.5108642578125,
+          "kl": 2.0968515439890325,
+          "parameters": {
+            "whole_model": 59087930,
+            "blocks": 11877888,
+            "trainable": 11877888
+          },
+          "entropy": 3.7672711201012135,
+          "gen_ppl": 95.09639493242803
+        },
+        "anchor7": {
+          "step": 10000,
+          "training_seed": 1,
+          "donor": 5,
+          "anchor_init": "shared",
+          "anchor_source": null,
+          "teacher": "FMLM-B-LM1B",
+          "fold_batch_size": 8,
+          "agreement": 0.5130615234375,
+          "kl": 2.098620763979852,
+          "parameters": {
+            "whole_model": 59087930,
+            "blocks": 11877888,
+            "trainable": 11877888
+          },
+          "entropy": 3.76683309674263,
+          "gen_ppl": 92.32829467941517
+        }
+      }
+    },
+    "anchor_own_seed0_quality_10000": {
+      "teacher": {
+        "entropy": 4.142644437029958,
+        "gen_ppl": 116.68521490673216,
+        "parameters": {
+          "whole_model": 139342394,
+          "blocks": 92132352,
+          "trainable": 0
+        }
+      },
+      "models": {
+        "all": {
+          "step": 10000,
+          "training_seed": 0,
+          "donor": 5,
+          "anchor_init": "own",
+          "anchor_source": null,
+          "teacher": "FMLM-B-LM1B",
+          "fold_batch_size": 8,
+          "agreement": 0.506439208984375,
+          "kl": 2.163956663571298,
+          "parameters": {
+            "whole_model": 54365498,
+            "blocks": 7155456,
+            "trainable": 7155456
+          },
+          "entropy": 3.769084295257926,
+          "gen_ppl": 95.64705061995973
+        },
+        "anchor5": {
+          "step": 10000,
+          "training_seed": 0,
+          "donor": 5,
+          "anchor_init": "own",
+          "anchor_source": null,
+          "teacher": "FMLM-B-LM1B",
+          "fold_batch_size": 8,
+          "agreement": 0.51104736328125,
+          "kl": 2.113012734800577,
+          "parameters": {
+            "whole_model": 59087930,
+            "blocks": 11877888,
+            "trainable": 11877888
+          },
+          "entropy": 3.7729429015889764,
+          "gen_ppl": 93.98288462540374
+        },
+        "anchor6": {
+          "step": 10000,
+          "training_seed": 0,
+          "donor": 5,
+          "anchor_init": "own",
+          "anchor_source": null,
+          "teacher": "FMLM-B-LM1B",
+          "fold_batch_size": 8,
+          "agreement": 0.61004638671875,
+          "kl": 1.3476519417017698,
+          "parameters": {
+            "whole_model": 59087930,
+            "blocks": 11877888,
+            "trainable": 11877888
+          },
+          "entropy": 4.00606076605618,
+          "gen_ppl": 148.3994361410636
+        },
+        "anchor7": {
+          "step": 10000,
+          "training_seed": 0,
+          "donor": 5,
+          "anchor_init": "own",
+          "anchor_source": null,
+          "teacher": "FMLM-B-LM1B",
+          "fold_batch_size": 8,
+          "agreement": 0.52764892578125,
+          "kl": 1.9572265753522515,
+          "parameters": {
+            "whole_model": 59087930,
+            "blocks": 11877888,
+            "trainable": 11877888
+          },
+          "entropy": 3.847952662035823,
+          "gen_ppl": 108.52389105550469
+        }
+      }
+    }
+  },
+  "source_sha256": {
+    "anchor_source6_slot7_quality_3000.json": "402d32fa447d8950bdc80a25afb26e842ee1251499ee76520421a5f0debcc3aa",
+    "anchor_source7_slot6_quality_3000.json": "b01f10bf2d535e969714f0e27ba19884bd10996408aa4ffff24deeb0f4c26fec",
+    "anchor_own_seed0_quality_3000.json": "7914f55f94f6056d2796611c418c25f293c2efe08b22461e0a326ae2748b44ba",
+    "anchor_equal_seed0_quality_3000.json": "4995377a587caaaed2605f70ab9de77e07cca81d96e64b0ad417c4c69d728cc5",
+    "anchor_equal_seed1_quality_3000.json": "f2cb2405d3e6869c679ca27a673d665a164d282fc30b86d3ba576f95ea2930d4",
+    "anchor_own_seed1_quality_10000.json": "7935ae9d7e95dcb0c2953f67e4fb68af3cdb28be3b0fe4daf8c6ed61d1bd441a",
+    "anchor_equal_seed1_quality_10000.json": "4aa200d488e07d733d418f59cb9982a767033e151a9b3eac6cbc2d7aea2f9adb",
+    "anchor_own_seed0_quality_10000.json": "ee2d852d59a74d8f1ec6204af7cb5264f7680af181b10d96623d3b8f5afad04d"
+  }
+}

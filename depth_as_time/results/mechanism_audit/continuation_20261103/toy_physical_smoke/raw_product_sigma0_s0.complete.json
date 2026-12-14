@@ -1,0 +1,110 @@
+{
+  "result": {
+    "tag": "raw_product_sigma0_s0",
+    "config": "dep_c8",
+    "coupling": "product",
+    "sigma": 0.0,
+    "job_id": "222489",
+    "archived_interrupted_artifacts": [],
+    "readout": "raw",
+    "codebook": [
+      [
+        2,
+        13,
+        10,
+        14,
+        8,
+        9,
+        15,
+        11
+      ],
+      [
+        6,
+        13,
+        8,
+        0,
+        12,
+        11,
+        13,
+        2
+      ],
+      [
+        10,
+        8,
+        8,
+        14,
+        4,
+        13,
+        10,
+        0
+      ],
+      [
+        13,
+        10,
+        8,
+        4,
+        4,
+        0,
+        1,
+        0
+      ]
+    ],
+    "args": {
+      "time_coordinate": "physical",
+      "seed": 0,
+      "data_seed": 0,
+      "n_blocks": 8,
+      "hidden": 128,
+      "flm_steps": 100,
+      "fmlm_steps": 100,
+      "batch_size": 1024,
+      "lr": 0.0003,
+      "ema": 0.999,
+      "ode_steps": 200,
+      "n_probe": 32,
+      "out": "depth_as_time/results/mechanism_audit/continuation_20261103/toy_physical_smoke",
+      "length": 8
+    },
+    "flm_initial_sha256": "5b44fea57acf07e9872dcbd4d257d3d04501e3f14484ba278952e8f01e538e9f",
+    "flm_seconds": 3.4261941770091653,
+    "fmlm_initial_sha256": "a968590579971373505ea0ca01c08c53505345dffdbb6134ee4403605e76e7c0",
+    "fmlm_seconds": 4.828581515699625,
+    "endpoint_normalized_mse_exact": 0.9955630898475647,
+    "endpoint_agree_exact": 0.0,
+    "endpoint_token_agree_exact": 0.2421875,
+    "decoded_mode_validity": 0.0,
+    "exact_flow_decoded_mode_validity": 1.0,
+    "validity_note": "Argmax-rendered center support, not continuous density support",
+    "ode_coarse_fine_normalized_mse": 0.0,
+    "ode_grid": "uniform physical time; training coordinate=physical",
+    "ode_coarse_fine_token_agreement": 1.0,
+    "raw_readout_mse_to_final": [
+      2.8794202577842043e-09,
+      2.3753483624489036e-09,
+      1.8477892549384478e-09,
+      1.503005053749007e-09,
+      1.1345278050356455e-09,
+      8.461263911740957e-10,
+      5.588552398627655e-10,
+      3.4835218043482996e-10,
+      0.0
+    ],
+    "raw_readout_agreement_to_final": [
+      0.99609375,
+      0.99609375,
+      0.99609375,
+      0.99609375,
+      0.99609375,
+      0.99609375,
+      0.99609375,
+      1.0,
+      1.0
+    ],
+    "native_final_max_error": 0.0
+  },
+  "files": {
+    "raw_product_sigma0_s0_flm.pt": "89f2e506be1416e861f61f61c4ae9732d9333aad65f35da62d1bb202832e99ab",
+    "raw_product_sigma0_s0_fmlm.pt": "b0d1b63c90bba7e2a06b3222d76a8efa8fa311bc5593fe1d890301240bcdf8a6",
+    "raw_product_sigma0_s0.json": "6904ef6fd0fa5f990142b0f70c493aa470068e769b85b7403598d746878e4c07"
+  }
+}

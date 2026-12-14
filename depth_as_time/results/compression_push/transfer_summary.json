@@ -1,0 +1,285 @@
+{
+  "LM1B": {
+    "index_base": 0,
+    "native_commit_peak": 6,
+    "rank_by_fresh_agreement": [
+      6,
+      7,
+      4,
+      8,
+      11,
+      3,
+      0,
+      5,
+      1,
+      2,
+      10,
+      9
+    ],
+    "rank_by_relative_weight_mse": [
+      7,
+      3,
+      0,
+      5,
+      1,
+      4,
+      6,
+      2,
+      8,
+      9,
+      10,
+      11
+    ],
+    "width_parameters": 85040181,
+    "width_agreement_percent": {
+      "uniform": 59.5947265625,
+      "protect6": 60.31494140625,
+      "protect7": 56.8603515625,
+      "native6_100k": 77.9296875,
+      "teacher": 98.150634765625
+    },
+    "width_vs_neighbor": {
+      "difference": 0.0345458984375,
+      "paired_ci": [
+        0.02923583984375,
+        0.03991851806640623
+      ]
+    },
+    "width_vs_uniform": {
+      "difference": 0.0072021484375,
+      "paired_ci": [
+        0.0025634765625,
+        0.01190185546875
+      ]
+    },
+    "precision_bytes": {
+      "uniform": 70815968,
+      "transition": 73175344,
+      "neighbor": 73175344
+    },
+    "precision_agreement_percent": {
+      "uniform": 52.886962890625,
+      "transition": 73.84033203125,
+      "neighbor": 53.460693359375
+    },
+    "precision_vs_neighbor": {
+      "difference": 0.20379638671875,
+      "paired_ci": [
+        0.19488525390625,
+        0.21282958984375
+      ]
+    },
+    "precision_vs_uniform": {
+      "difference": 0.20953369140625,
+      "paired_ci": [
+        0.2010498046875,
+        0.21808166503906246
+      ]
+    },
+    "all_layer_agreement_percent": {
+      "0": 52.9052734375,
+      "1": 52.63671875,
+      "2": 52.587890625,
+      "3": 53.0029296875,
+      "4": 53.1005859375,
+      "5": 52.9052734375,
+      "6": 73.779296875,
+      "7": 53.271484375,
+      "8": 53.0517578125,
+      "9": 52.4658203125,
+      "10": 52.587890625,
+      "11": 53.02734375,
+      "uniform": 52.7587890625
+    },
+    "all_layer_n": 32,
+    "projection_agreement_percent": {
+      "uniform": 52.44140625,
+      "up_only": 53.955078125,
+      "down_only": 69.4091796875,
+      "both": 72.75390625
+    },
+    "sparse_agreement_percent": {
+      "uniform": 53.77197265625,
+      "full_q8": 74.03564453125,
+      "signal1": 53.74755859375,
+      "signal8": 53.67431640625,
+      "signal32": 54.9560546875,
+      "weight32": 53.62548828125,
+      "random32": 53.64990234375
+    },
+    "sparse32_vs_random32": {
+      "difference": 0.0130615234375,
+      "paired_ci": [
+        0.0087890625,
+        0.017337036132812456
+      ]
+    },
+    "sparse32_vs_full8": {
+      "difference": -0.1907958984375,
+      "paired_ci": [
+        -0.2041015625,
+        -0.17699890136718754
+      ]
+    },
+    "sparse32_vs_uniform": {
+      "difference": 0.0118408203125,
+      "paired_ci": [
+        0.0068359375,
+        0.0169677734375
+      ]
+    },
+    "sparse_patch_bytes": {
+      "signal1": 3412,
+      "signal8": 24952,
+      "signal32": 98784,
+      "weight32": 98784,
+      "random32": 98784
+    },
+    "sparse_n": 64,
+    "commit_frequency_vs_precision_agreement_spearman": {
+      "twelve_blocks": 0.26666830821255144,
+      "excluding_commit_peak": 0.04566257649772231
+    }
+  },
+  "OWT": {
+    "index_base": 0,
+    "native_commit_peak": 4,
+    "rank_by_fresh_agreement": [
+      2,
+      3,
+      4,
+      0,
+      1,
+      5,
+      10,
+      8,
+      11,
+      9,
+      7,
+      6
+    ],
+    "rank_by_relative_weight_mse": [
+      0,
+      1,
+      3,
+      2,
+      4,
+      5,
+      10,
+      8,
+      7,
+      6,
+      9,
+      11
+    ],
+    "width_parameters": 115374413,
+    "width_agreement_percent": {
+      "uniform": 47.17610677083333,
+      "protect4": 50.439453125,
+      "protect5": 42.31363932291667,
+      "teacher": 97.79866536458334
+    },
+    "width_vs_neighbor": {
+      "difference": 0.08125813802083333,
+      "paired_ci": [
+        0.07747395833333333,
+        0.0849609375
+      ]
+    },
+    "width_vs_uniform": {
+      "difference": 0.032633463541666664,
+      "paired_ci": [
+        0.029703776041666668,
+        0.035359700520833336
+      ]
+    },
+    "precision_bytes": {
+      "uniform": 86999488,
+      "transition": 89358864,
+      "neighbor": 89358864
+    },
+    "precision_agreement_percent": {
+      "uniform": 63.680013020833336,
+      "transition": 65.04720052083334,
+      "neighbor": 64.3310546875
+    },
+    "precision_vs_neighbor": {
+      "difference": 0.007161458333333333,
+      "paired_ci": [
+        0.0036214192708333335,
+        0.010457356770833334
+      ]
+    },
+    "precision_vs_uniform": {
+      "difference": 0.013671875,
+      "paired_ci": [
+        0.011027018229166666,
+        0.016520182291666668
+      ]
+    },
+    "all_layer_agreement_percent": {
+      "0": 64.83154296875,
+      "1": 64.501953125,
+      "2": 66.73583984375,
+      "3": 66.6015625,
+      "4": 65.33203125,
+      "5": 64.14794921875,
+      "6": 63.28125,
+      "7": 63.330078125,
+      "8": 63.58642578125,
+      "9": 63.51318359375,
+      "10": 63.75732421875,
+      "11": 63.56201171875,
+      "uniform": 63.26904296875
+    },
+    "all_layer_n": 8,
+    "projection_agreement_percent": {
+      "uniform": 63.43994140625,
+      "up_only": 64.3798828125,
+      "down_only": 63.90380859375,
+      "both": 64.88037109375
+    },
+    "sparse_agreement_percent": {
+      "uniform": 64.05436197916666,
+      "full_q8": 66.03190104166666,
+      "signal1": 64.16015625,
+      "signal8": 64.04622395833334,
+      "signal32": 64.29036458333334,
+      "weight32": 64.15201822916666,
+      "random32": 63.932291666666664
+    },
+    "sparse32_vs_random32": {
+      "difference": 0.0035807291666666665,
+      "paired_ci": [
+        0.00016276041666666666,
+        0.006917317708333333
+      ]
+    },
+    "sparse32_vs_full8": {
+      "difference": -0.017415364583333332,
+      "paired_ci": [
+        -0.019775390625,
+        -0.01513671875
+      ]
+    },
+    "sparse32_vs_uniform": {
+      "difference": 0.0023600260416666665,
+      "paired_ci": [
+        -0.000732421875,
+        0.005289713541666667
+      ]
+    },
+    "sparse_patch_bytes": {
+      "signal1": 3412,
+      "signal8": 24952,
+      "signal32": 98784,
+      "weight32": 98784,
+      "random32": 98784
+    },
+    "sparse_n": 12,
+    "commit_frequency_vs_precision_agreement_spearman": {
+      "twelve_blocks": 0.09090909090909093,
+      "excluding_commit_peak": -0.03636363636363637
+    }
+  }
+}

@@ -1,0 +1,95 @@
+{
+ "name": "lm1b_tied_struct_K12_pf_p6i7_s1",
+ "args": {
+  "teacher": "FMLM-B-LM1B",
+  "variant": "tied_struct",
+  "K": null,
+  "split": 7,
+  "groups": "0-5,7-11|6",
+  "init": "0,7",
+  "log_every": 1000,
+  "tag": "_pf_p6i7_s1",
+  "steps": 150000,
+  "batch_size": 32,
+  "lr": 0.0001,
+  "warmup": 2000,
+  "ema": 0.999,
+  "lam": 1.0,
+  "eval_every": 25000,
+  "n_eval": 256,
+  "ckpt_every": 2000,
+  "ppl_model": "openai-community/gpt2-large",
+  "tokenizer": "google-bert/bert-base-uncased",
+  "seed": 1,
+  "out": "results/compress"
+ },
+ "init": [
+  0,
+  7
+ ],
+ "n_teacher": 139342394,
+ "n_student": 62664250,
+ "n_trainable": 15454208,
+ "log": [
+  {
+   "agree_teacher": 0.5943603515625,
+   "kl_teacher": 1.523685023188591,
+   "gen_ppl": 116.04627476356683,
+   "entropy": 3.9236663384363055,
+   "gen_ppl_teacher": 115.28952299392394,
+   "entropy_teacher": 4.1388230146840215,
+   "sample": "[CLS] that the ' s is are [CLS] but this is have a in that mr as with like and this being as u. [CLS] my for up same now a the have that on the world can may on the house, much of one in thet. in as this month, that for country will",
+   "step": 25000
+  },
+  {
+   "agree_teacher": 0.64154052734375,
+   "kl_teacher": 1.2499341517686844,
+   "gen_ppl": 114.16812011836961,
+   "entropy": 3.9673989387229085,
+   "gen_ppl_teacher": 115.28952299392394,
+   "entropy_teacher": 4.1388230146840215,
+   "sample": "[CLS] that the ' s is. [CLS] but this is just a time that have both will like and this being as u. [CLS] and for they same now as the haver on the world can only on the house, much of one in the shot by in around this month, that the country will",
+   "step": 50000
+  },
+  {
+   "agree_teacher": 0.671234130859375,
+   "kl_teacher": 1.0961043238639832,
+   "gen_ppl": 110.74515455512613,
+   "entropy": 3.9898082613945007,
+   "gen_ppl_teacher": 115.28952299392394,
+   "entropy_teacher": 4.1388230146840215,
+   "sample": "[CLS] that the ' s is. [CLS] but this is just a deal that have both will like and this is in work. [CLS] and for the same now as he have through on the world can only on the house, much of one in the shot of people around this month, that the country will",
+   "step": 75000
+  },
+  {
+   "agree_teacher": 0.69073486328125,
+   "kl_teacher": 0.9980253204703331,
+   "gen_ppl": 113.80389015374283,
+   "entropy": 4.011536594480276,
+   "gen_ppl_teacher": 115.28952299392394,
+   "entropy_teacher": 4.1388230146840215,
+   "sample": "[CLS] that that ' s history. [CLS] but this is just a deal that mr both well like and this is in young. [CLS] obama for the same now as he have through on the world can only on the house, much of one in the community washington people around this month, that the country will",
+   "step": 100000
+  },
+  {
+   "agree_teacher": 0.7052001953125,
+   "kl_teacher": 0.9229231551289558,
+   "gen_ppl": 114.48449597209543,
+   "entropy": 4.024485803209245,
+   "gen_ppl_teacher": 115.28952299392394,
+   "entropy_teacher": 4.1388230146840215,
+   "sample": "[CLS] that that ' s never. [CLS] but this is just a deal that mr both well like and this is as young. [CLS] has for the same now as he haver than the world and only on the house, much of one in the community washington people around this month, that the country will",
+   "step": 125000
+  },
+  {
+   "agree_teacher": 0.7164306640625,
+   "kl_teacher": 0.8678133711218834,
+   "gen_ppl": 115.10071152649404,
+   "entropy": 4.036123423837125,
+   "gen_ppl_teacher": 115.28952299392394,
+   "entropy_teacher": 4.1388230146840215,
+   "sample": "[CLS] that that ' s never. [CLS] but this is just a deal that mr both well like and this is in young. [CLS] obama for the same now as is haver than the world and only on the house, much of one in the state washington people around this month, that the country will",
+   "step": 150000
+  }
+ ]
+}

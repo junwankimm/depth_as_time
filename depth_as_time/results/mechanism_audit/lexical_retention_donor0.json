@@ -1,0 +1,61 @@
+{
+  "interpretation": "Exploratory wordpiece-frequency analysis using independent calibration tokens.\n\nFrequency is measured in a separate generated teacher sample, not a language\ncorpus or semantic annotation. Bins were chosen after initial quality inspection.\n",
+  "runs": {
+    "depth_as_time/results/mechanism_audit/share_donor0_quality_seed0_3000.json": {
+      "quality_sha256": "d8516942d913aba4b3ca708c3129f6f24c1c6b6adf5d194d55f668f2a8ec2bf2",
+      "calibration": "depth_as_time/results/mechanism_audit/share_donor0_seed0/anchor6/initial.npz",
+      "calibration_sequences": 128,
+      "evaluation_sequences": 256,
+      "bins": {
+        "unseen": {
+          "n_tokens": 1337,
+          "agreement": {
+            "anchor6": 0.011967090501121914,
+            "anchor7": 0.0
+          },
+          "anchor6_minus_anchor7": 0.011967090501121914,
+          "paired_sequence_bootstrap_ci95": [
+            0.006711284369717641,
+            0.018140589569160998
+          ]
+        },
+        "1-2": {
+          "n_tokens": 1537,
+          "agreement": {
+            "anchor6": 0.08002602472348731,
+            "anchor7": 0.002602472348731295
+          },
+          "anchor6_minus_anchor7": 0.07742355237475602,
+          "paired_sequence_bootstrap_ci95": [
+            0.06412616400386185,
+            0.0910264896770516
+          ]
+        },
+        "3-10": {
+          "n_tokens": 3838,
+          "agreement": {
+            "anchor6": 0.21912454403335072,
+            "anchor7": 0.01641479937467431
+          },
+          "anchor6_minus_anchor7": 0.2027097446586764,
+          "paired_sequence_bootstrap_ci95": [
+            0.18930256948086,
+            0.21593319800611405
+          ]
+        },
+        "over10": {
+          "n_tokens": 24267,
+          "agreement": {
+            "anchor6": 0.5267647422425517,
+            "anchor7": 0.5064490872378127
+          },
+          "anchor6_minus_anchor7": 0.020315655004738947,
+          "paired_sequence_bootstrap_ci95": [
+            0.015445772332285846,
+            0.02519649190298722
+          ]
+        }
+      }
+    }
+  }
+}

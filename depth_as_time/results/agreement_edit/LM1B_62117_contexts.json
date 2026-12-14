@@ -1,0 +1,1154 @@
+[
+  {
+    "seq": 0,
+    "pos": 67,
+    "token_window": [
+      "obama",
+      ".",
+      "[CLS]",
+      "he",
+      "has",
+      "the",
+      "the",
+      "b"
+    ],
+    "possible_subword_suffix": false,
+    "trace_commit": 0,
+    "score_commit": 0
+  },
+  {
+    "seq": 1,
+    "pos": 121,
+    "token_window": [
+      "to",
+      "do",
+      ",",
+      "it",
+      "is",
+      "not",
+      ",",
+      "to"
+    ],
+    "possible_subword_suffix": false,
+    "trace_commit": 9,
+    "score_commit": 9
+  },
+  {
+    "seq": 2,
+    "pos": 71,
+    "token_window": [
+      "death",
+      "?",
+      "[CLS]",
+      "it",
+      "has",
+      "bought",
+      "them",
+      "by"
+    ],
+    "possible_subword_suffix": false,
+    "trace_commit": 10,
+    "score_commit": 10
+  },
+  {
+    "seq": 3,
+    "pos": 111,
+    "token_window": [
+      ",",
+      "that",
+      "will",
+      "they",
+      "have",
+      "run",
+      "over",
+      "also"
+    ],
+    "possible_subword_suffix": false,
+    "trace_commit": 9,
+    "score_commit": 9
+  },
+  {
+    "seq": 4,
+    "pos": 42,
+    "token_window": [
+      ".",
+      "[CLS]",
+      "then",
+      "it",
+      "was",
+      "one",
+      "of",
+      "many"
+    ],
+    "possible_subword_suffix": false,
+    "trace_commit": 0,
+    "score_commit": 0
+  },
+  {
+    "seq": 5,
+    "pos": 57,
+    "token_window": [
+      "years",
+      "but",
+      "out",
+      "he",
+      "was",
+      "had",
+      "hospital",
+      "with"
+    ],
+    "possible_subword_suffix": false,
+    "trace_commit": 0,
+    "score_commit": 0
+  },
+  {
+    "seq": 6,
+    "pos": 114,
+    "token_window": [
+      "court",
+      ".",
+      "[CLS]",
+      "he",
+      "has",
+      "clung",
+      "to",
+      "his"
+    ],
+    "possible_subword_suffix": false,
+    "trace_commit": 8,
+    "score_commit": 8
+  },
+  {
+    "seq": 7,
+    "pos": 103,
+    "token_window": [
+      "the",
+      "area",
+      "say",
+      "it",
+      "has",
+      "three",
+      "name",
+      "on"
+    ],
+    "possible_subword_suffix": false,
+    "trace_commit": 7,
+    "score_commit": 7
+  },
+  {
+    "seq": 8,
+    "pos": 58,
+    "token_window": [
+      "he",
+      "go",
+      "when",
+      "it",
+      "was",
+      ".",
+      "[CLS]",
+      "and"
+    ],
+    "possible_subword_suffix": false,
+    "trace_commit": 10,
+    "score_commit": 10
+  },
+  {
+    "seq": 11,
+    "pos": 68,
+    "token_window": [
+      "was",
+      "done",
+      "when",
+      "it",
+      "does",
+      "not",
+      "to",
+      "make"
+    ],
+    "possible_subword_suffix": false,
+    "trace_commit": 7,
+    "score_commit": 7
+  },
+  {
+    "seq": 12,
+    "pos": 46,
+    "token_window": [
+      "such",
+      "what",
+      "the",
+      "it",
+      "has",
+      "been",
+      "running",
+      "because"
+    ],
+    "possible_subword_suffix": false,
+    "trace_commit": 10,
+    "score_commit": 10
+  },
+  {
+    "seq": 13,
+    "pos": 83,
+    "token_window": [
+      "owned",
+      "and",
+      "business",
+      "they",
+      "were",
+      "be",
+      "to",
+      "wednesday"
+    ],
+    "possible_subword_suffix": false,
+    "trace_commit": 8,
+    "score_commit": 8
+  },
+  {
+    "seq": 14,
+    "pos": 53,
+    "token_window": [
+      "(",
+      "involved",
+      ")",
+      "they",
+      "are",
+      "in",
+      "economy",
+      "."
+    ],
+    "possible_subword_suffix": false,
+    "trace_commit": 5,
+    "score_commit": 5
+  },
+  {
+    "seq": 15,
+    "pos": 49,
+    "token_window": [
+      ")",
+      "\"",
+      "but",
+      "we",
+      "were",
+      "u",
+      ".",
+      "s"
+    ],
+    "possible_subword_suffix": false,
+    "trace_commit": 7,
+    "score_commit": 7
+  },
+  {
+    "seq": 17,
+    "pos": 68,
+    "token_window": [
+      "at",
+      "the",
+      "what",
+      "we",
+      "are",
+      "is",
+      "likely",
+      "to"
+    ],
+    "possible_subword_suffix": false,
+    "trace_commit": 7,
+    "score_commit": 7
+  },
+  {
+    "seq": 18,
+    "pos": 38,
+    "token_window": [
+      "for",
+      "a",
+      "decade",
+      "we",
+      "have",
+      "been",
+      "involved",
+      "in"
+    ],
+    "possible_subword_suffix": false,
+    "trace_commit": 10,
+    "score_commit": 10
+  },
+  {
+    "seq": 19,
+    "pos": 86,
+    "token_window": [
+      "\"",
+      "[CLS]",
+      "until",
+      "it",
+      "is",
+      "me",
+      "to",
+      "show"
+    ],
+    "possible_subword_suffix": false,
+    "trace_commit": 12,
+    "score_commit": 12
+  },
+  {
+    "seq": 20,
+    "pos": 104,
+    "token_window": [
+      "later",
+      ".",
+      "[CLS]",
+      "she",
+      "was",
+      "able",
+      "to",
+      "8"
+    ],
+    "possible_subword_suffix": false,
+    "trace_commit": 11,
+    "score_commit": 11
+  },
+  {
+    "seq": 21,
+    "pos": 91,
+    "token_window": [
+      "in",
+      "##box",
+      ",",
+      "she",
+      "has",
+      "and",
+      "her",
+      "son"
+    ],
+    "possible_subword_suffix": false,
+    "trace_commit": 9,
+    "score_commit": 9
+  },
+  {
+    "seq": 22,
+    "pos": 17,
+    "token_window": [
+      "issues",
+      "-",
+      "-",
+      "they",
+      "have",
+      "to",
+      "contend",
+      "with"
+    ],
+    "possible_subword_suffix": false,
+    "trace_commit": 5,
+    "score_commit": 5
+  },
+  {
+    "seq": 23,
+    "pos": 59,
+    "token_window": [
+      "under",
+      "this",
+      ",",
+      "she",
+      "was",
+      "among",
+      "a",
+      "member"
+    ],
+    "possible_subword_suffix": false,
+    "trace_commit": 0,
+    "score_commit": 0
+  },
+  {
+    "seq": 24,
+    "pos": 34,
+    "token_window": [
+      "but",
+      "really",
+      ",",
+      "it",
+      "is",
+      "an",
+      "need",
+      "it"
+    ],
+    "possible_subword_suffix": false,
+    "trace_commit": 11,
+    "score_commit": 11
+  },
+  {
+    "seq": 25,
+    "pos": 54,
+    "token_window": [
+      "health",
+      ".",
+      "[CLS]",
+      "it",
+      "is",
+      "one",
+      ".",
+      "."
+    ],
+    "possible_subword_suffix": false,
+    "trace_commit": 9,
+    "score_commit": 9
+  },
+  {
+    "seq": 26,
+    "pos": 88,
+    "token_window": [
+      "[CLS]",
+      "officials",
+      "said",
+      "it",
+      "was",
+      "not",
+      "be",
+      "a"
+    ],
+    "possible_subword_suffix": false,
+    "trace_commit": 0,
+    "score_commit": 0
+  },
+  {
+    "seq": 28,
+    "pos": 97,
+    "token_window": [
+      "for",
+      "president",
+      "because",
+      "they",
+      "were",
+      "born",
+      "first",
+      "."
+    ],
+    "possible_subword_suffix": false,
+    "trace_commit": 7,
+    "score_commit": 7
+  },
+  {
+    "seq": 30,
+    "pos": 104,
+    "token_window": [
+      "one",
+      ",",
+      "that",
+      "it",
+      "is",
+      "not",
+      "a",
+      "project"
+    ],
+    "possible_subword_suffix": false,
+    "trace_commit": 5,
+    "score_commit": 5
+  },
+  {
+    "seq": 31,
+    "pos": 1,
+    "token_window": [
+      "[CLS]",
+      "it",
+      "was",
+      "there",
+      ".",
+      "[CLS]"
+    ],
+    "possible_subword_suffix": false,
+    "trace_commit": 2,
+    "score_commit": 2
+  },
+  {
+    "seq": 33,
+    "pos": 46,
+    "token_window": [
+      "than",
+      "women",
+      "-",
+      "he",
+      "is",
+      "able",
+      "to",
+      "make"
+    ],
+    "possible_subword_suffix": false,
+    "trace_commit": 0,
+    "score_commit": 0
+  },
+  {
+    "seq": 34,
+    "pos": 35,
+    "token_window": [
+      "life",
+      "in",
+      "this",
+      "he",
+      "has",
+      "been",
+      "left",
+      "as"
+    ],
+    "possible_subword_suffix": false,
+    "trace_commit": 3,
+    "score_commit": 3
+  },
+  {
+    "seq": 36,
+    "pos": 38,
+    "token_window": [
+      "\"",
+      "show",
+      ",",
+      "it",
+      "is",
+      "the",
+      "three",
+      "a"
+    ],
+    "possible_subword_suffix": false,
+    "trace_commit": 7,
+    "score_commit": 7
+  },
+  {
+    "seq": 37,
+    "pos": 50,
+    "token_window": [
+      "game",
+      ",",
+      "or",
+      "they",
+      "have",
+      ",",
+      "too",
+      "said"
+    ],
+    "possible_subword_suffix": false,
+    "trace_commit": 8,
+    "score_commit": 8
+  },
+  {
+    "seq": 38,
+    "pos": 107,
+    "token_window": [
+      "-",
+      "afghanistan",
+      "because",
+      "it",
+      "is",
+      "be",
+      "at",
+      "the"
+    ],
+    "possible_subword_suffix": false,
+    "trace_commit": 12,
+    "score_commit": 12
+  },
+  {
+    "seq": 39,
+    "pos": 3,
+    "token_window": [
+      "[CLS]",
+      "is",
+      "that",
+      "they",
+      "are",
+      "at",
+      "the",
+      "last"
+    ],
+    "possible_subword_suffix": false,
+    "trace_commit": 8,
+    "score_commit": 8
+  },
+  {
+    "seq": 40,
+    "pos": 37,
+    "token_window": [
+      "two",
+      "case",
+      "that",
+      "they",
+      "have",
+      ",",
+      "young",
+      "players"
+    ],
+    "possible_subword_suffix": false,
+    "trace_commit": 7,
+    "score_commit": 7
+  },
+  {
+    "seq": 41,
+    "pos": 107,
+    "token_window": [
+      "the",
+      "moment",
+      "is",
+      "it",
+      "is",
+      "their",
+      "top",
+      "-"
+    ],
+    "possible_subword_suffix": false,
+    "trace_commit": 0,
+    "score_commit": 0
+  },
+  {
+    "seq": 44,
+    "pos": 121,
+    "token_window": [
+      "members",
+      ",",
+      "and",
+      "they",
+      "have",
+      "no",
+      "responsibility",
+      "for"
+    ],
+    "possible_subword_suffix": false,
+    "trace_commit": 0,
+    "score_commit": 0
+  },
+  {
+    "seq": 46,
+    "pos": 120,
+    "token_window": [
+      "been",
+      "-",
+      "-",
+      "it",
+      "was",
+      "up",
+      "from",
+      "points"
+    ],
+    "possible_subword_suffix": false,
+    "trace_commit": 9,
+    "score_commit": 9
+  },
+  {
+    "seq": 47,
+    "pos": 15,
+    "token_window": [
+      "minister",
+      ".",
+      "[CLS]",
+      "they",
+      "were",
+      "not",
+      "to",
+      "be"
+    ],
+    "possible_subword_suffix": false,
+    "trace_commit": 7,
+    "score_commit": 7
+  },
+  {
+    "seq": 49,
+    "pos": 99,
+    "token_window": [
+      "and",
+      "fewer",
+      "than",
+      "she",
+      "is",
+      "but",
+      "democrats",
+      "in"
+    ],
+    "possible_subword_suffix": false,
+    "trace_commit": 12,
+    "score_commit": 12
+  },
+  {
+    "seq": 50,
+    "pos": 98,
+    "token_window": [
+      "news",
+      "said",
+      "that",
+      "he",
+      "was",
+      "other",
+      "such",
+      "as"
+    ],
+    "possible_subword_suffix": false,
+    "trace_commit": 2,
+    "score_commit": 2
+  },
+  {
+    "seq": 53,
+    "pos": 84,
+    "token_window": [
+      "americans",
+      "fans",
+      ",",
+      "she",
+      "has",
+      "remains",
+      "on",
+      "not"
+    ],
+    "possible_subword_suffix": false,
+    "trace_commit": 7,
+    "score_commit": 7
+  },
+  {
+    "seq": 55,
+    "pos": 38,
+    "token_window": [
+      "-",
+      "-",
+      "but",
+      "it",
+      "was",
+      "called",
+      "for",
+      "big"
+    ],
+    "possible_subword_suffix": false,
+    "trace_commit": 7,
+    "score_commit": 7
+  },
+  {
+    "seq": 56,
+    "pos": 88,
+    "token_window": [
+      "but",
+      "three",
+      "times",
+      "he",
+      "was",
+      "'",
+      "or",
+      "the"
+    ],
+    "possible_subword_suffix": false,
+    "trace_commit": 0,
+    "score_commit": 0
+  },
+  {
+    "seq": 58,
+    "pos": 93,
+    "token_window": [
+      "players",
+      "that",
+      "\"",
+      "we",
+      "are",
+      "also",
+      "\"",
+      "have"
+    ],
+    "possible_subword_suffix": false,
+    "trace_commit": 9,
+    "score_commit": 9
+  },
+  {
+    "seq": 59,
+    "pos": 90,
+    "token_window": [
+      "do",
+      ".",
+      "[CLS]",
+      "we",
+      "have",
+      "a",
+      "police",
+      "officer"
+    ],
+    "possible_subword_suffix": false,
+    "trace_commit": 11,
+    "score_commit": 11
+  },
+  {
+    "seq": 61,
+    "pos": 111,
+    "token_window": [
+      "[CLS]",
+      "the",
+      "obama",
+      "it",
+      "has",
+      "##s",
+      ",",
+      "the"
+    ],
+    "possible_subword_suffix": true,
+    "trace_commit": 7,
+    "score_commit": 7
+  },
+  {
+    "seq": 62,
+    "pos": 87,
+    "token_window": [
+      "the",
+      "officials",
+      "said",
+      "they",
+      "were",
+      "spending",
+      "on",
+      "two"
+    ],
+    "possible_subword_suffix": false,
+    "trace_commit": 7,
+    "score_commit": 7
+  },
+  {
+    "seq": 66,
+    "pos": 48,
+    "token_window": [
+      "the",
+      "president",
+      "said",
+      "he",
+      "was",
+      "withdrawing",
+      "its",
+      "asked"
+    ],
+    "possible_subword_suffix": false,
+    "trace_commit": 6,
+    "score_commit": 6
+  },
+  {
+    "seq": 67,
+    "pos": 62,
+    "token_window": [
+      "the",
+      "more",
+      "what",
+      "she",
+      "is",
+      "for",
+      "those",
+      "who"
+    ],
+    "possible_subword_suffix": false,
+    "trace_commit": 11,
+    "score_commit": 11
+  },
+  {
+    "seq": 68,
+    "pos": 87,
+    "token_window": [
+      "government",
+      ",",
+      "but",
+      "it",
+      "is",
+      "also",
+      "the",
+      "they"
+    ],
+    "possible_subword_suffix": false,
+    "trace_commit": 8,
+    "score_commit": 8
+  },
+  {
+    "seq": 69,
+    "pos": 40,
+    "token_window": [
+      "the",
+      "once",
+      ":",
+      "we",
+      "are",
+      "doing",
+      "its",
+      "production"
+    ],
+    "possible_subword_suffix": false,
+    "trace_commit": 8,
+    "score_commit": 8
+  },
+  {
+    "seq": 70,
+    "pos": 105,
+    "token_window": [
+      "as",
+      "a",
+      "way",
+      "he",
+      "was",
+      "already",
+      "right",
+      ","
+    ],
+    "possible_subword_suffix": false,
+    "trace_commit": 1,
+    "score_commit": 1
+  },
+  {
+    "seq": 71,
+    "pos": 108,
+    "token_window": [
+      "the",
+      "school",
+      "and",
+      "he",
+      "is",
+      "all",
+      "ready",
+      "to"
+    ],
+    "possible_subword_suffix": false,
+    "trace_commit": 1,
+    "score_commit": 1
+  },
+  {
+    "seq": 72,
+    "pos": 65,
+    "token_window": [
+      "august",
+      ".",
+      "[CLS]",
+      "it",
+      "does",
+      "allow",
+      "you",
+      "to"
+    ],
+    "possible_subword_suffix": false,
+    "trace_commit": 9,
+    "score_commit": 9
+  },
+  {
+    "seq": 73,
+    "pos": 93,
+    "token_window": [
+      "administration",
+      "collapsed",
+      ",",
+      "it",
+      "has",
+      "government",
+      "this",
+      "year"
+    ],
+    "possible_subword_suffix": false,
+    "trace_commit": 10,
+    "score_commit": 10
+  },
+  {
+    "seq": 79,
+    "pos": 14,
+    "token_window": [
+      "'",
+      "south",
+      "and",
+      "it",
+      "is",
+      "great",
+      "to",
+      "home"
+    ],
+    "possible_subword_suffix": false,
+    "trace_commit": 0,
+    "score_commit": 0
+  },
+  {
+    "seq": 81,
+    "pos": 60,
+    "token_window": [
+      "you",
+      "would",
+      "say",
+      "they",
+      "are",
+      "in",
+      "things",
+      "he"
+    ],
+    "possible_subword_suffix": false,
+    "trace_commit": 0,
+    "score_commit": 0
+  },
+  {
+    "seq": 82,
+    "pos": 92,
+    "token_window": [
+      "after",
+      ".",
+      "[CLS]",
+      "he",
+      "is",
+      "where",
+      "of",
+      "his"
+    ],
+    "possible_subword_suffix": false,
+    "trace_commit": 5,
+    "score_commit": 5
+  },
+  {
+    "seq": 83,
+    "pos": 123,
+    "token_window": [
+      ",",
+      "given",
+      "that",
+      "he",
+      "is",
+      "a",
+      "new",
+      "[CLS]"
+    ],
+    "possible_subword_suffix": false,
+    "trace_commit": 11,
+    "score_commit": 11
+  },
+  {
+    "seq": 84,
+    "pos": 81,
+    "token_window": [
+      "been",
+      "-",
+      "-",
+      "it",
+      "was",
+      "already",
+      "just",
+      "the"
+    ],
+    "possible_subword_suffix": false,
+    "trace_commit": 0,
+    "score_commit": 0
+  },
+  {
+    "seq": 85,
+    "pos": 66,
+    "token_window": [
+      "then",
+      "on",
+      "one",
+      "she",
+      "is",
+      "to",
+      "believe",
+      "i"
+    ],
+    "possible_subword_suffix": false,
+    "trace_commit": 7,
+    "score_commit": 7
+  },
+  {
+    "seq": 86,
+    "pos": 27,
+    "token_window": [
+      "operating",
+      "system",
+      ".",
+      "it",
+      "was",
+      "reported",
+      "a",
+      "man"
+    ],
+    "possible_subword_suffix": false,
+    "trace_commit": 8,
+    "score_commit": 8
+  },
+  {
+    "seq": 87,
+    "pos": 91,
+    "token_window": [
+      "said",
+      ".",
+      "[CLS]",
+      "he",
+      "has",
+      "not",
+      "been",
+      "very"
+    ],
+    "possible_subword_suffix": false,
+    "trace_commit": 11,
+    "score_commit": 11
+  },
+  {
+    "seq": 88,
+    "pos": 40,
+    "token_window": [
+      "longer",
+      ".",
+      "[CLS]",
+      "it",
+      "is",
+      "not",
+      "ahead",
+      "of"
+    ],
+    "possible_subword_suffix": false,
+    "trace_commit": 11,
+    "score_commit": 11
+  },
+  {
+    "seq": 89,
+    "pos": 40,
+    "token_window": [
+      "-",
+      "-",
+      "and",
+      "it",
+      "was",
+      "the",
+      "test",
+      "that"
+    ],
+    "possible_subword_suffix": false,
+    "trace_commit": 6,
+    "score_commit": 6
+  },
+  {
+    "seq": 91,
+    "pos": 78,
+    "token_window": [
+      "there",
+      "now",
+      "and",
+      "it",
+      "is",
+      "not",
+      "much",
+      "worse"
+    ],
+    "possible_subword_suffix": false,
+    "trace_commit": 5,
+    "score_commit": 5
+  },
+  {
+    "seq": 92,
+    "pos": 18,
+    "token_window": [
+      "the",
+      "beginning",
+      ",",
+      "they",
+      "are",
+      "aware",
+      "that",
+      "people"
+    ],
+    "possible_subword_suffix": false,
+    "trace_commit": 5,
+    "score_commit": 5
+  },
+  {
+    "seq": 93,
+    "pos": 1,
+    "token_window": [
+      "[CLS]",
+      "they",
+      "were",
+      "come",
+      "in",
+      "this"
+    ],
+    "possible_subword_suffix": false,
+    "trace_commit": 0,
+    "score_commit": 0
+  }
+]

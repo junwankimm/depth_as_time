@@ -1,0 +1,13 @@
+{
+  "interpretation": "Descriptive inverse mapping, not additional causal identification",
+  "models": {
+    "raw_joint_sigma0.25_s0": {
+      "endpoint_coefficient": 0.13883427409340282,
+      "equivalent_correct_map_query_physical_t": 0.8652978889450499
+    },
+    "raw_product_sigma0.25_s0": {
+      "endpoint_coefficient": 0.14727177022083884,
+      "equivalent_correct_map_query_physical_t": 0.8783048456263951
+    }
+  }
+}

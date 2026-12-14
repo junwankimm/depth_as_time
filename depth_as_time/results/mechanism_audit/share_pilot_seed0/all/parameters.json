@@ -1,0 +1,14 @@
+{
+  "teacher": {
+    "whole_model": 139342394,
+    "blocks": 92132352,
+    "trainable": 0
+  },
+  "student": {
+    "whole_model": 54365498,
+    "blocks": 7155456,
+    "trainable": 7155456
+  },
+  "block_applications": 12,
+  "compute_speedup_claimed": false
+}

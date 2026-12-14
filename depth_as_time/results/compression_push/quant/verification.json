@@ -1,0 +1,10 @@
+{
+  "new_disjoint_seed": 2026112002,
+  "full_128x30522_logprobs_bitwise_exact_repo_cpu": true,
+  "uniform_artifact_hashes_ok": true,
+  "source_sha256": {
+    "/ddn/scratch/nyu/awg4562/flm/models/dit.py": "a5deb76947fa3c31d21e264e10591f504be1c987bc54b98553059f556648ba7a",
+    "/ddn/scratch/nyu/awg4562/flm/depth_as_time/packed_fmlm.py": "cb7297bc993f71cfc39e78ce7fd243c5375f0f3edfe20dd8e86e20ff283062d4",
+    "/ddn/scratch/nyu/awg4562/flm/depth_as_time/score_cpu_tokens.py": "81247a3793a6d34044baa0b3434255ea28a7b2e5bb574bad104822f9cd242a42"
+  }
+}

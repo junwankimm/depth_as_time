@@ -1,0 +1,8 @@
+{
+  "seed": 61453,
+  "samples": 96,
+  "batch": 1,
+  "seconds_last_process": 2961.9528161138296,
+  "device": "CPU",
+  "attention": "original DIT custom SDPA"
+}

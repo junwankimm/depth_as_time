@@ -1,0 +1,11 @@
+{
+  "job_id": "222493",
+  "smoke_job": "222489",
+  "smoke_passed": true,
+  "initial_hash": "5b44fea57acf07e9872dcbd4d257d3d04501e3f14484ba278952e8f01e538e9f",
+  "source_sha256": {
+    "depth_as_time/toy/train_matched_mse.py": "a1e722d09e6049964010522ac987c53979aab6bb63fc443fc249e04d8abe5544",
+    "depth_as_time/toy/probe_gaussian_maps.py": "952deec4b69bda0baf9e3414f5e39acb198c9cb013cd753eb694c0df16d4996a",
+    "depth_as_time/toy/probe_matched_components.py": "5b5fc3a33b0f4f6f444f608c2fd51df392d41af234b75185d4f8d292d9cd0d74"
+  }
+}

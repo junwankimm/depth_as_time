@@ -1,0 +1,293 @@
+% Supplementary reproducibility appendix. Every value below was read from the repository code,
+% configs, or archived result files (paths relative to depth_as_time/); TODO marks what could not be
+% verified there.
+\clearpage
+\appendix
+\section{Reproducibility details}
+\label{app:repro}
+
+We will release the analysis code, the generation and scoring scripts, all generated samples, and the trained students.
+
+\paragraph{Checkpoints.}
+We use the released FMLM-B and FLM-B checkpoints for LM1B and OpenWebText \citep{lee2026flow}, loaded with \texttt{models.dit.DIT.from\_pretrained}. All four are twelve-block DiTs with hidden size 768, 12 attention heads, conditioning dimension 128 and untied input and output embeddings. LM1B models use the \texttt{bert-base-uncased} vocabulary (30{,}522 IDs) and length 128; OWT models use the GPT-2 vocabulary (50{,}257 IDs plus one extra ID) and length 1{,}024. Both datasets are wrapped into fixed-length chunks with EOS insertion. The released FMLM-B-LM1B has 139{,}342{,}394 parameters. FMLM is distilled with the PSD objective from a 1M-step FLM teacher. We do not modify these weights; all interventions are applied at inference or to separately trained students.
+% TODO: add HF repository revisions (commit hashes) of the four checkpoints for the camera-ready.
+
+\paragraph{Noise and seeds.}
+A generation input is $z\sim\mathcal N(0,I)$ of shape (length, vocabulary), drawn in FP32. The full query is $(\tau,\tau')=(0,1)$, giving task conditioning $c=\mathrm{SiLU}(\sigma(0)+\sigma'(1))$. Batches draw inputs sequentially from one generator, so arrays are reproducible only with the stated batch size and device.
+
+Depth trajectories and FLM comparisons (Fig.~\ref{fig:distance}) use seed 0 (256 LM1B, 128 OWT). The short- and full-query comparison (Fig.~\ref{fig:readout}a--b) uses seed 0 (256 LM1B, 64 OWT). The commitment profiles (Fig.~\ref{fig:readout}c) and frozen teacher-time confirmation use seed 61453 (96 LM1B, 48 OWT). The logit-scale controls use seeds 62301 (256 LM1B) and 62302 (128 OWT).
+
+The late-update pilot and controls use seed 62300 (192 LM1B). The strength ablation uses seeds 62301 (384 LM1B) and 62302 (48 OWT). See Appendix~\ref{app:extra} for both. Reference-depth selection (Fig.~\ref{fig:anchor}) uses the first 256 LM1B inputs of seed 62301 and 128 OWT inputs of seed 62302. Fresh confirmation uses seeds 62401 (384 LM1B) and 62402 (256 OWT). Table~\ref{tab:guide} uses the former seed for its LM1B columns and seed 62403 (1{,}024) for its OWT columns. OWT MMD bandwidth calibration uses seed 62499 (512 native generations).
+
+Guidance on compressed models uses seed 62301 (384 LM1B). Compression evaluation (Table~\ref{tab:compress}) uses CUDA generator seeds 1, 2 and 3 with 1{,}024 inputs each. The commitment selector uses seed 61721 (8 inputs per corpus).
+
+\paragraph{Calibration and test splits.}
+Every selection is made on data disjoint from the reported evaluation. The commitment nomination uses 8 seed-61721 sequences. We fit teacher-time maps on a random half of the seed-0 archive (permutation seed 61415) and evaluate them on the seed-61453 sequences. The query-specific readout test (Table~\ref{tab:clock}) uses two folds of the seed-61453 sequences, fitting on one half and evaluating on the other.
+
+For the width allocation (Fig.~\ref{fig:sharing}c), we fit MLP channels on 4{,}096 tokens (seed 60301, with 32 LM1B or 4 OWT sequences). We validate on the first 32 LM1B or 12 OWT evaluation sequences and report results on the remaining 64 or 36. We set the MMD bandwidth on an independent set of original-generator outputs (seed 20261111), giving $\sigma^2=558.077$.
+
+\paragraph{Intermediate readout.}
+We decode the residual state $h_d$ after block $d$ with the model's own final layer under BF16 autocast. The head applies LayerNorm with AdaLN modulation from task conditioning $c$, then projects to the vocabulary. We soft-cap the resulting logits $\ell$ as $30\tanh(\ell/30)$, exactly as in the released model, and normalize with an FP32 log-softmax (\texttt{lens.py}). At depth 0 we decode the input embedding. We resolve argmax ties toward the lowest vocabulary ID.
+
+\paragraph{Late-update decoding.}
+Let $C_i$ index the 32 highest soft-capped final scores at position $i$. If the native argmax is missing, it replaces the 32nd entry. For any update $u_i$ over $C_i$, we subtract the mean over the 32 candidates. Here $\mathrm{RMS}(u_i)$ is the root mean square of those centered values. The primary update is the centered $\ell_{12}-\ell_9$ restricted to $C_i$. We decode with the lowest-ID maximizer of $\ell_{12}+\alpha u_i$ over $C_i$ (\texttt{late\_refinement.py}, \texttt{probe\_logit\_scale.py}).
+
+We rescale the control updates (11$\to$12, 6$\to$9, position-shifted) to the primary update's per-position RMS using $u_i\leftarrow u_i\,\mathrm{RMS}(\ell_{12}-\ell_9)/\max(\mathrm{RMS}(u_i),10^{-6})$. The position-shifted control rolls the primary update by half the sequence length. For the scale-matched reference, we center $\ell_9$ over the full vocabulary. Before subtraction, we multiply it per token by the ratio of the final and depth-9 centered $\ell_2$ norms. The equal-budget variant then restores the primary update's per-position RMS.
+
+The reference-depth sweep uses the centered $\ell_{12}-\ell_d$. Its equal-budget variant rescales each position's update to $\mathrm{RMS}(\ell_{12}-\ell_9)$, so the two variants coincide at $d=9$. For each variant, the post-hoc best reference minimizes GPT-2 Large GenPPL on the selection inputs. We re-evaluate it alongside depth 9 on fresh confirmation inputs (\texttt{guidance\_depth.py}). Multistep baselines use the released FMLM sampler with $\gamma=0$ and two or four equal intervals of the schedule coordinate. With one interval, the same code reproduces the native argmax exactly.
+
+\paragraph{GenPPL and text metrics.}
+The canonical GenPPL protocol (\S\ref{sec:decode}) decodes source IDs with \texttt{skip\_special\_tokens=True}. We retokenize with GPT-2 Large (revision \texttt{32b71b1}), pad on the right with EOS, and truncate to the native length (128 or 1{,}024 GPT-2 tokens). A target counts if it is attended and no scorer EOS precedes it. This includes the first genuine EOS and excludes padding. Using an FP32 scorer, we sum NLL and target counts across sequences, divide the sums, and exponentiate. Qwen3-0.6B rescoring uses the same text and masks with a BF16 scorer.
+
+The archived compression protocol (\texttt{eval\_compress.py}) retains literal special tokens such as \texttt{[CLS]} in the GPT-2 text. It scores every non-EOS target plus the first EOS, enables TF32 matrix products, and averages the three per-seed GenPPL values. Its LM1B text always fills the 128-token window. We regenerated the samples of Table~\ref{tab:compress} from the archived seeds and checkpoints, reproduced every archived compression-protocol value exactly, and rescored the samples with the canonical protocol.
+
+Under the compression protocol, 15.8\% of scored GPT-2 targets occur inside literal special-token strings. Their mean NLL is $1.35$ nats, compared with $5.40$ for other targets. This lowers the release's GenPPL from $208.7$ to $116.8$. Removing literal special strings leaves the GenPPL rankings in Table~\ref{tab:compress} unchanged. The private-to-alternating ratio is $1.158$ under the legacy protocol and $1.160$ under the canonical one. The released NGC container sets \texttt{TORCH\_ALLOW\_TF32\_CUBLAS\_OVERRIDE=1}, so both scorers in practice use TF32 matrix products. Disabling TF32 in PyTorch changes GenPPL by at most $0.01$.
+
+Distinct-2 is the fraction of distinct GPT-2 bigrams among all bigrams up to the first EOS. Repetition is the within-sequence fraction of repeated bigrams. MMD uses GPT-2 Large final-layer features of the last valid token, an RBF kernel with fixed bandwidth, and 2{,}048 held-out chunks per corpus, wrapped like the training data. LM1B chunks come from the test split (sampling seed 20261129, $\sigma^2=558.08$).
+
+OWT chunks come from FLM's validation split. It comprises the last 100{,}000 documents of HF \texttt{openwebtext} (Skylion007/openwebtext, revision \texttt{79d93d7}, shard \texttt{train-00079-of-00080}), which FLM and FMLM exclude from training. We tokenize documents with GPT-2 and append EOS. The repository's grouping function forms 1{,}024-token chunks within 1{,}000-document groups. Four groups (seed 20261201) give 4{,}501 chunks, from which we sample 2{,}048. Their GPT-2 Large perplexity is $15.04$. The OWT bandwidth is the median pairwise squared distance of 512 independent native generations, $\sigma^2=493.1$, with the evaluation outputs excluded. The MMD contrast to native holds the real features fixed and reports a jackknife SE conditional on them.
+
+\paragraph{Uncertainty.}
+All intervals resample whole sequences. GenPPL ratios use 3{,}000 paired resamples (seed 20261117) of per-sequence NLL sums and target counts. Width-allocation means use 4{,}000 resamples (seed 61723), with simultaneous bands for the eleven rival comparisons from 10{,}000 resamples (seed 61899). Teacher-time statistics use 4{,}000 resamples (seed 61414). Fig.~\ref{fig:distance} bands use 2{,}000 resamples (seed 24601). The MMD contrast uses a paired jackknife conditional on the fixed real reference. Intervals condition on the released checkpoints and, for students, on the trained weights.
+
+\paragraph{Teacher depth-to-query fitting and the lexical control.}
+For each sequence we compare student readouts at depths 1--11 with stored FLM predictions (every second of the 128 Euler queries and the last one). We drop the first and last stored queries. We exclude special IDs and IDs equal to either model's first or final prediction at that position. The match surface counts identical IDs at the same position and subtracts the exact expected count under a within-position permutation of the teacher's transient times.
+
+We average the surfaces over calibration sequences. Dynamic programming assigns each depth a query, nondecreasing with depth for the forward map and nonincreasing for the reverse map. The centered analysis first subtracts each query's mean affinity across depths. In the lexical control, we hold the student profile fixed and replace each shared word's teacher time profile with its mean profile over calibration inputs. We sum contributions over supported words and divide by all held-out positions (\texttt{referee\_paths.py}, \texttt{referee\_fresh\_confirmation.py}).
+
+\paragraph{Block sharing (Table~\ref{tab:compress}).}
+Students copy and freeze the input embedding, both time embedders, rotary embedding and output head of the release. Trainable parameters are the stored blocks and, for clocked layouts, two timestep embedders of the interval endpoints whose last layers are zero-initialized. Warm-start blocks come from one pass of coordinate search over teacher blocks, minimizing the initial loss of Eq.~\eqref{eq:train} on 64 probe inputs (seed 4321). The objective uses $\lambda=1$ on the endpoint KL. Training uses Adam with learning rate $10^{-4}$, linear warmup over 2{,}000 updates and then a constant rate, gradient-norm clipping at 1, batch size 32, and 150{,}000 updates of fresh Gaussian inputs, with TF32 matrix products and BF16 block autocast. Evaluation uses an exponential moving average with decay $\min(0.999,(1+n)/(10+n))$ after $n$ updates. Each run used one NVIDIA GB200 GPU (Slurm GRES label \texttt{b200}); runs were packed four per node. Training seeds are 0, 1 and 2 (\texttt{compress.py}).
+
+\paragraph{MLP channel selection and local refitting (Fig.~\ref{fig:sharing}c).}
+For each block we record post-GELU MLP activations $a$ on the calibration tokens from a BF16 forward pass of the release. Channel $j$ receives importance $\mathbb E[a_j^2]\,\lVert W^{\mathrm{down}}_{:,j}\rVert_2^2$, and the top $k$ channels are kept. The kept down-projection columns are then corrected by ridge regression of the discarded contribution $a_{\bar S}W_{\bar S}^{\mathrm{down}\top}$ on the centered kept activations, with ridge $10^{-3}$ times the mean diagonal of their Gram matrix, and the output bias absorbs the mean residual (\texttt{recompress\_width\_cpu.py}). The uniform model uses $k=512$ in every block, and each allocation replaces one block by its $k=768$ fit, adding $256(2\cdot768+1)=393{,}472$ parameters. AdaLN modulations are folded for the fixed task. No allocation is trained after refitting. The local reconstruction-error criterion is the reduction in squared gated MLP-output error from width 512 to 768, divided by the squared residual norm, on 1{,}024 tokens (seed 61733).
+
+\paragraph{MLP sharing with distinct attention (Table~\ref{tab:factorial}).}
+These runs keep all twelve native attention sublayers and tie the MLPs to a donor, except for one private MLP. They use the same hidden-state and endpoint-KL objective with unit weights, Adam at $10^{-4}$ and gradient clipping at 1, for 10{,}000 (LM1B) or 3{,}000 (OWT) updates (\texttt{component\_share.py}, \texttt{native\_attention\_share.py}).
+% TODO: confirm batch size (8 on LM1B, 2 on OWT), training seed and EMA use for every factorial cell from the run settings files.
+
+\paragraph{Full-block placement factorial (Table~\ref{tab:placement}).}
+These students use the two-block recipe of Table~\ref{tab:compress}: one shared block applied at eleven positions and one private block at one position. They also use the same objective, optimizer, schedule, 150{,}000 updates, depth conditioning, and training noise stream. The shared block is always initialized from teacher block 0. The design is a $2\times2$ factorial with the private block initialized from teacher block 6 or 7 at zero-based position 6 or 7, for training seeds 0 and 1. Two single-source probes add block-6 weights at positions 9 and 3, with seed 0 only; no block-7 students exist at those positions. The position-6, block-6 cells are the Table~\ref{tab:compress} students, including a third seed. Evaluation uses EMA weights, CUDA generator seeds 1--3 with 1{,}024 LM1B inputs each and batch 64, which are the same inputs as Table~\ref{tab:compress}, so $75.05$ in Table~\ref{tab:placement} is the $75.0$ of Table~\ref{tab:compress} at one more decimal. Agreement is over all positions, KL is KL(release$\|$student) per position, and intervals use 4{,}000 paired sequence resamples (seed 61723). They condition on the trained students and do not include training-seed variation. The position-3 run is the only unstable one. Its training loss exceeds 5 at 66 of 150 logged steps (at most 1 for every other cell) and peaks at 37.7. Its hidden-state term stays near 0.73 after 50k updates, against 0.015--0.023 for the other placements. On the 256-input monitoring set, its agreement peaks at $53.0\%$ at 100k updates and falls to $30.9\%$ at 150k.
+
+\begin{table}[t]
+  \centering
+  \small
+  \begin{tabular}{@{}lrr@{\hspace{0.45cm}}lrr@{}}
+    \toprule
+     & \hdband{2}{bandLM}{LM1B source} && \hdband{2}{bandOWT}{OWT source} \\
+     \cmidrule(lr){2-3}\cmidrule(lr){5-6}
+    Pos. & MLP 6 & MLP 7 & Pos. & MLP 4 & MLP 5 \\
+    \midrule
+    6 & \textbf{61.00} & 50.75 & 4 & \textbf{52.33} & 44.97 \\
+    7 & 51.77 & \textbf{52.76} & 5 & 47.55 & \textbf{46.21} \\
+    \bottomrule
+  \end{tabular}
+  \caption{\textbf{Each private MLP has higher agreement in its original position.}
+  Cells report original-token agreement (\%). LM1B cells use 10k updates and OWT cells use 3k. Bold marks the stronger position for each source.}
+  \label{tab:factorial}
+\end{table}
+
+
+\section{Additional results}
+\label{app:extra}
+
+\paragraph{Readout controls.}
+Fig.~\ref{fig:reads} shows text readouts along depth and solver time for one LM1B input, together with the agreement curves for the native, final-trained and random heads summarized in \S\ref{sec:analysis}.
+
+\begin{figure*}[t]
+  \centering
+  \includegraphics[width=\linewidth]{figures/sample_and_readout.pdf}
+  \caption{\textbf{Native and final-trained readouts show similar increases in token agreement.}
+  (a) Excerpts from one LM1B input at FMLM depths $d$ and FLM queries $q$. (b) Agreement with each head's own final argmax on 240 LM1B sequences. The linear head is fit on disjoint final states. The random head uses the same feature shape and weight scale.}
+  \label{fig:reads}
+\end{figure*}
+
+
+\paragraph{Strength.}
+Table~\ref{tab:strength} reports the archived strength ablation at $d=9$. These inputs overlap the selection inputs of Fig.~\ref{fig:anchor}; the fresh-input numbers in Table~\ref{tab:guide} are independent of all selection. Relative to native, $\alpha=0.2$ gives ratios $.913$ ($[.901,.926]$) on LM1B and $.950$ ($[.938,.963]$) on OWT.
+
+\begin{table*}[t]
+  \centering
+  \small
+  \begin{tabular}{@{}lrrrrr@{}}
+    \toprule
+    & \hdband{3}{bandLM}{LM1B} & \hdband{2}{bandOWT}{OpenWebText} \\
+    \cmidrule(lr){2-4}\cmidrule(lr){5-6}
+    Strength $\alpha$ & GenPPL $\downarrow$ & MMD$^2$ $\downarrow$ & Dist.-2 $\uparrow$ & GenPPL $\downarrow$ & Dist.-2 $\uparrow$ \\
+    \midrule
+    \mk{cRelease}0 (native) & 204.85 & .06885 & .485 & 166.21 & .532 \\
+    \mk{cGuided}0.1 & 190.04 & .05690 & .498 & \textbf{157.45} & .545 \\
+    \rowcolor{hiGuided}\mk{cGuided}0.2 & \textbf{187.09} & .04734 & .516 & 157.95 & .562 \\
+    \mk{cGuided}0.3 & 198.81 & .04249 & .537 & 177.54 & .583 \\
+    \bottomrule
+  \end{tabular}
+  \caption{\textbf{Moderate guidance lowers GenPPL on both corpora.}
+  The strength sweep uses $d=9$ and GPT-2 Large on 384 LM1B and 48 OWT archived inputs. MMD compares with held-out LM1B. Bold: lowest GenPPL. Highlighted: the strength used throughout.}
+  \label{tab:strength}
+\end{table*}
+
+\paragraph{Controls on a separate input set.}
+Table~\ref{tab:controls_app} lists the early pilot controls. Each control update is rescaled per position to the RMS of the 9$\to$12 update. The 11$\to$12 and 6$\to$9 rows anticipate the sweep in Fig.~\ref{fig:anchor}: the final block alone gives a smaller gain, and an update inside the blur and commitment stages is harmful.
+
+\begin{table*}[t]
+  \centering
+  \small
+  \begin{tabular}{@{}lrr@{}}
+    \toprule
+    Decoding rule & GenPPL $\downarrow$ & Ratio to native [95\% interval] \\
+    \midrule
+    \mk{cRelease}Native output after 12 blocks & 204.76 & 1.000 \\
+    \mk{cFLM}Early exit after 9 blocks & 493.62 & 2.411 [2.336, 2.490] \\
+    \rowcolor{hiGuided}\mk{cGuided}Amplify depths 9--12 & \textbf{185.98} & \textbf{.908 [.890, .927]} \\
+    \mk{cGuided}Amplify depth 11--12 & 194.74 & .951 [.933, .969] \\
+    \mk{cGuided}Amplify depths 6--9 & 254.49 & 1.243 [1.222, 1.265] \\
+    \mk{cGuided}Shift 9--12 update between positions & 215.97 & 1.055 [1.034, 1.075] \\
+    \mk{cGuided}Reverse 9--12 update & 248.90 & 1.216 [1.194, 1.237] \\
+    \bottomrule
+  \end{tabular}
+  \caption{\textbf{Shifting or reversing the late update raises GenPPL.}
+  All rows use 192 LM1B inputs from seed 62300. Only early exit uses nine blocks. The 6--9 control uses the BF16 scorer, and its ratio compares to native under that scorer. Bold: lowest GenPPL. Highlighted: the update used throughout.}
+  \label{tab:controls_app}
+\end{table*}
+
+\paragraph{Second scorer for the sweep.}
+Qwen3-0.6B ranks the LM1B references in the same way. It gives $.911$ at $d=9$, $.922$ at $d=8$, and $.925$ at $d=10$. Every $d\le6$ is above $1.02$. On OWT it gives $.982$ at $d=9$, $.962$ at $d=10$, and $.996$ at $d=11$. Every natural-update reference at $d\le8$ is above 1.
+
+On fresh OWT inputs, Qwen3 favors depth 10 over 9 more strongly than GPT-2 with the natural update ($.977$, $[.971,.983]$). That stronger preference is absent at equal budget ($.998$, $[.993,1.003]$). The natural depth-10 update changes fewer tokens than depth 9 ($7.1\%$ versus $13.1\%$ at $n=1{,}024$). Its MMD reduction is about half as large ($-.0227$ versus $-.0405$, with SEs $.0012$ and $.0013$).
+
+\paragraph{MAUVE on OpenWebText.}
+MAUVE is near its floor for every OWT generator. We use the official implementation \citep{pillutla2021mauve} on the same GPT-2 Large features with 90\% PCA, 102 automatic buckets, five $k$-means restarts, and scaling 5. We compare 1{,}024 samples with the first 1{,}024 held-out chunks. With algorithm seed 25, the second half of the real chunks scores $.967$. Native sampling scores $.0087$, guided $d=9$ scores $.0106$, and depth 10 scores $.0116$ with the natural update and $.0134$ at equal budget. Two and four steps score $.0250$ and $.0388$.
+
+Over algorithm seeds 25--27, the native and guided score ranges are $[.0070,.0087]$ and $[.0106,.0168]$, respectively. These seed ranges are not confidence intervals. At this floor MAUVE does not separate guidance from native sampling reliably.
+
+\paragraph{Block-importance criteria.}
+Only commitment and adjacent argmax changes select the best block in both checkpoints (Table~\ref{tab:stagea}). The two rules pick the same blocks and cannot be distinguished here. On OWT, skip ablation, donor argmax damage, and local reconstruction error also select that block. Commitment cohort size has a negative rank correlation with utility on OWT, which limits its use as a graded importance score. With one dominant block per corpus, $\rho$ mainly reflects the ordering of near-zero utilities. Pooling all archived streams, the commitment rule selects block 6 in 99.86\% of 8-sequence LM1B draws and block 4 in every OWT draw.
+
+Width-allocation utility is the held-out agreement gain (pp) from widening block $b$ alone (Fig.~\ref{fig:sharing}c). For blocks 0--11, LM1B gains are .11, .01, .00, .10, .23, .37, \textbf{2.60}, .94, .83, .18, .12, .20. OWT gains are .05, .59, 1.05, .62, \textbf{3.64}, $-$.01, .04, .05, .09, $-$.01, $-$.02, .02.
+
+We compute the criteria on the released model. Commitment and churn use the seed-0 trajectories (256 LM1B, 128 OWT). Skip ablation and branch output norms use fresh inputs (64 LM1B, 16 OWT). Update norms and swap KL come from an earlier block probe. Skip ablation replaces a block with the identity. Donor substitution replaces its MLP with that of the block used to initialize the shared MLP.
+
+\begin{table*}[t]
+  \centering
+  \small
+  \begin{tabular}{@{}lrrrr@{}}
+    \toprule
+    & \hdband{2}{bandLM}{LM1B} & \hdband{2}{bandOWT}{OpenWebText} \\
+    \cmidrule(lr){2-3}\cmidrule(lr){4-5}
+    Criterion & $\rho$ & Pick (rank) & $\rho$ & Pick (rank) \\
+    \midrule
+    \rowgroup{5}{Readout transitions}
+    \rowcolor{hiPrivate}\mk{cPrivate}Commitment cohort & $+$.70 & \textbf{6} (1) & $-$.26 & \textbf{4} (1) \\
+    \hspace{0.9em}Adjacent argmax churn & $+$.46 & \textbf{6} (1) & $+$.48 & \textbf{4} (1) \\
+    \rowgroup{5}{Ablation and reconstruction}
+    \hspace{0.9em}Local reconstruction error & $-$.63 & 1 (11) & $+$.58 & \textbf{4} (1) \\
+    \hspace{0.9em}Skip block: endpoint KL & $+$.36 & 1 (11) & $+$.57 & \textbf{4} (1) \\
+    \hspace{0.9em}Skip block: argmax damage & $+$.27 & 1 (11) & $+$.64 & \textbf{4} (1) \\
+    \hspace{0.9em}Donor MLP: endpoint KL\textsuperscript{*} & $+$.13 & 0 (9) & $+$.78 & 0 (6) \\
+    \hspace{0.9em}Donor MLP: argmax damage\textsuperscript{*} & $+$.05 & 0 (9) & $+$.79 & \textbf{4} (1) \\
+    \hspace{0.9em}Swap block: mean KL & $-$.46 & 0 (9) & $+$.69 & 0 (6) \\
+    \rowgroup{5}{Update and branch magnitude}
+    \hspace{0.9em}Residual update norm & $+$.01 & 4 (5) & $-$.80 & 10 (12) \\
+    \hspace{0.9em}Relative residual update & $-$.52 & 0 (9) & $-$.32 & 5 (10) \\
+    \hspace{0.9em}MLP output norm & $+$.38 & 4 (5) & $-$.81 & 10 (12) \\
+    \hspace{0.9em}Attention output norm & $-$.31 & 11 (6) & $-$.72 & 10 (12) \\
+    \rowgroup{5}{Depth heuristics}
+    \hspace{0.9em}Depth: later & $+$.50 & 11 (6) & $-$.68 & 11 (9) \\
+    \hspace{0.9em}Depth: earlier & $-$.50 & 0 (9) & $+$.68 & 0 (6) \\
+    \hspace{0.9em}Depth: closer to middle & $+$.65 & 5 (4) & $+$.10 & 5 (10) \\
+    \bottomrule
+  \end{tabular}
+  \caption{\textbf{Commitment and adjacent argmax changes both pick the best block in both corpora.}
+  $\rho$ is the Spearman correlation between the criterion and mean agreement gain over the twelve blocks (64 LM1B, 36 OWT held-out inputs). Pick gives the block with the highest criterion value and its utility rank in parentheses. Bold marks the block with the highest utility. Highlighted: the rule used in the paper. \textsuperscript{*}Eleven blocks, with the donor (LM1B 5, OWT 3) excluded.}
+  \label{tab:stagea}
+\end{table*}
+
+\paragraph{Reference depth on compressed models.}
+The sweep in Table~\ref{tab:compsweep} repeats Fig.~\ref{fig:anchor} for the release and the two-block layouts of Table~\ref{tab:compress}, using the same 384 LM1B inputs (seed 62301) and each model's own top-32 candidates. The equal-budget variant rescales each position's update to that model's own depth-9 update RMS.
+
+Early references raise GenPPL across layouts. Under GPT-2, every $d\le6$ interval lies above 1 for all five models (release, private layout with training seeds 0/1/2, and alternating) in both variants. Qwen3 gives the same ordering, with a few equal-budget early intervals on alternating that include 1 (lowest bound $.995$).
+
+The private layout's entropy minimum is at depth 7 for all seeds, while alternating's entropy oscillates across depth. The private layout's natural depth-7 update is $1.8\times$ the depth-9 update RMS ($1.4\times$ at $d=8$, $.63\times$ at $d=10$, $.29\times$ at $d=11$).
+
+MMD falls at every reference depth for both compressed layouts, including references that raise GenPPL. Fixed-reference SEs of the MMD$^2$ changes are $.0005$--$.0021$. On the release, equal-budget late references lower MMD$^2$ slightly more than early ones ($-.020$ to $-.023$ versus $-.014$ to $-.017$).
+
+\begin{table*}[t]
+  \centering
+  \small
+  \setlength{\tabcolsep}{3.6pt}
+  \begin{tabular}{@{}lrrrrrrrrrr@{}}
+    \toprule
+    & \hdband{2}{bandLM}{\mk{cRelease}Release} & \hdband{2}{bandFid}{\mk{cPrivate}Private} & \hdband{2}{bandAlt}{\mk{cAlt}Alternating} & \hdband{2}{bandFid}{Private, raw} & \hdband{2}{bandAlt}{Alternating, raw} \\
+    \cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}\cmidrule(lr){8-9}\cmidrule(lr){10-11}
+    $d$ & raw & rms & raw & rms & raw & rms & $\Delta$MMD$^2$ & Dist.-2 & $\Delta$MMD$^2$ & Dist.-2 \\
+    \midrule
+    native & 1 & 1 & 1 & 1 & 1 & 1 & 0 & .422 & 0 & .375 \\
+    0 & 1.122 & 1.036 & 1.214 & 1.050 & 1.207 & 1.014 & $-$.025 & .501 & $-$.028 & .455 \\
+    1 & 1.046 & 1.045 & 1.091 & 1.065 & 1.055 & 1.010 & $-$.017 & .467 & $-$.017 & .414 \\
+    2 & 1.030 & 1.051 & 1.084 & 1.077 & 1.051 & 1.023 & $-$.014 & .461 & $-$.014 & .409 \\
+    3 & 1.026 & 1.046 & 1.083 & 1.082 & 1.034 & 1.015 & $-$.013 & .459 & $-$.014 & .406 \\
+    4 & 1.029 & 1.052 & 1.087 & 1.091 & 1.037 & 1.018 & $-$.013 & .459 & $-$.013 & .405 \\
+    5 & 1.031 & 1.056 & 1.094 & 1.095 & 1.027 & 1.015 & $-$.012 & .459 & $-$.013 & .403 \\
+    6 & 1.036 & 1.062 & 1.098 & 1.099 & 1.030 & 1.018 & $-$.012 & .458 & $-$.013 & .402 \\
+    7 & .938 & .939 & .785 & .856 & 1.016 & 1.011 & $-$.020 & .405 & $-$.013 & .399 \\
+    8 & .924 & .927 & .818 & .859 & 1.019 & 1.014 & $-$.015 & .408 & $-$.012 & .396 \\
+    \rowcolor{hiGuided}9 & .913 & .913 & .863 & .863 & 1.000 & 1.000 & $-$.011 & .411 & $-$.011 & .392 \\
+    10 & .927 & .927 & .918 & .869 & 1.008 & 1.011 & $-$.006 & .416 & $-$.007 & .387 \\
+    11 & .959 & .948 & .964 & .876 & .991 & .985 & $-$.003 & .419 & $-$.005 & .382 \\
+    \bottomrule
+  \end{tabular}
+  \caption{\textbf{The private layout retains the late-reference GenPPL gains on LM1B.}
+  GPT-2 Large GenPPL ratios compare with each model's native output for the release, private block 6 (training seed 0), and alternating. Columns show natural updates (raw) and equal-budget updates (rms). MMD$^2$ changes to held-out LM1B and distinct-2 are for the natural update. Seeds 1 and 2 of the private layout differ from seed 0 by at most $.015$ in any ratio. Native GenPPL values are 204.85, 230.59, and 201.24, respectively. Highlighted: the fixed reference $d=9$.}
+  \label{tab:compsweep}
+\end{table*}
+
+\begin{figure*}[t]
+  \centering
+  \includegraphics[width=\linewidth]{figures/matched_short_nll.pdf}
+  \caption{\textbf{After scale matching, OWT short-query NLL has no late minimum.} Short-query ($\tau=0.1$) clean-token NLL with the native head and after matching each token's centered logit norm to the final layer (256 LM1B and 128 OWT sequences). Triangles mark minima.}
+  \label{fig:matchednll}
+\end{figure*}
+
+\subsection{Numbers summarized in the main text}
+\label{app:numbers}
+This section lists the values that the main text summarizes in words.
+
+\paragraph{Readouts and solver time (\S\ref{sec:analysis}).}
+On held-out LM1B, agreement with the native endpoint rises from $48\%$ to $66\%$ with the affine lens and from $40\%$ to $59\%$ with the native head. The attention-free predictor matches about $40\%$ of LM1B and $42\%$ of OWT final IDs. Under the short query, clean-token NLL rises from a late minimum of $1.05$ to $1.85$ on LM1B and from $1.38$ to $2.37$ on OWT. The scale-matched control uses 256 LM1B and 128 OWT sequences. After matching, full-query entropy rises from $0.52$ at depth 9 to $1.36$ nats on LM1B and from $1.67$ at depth 11 to $2.04$ nats on OWT. Matched short-query clean-token NLL has its minimum at depth 11 on LM1B ($1.10$ nats, rising to $1.87$ at the output). On OWT it peaks at $7.89$ nats at depth 2 and then falls monotonically to its minimum of $2.38$ nats at the output. Fig.~\ref{fig:matchednll} shows both traces. The lexical control covers $89.8\%$ and $96.4\%$ of shared-word events on LM1B and OWT, leaving advantages of $0.011$ pp ($[-0.032,0.055]$) and $0.008$ pp ($[-0.014,0.031]$). Matching visit counts as well leaves $-0.002$ pp and $+0.001$ pp (Table~\ref{tab:timeconfirm}). On the same-word support, the forward-minus-reverse contrast is $0.171$ pp with current-input timing and $0.160$ pp with other-input timing on LM1B ($0.186$ and $0.178$ on OWT). The $-0.05$ pp OWT contrast in \S\ref{sec:components} comes from a separate run with training seed 0 and 3{,}000 updates, evaluated on 256 sequences. There, the private MLP at position 4 or 5 starts as a copy of the shared donor MLP (block 3). The Table~\ref{tab:factorial} cells instead start from native blocks 4 and 5. In the ranking-only retrieval test (queries 32, 64 and 96, two folds), each readout fills all $K$ candidate slots from its own vocabulary ranking, with $K\le8$ as in Table~\ref{tab:clock}. On tokens that differ from both teacher endpoints, the fixed student head covers $25.75\%$ (LM1B) and $25.50\%$ (OWT), and query-specific heads gain $+0.85$ pp ($[0.37,1.36]$) and $+0.18$ pp ($[-0.06,0.42]$). A time-matched FLM anchor gains $+21.59$ and $+22.16$ pp over a fixed one. The teacher lock time of a position is the first of the 128 solver steps from which the FLM token stays at its final value, divided by 127. A histogram gradient-boosted regressor (75 iterations, 15 leaves) predicts it from three student features of the final token (confidence, entropy, and relative position) and two lexical statistics of the final ID. The lexical statistics are the log of one plus the ID's training count and its mean lock time shrunk toward the global training mean with a pseudo-count of 16, so IDs unseen in the fitting sequences fall back to the global mean. For training sequences these statistics are cross-fitted: the training list is cut into two fixed halves, and each half uses statistics from the other. Test sequences use all training sequences. This partition is not re-randomized; it is taken from the outer split, a random half split (permutation seed 61415). The data are the commitment archive (256 LM1B and 64 OWT sequences), split in half into training and test sequences (128/128 and 32/32). The correlation is computed within each test sequence over all positions whose final student ID is not special, then averaged over sequences. Adding commitment depth as a feature changes it from $.5535$ to $.5553$ on LM1B ($+.0018$, $[-.0004,.0040]$) and from $.5270$ to $.5269$ on OWT ($-.0001$, $[-.0020,.0017]$). The archive is separate from the inputs of Table~\ref{tab:timeconfirm}.
+
+\begin{table*}[t]
+  \centering
+  \small
+  \setlength{\tabcolsep}{6pt}
+  \begin{tabular}{@{}lll@{}}
+    \toprule
+    Statistic (pp) & LM1B & OWT \\
+    \midrule
+    Monotone $-$ fixed query & $+.036$ {\scriptsize[$-.022$, $.093$]} & $+.059$ {\scriptsize[$.031$, $.088$]} \\
+    Forward $-$ reverse & $+.167$ {\scriptsize[$.116$, $.219$]} & $+.189$ {\scriptsize[$.166$, $.211$]} \\
+    Forward $-$ two-stage & $+.030$ {\scriptsize[$-.001$, $.062$]} & $+.029$ {\scriptsize[$.016$, $.042$]} \\
+    \multicolumn{3}{@{}l}{\textit{Same-word support}} \\
+    \quad Fwd$-$rev, this input & $+.171$ {\scriptsize[$.125$, $.218$]} & $+.186$ {\scriptsize[$.163$, $.209$]} \\
+    \quad Fwd$-$rev, other inputs & $+.160$ {\scriptsize[$.134$, $.187$]} & $+.178$ {\scriptsize[$.165$, $.190$]} \\
+    \quad Difference & $+.011$ {\scriptsize[$-.032$, $.055$]} & $+.008$ {\scriptsize[$-.014$, $.031$]} \\
+    \quad + visit-count match & $-.002$ {\scriptsize[$-.045$, $.041$]} & $+.001$ {\scriptsize[$-.019$, $.020$]} \\
+    \bottomrule
+  \end{tabular}
+  \caption{\textbf{Frozen teacher-time confirmation on fresh inputs} (96 LM1B, 48 OWT; 95\% sequence-bootstrap intervals). Maps, lexical profiles, and two decision criteria were fixed before these inputs were drawn: a positive centered forward$-$reverse contrast on both corpora, and an interval for the same-word difference inside $\pm0.10$ pp. Both held. \emph{Monotone} and \emph{forward}/\emph{reverse} maps assign each depth a query that is nondecreasing/nonincreasing in depth. The \emph{two-stage} map assigns all depths before one switch point to a single query and all later depths to a single later query, fit on calibration data like the other maps (selected: query 2, then 12 or 20). Events are shared-word occurrences at a position, excluding special IDs and both models' first and final predictions: 1{,}486 events over 12{,}288 LM1B positions and 5{,}353 over 49{,}152 OWT positions. \emph{Same-word support}: the $89.8\%$/$96.4\%$ of events whose word recurs on calibration inputs. On it, the forward$-$reverse contrast is computed with the current input's teacher timing and with the word's mean timing on other inputs; \emph{Difference} is their gap. \emph{+ visit-count match} also requires the same counts of student depths and of stored teacher queries at which the word appears at that position, each binned as 1, 2--4, or $\ge5$ ($63.5\%$/$78.9\%$ of events). All values are divided by all held-out positions.}
+  \label{tab:timeconfirm}
+\end{table*}
+
+\paragraph{Guidance (\S\ref{sec:decode}).}
+The reference sweep uses 256 LM1B and 128 OWT selection inputs. Among references at $d\le6$, the only interval that includes 1 is for OWT $d=6$ at equal budget (lower bound $1.000$). In the LM1B sweep, depth 9 gives $.905$ ($[.890,.919]$). In the OWT sweep, depth 10 gives $.951$ versus $.956$ at depth 9. On 256 fresh OWT inputs, depth 10 relative to depth 9 gives $.992$ ($[.987,.998]$), or $.995$ at equal budget. Relative to two steps on LM1B, the Qwen3 GenPPL ratio of guidance is $1.007$ ($[.987,1.026]$). On OWT, the guided minus two-step MMD$^2$ difference is $+.0026$ ($[-.0003,.0056]$). Guided minus four-step MMD$^2$ differences are $+.012$ (LM1B) and $+.028$ (OWT), with intervals above 0. Within-sequence bigram repetition moves from $2.23\%$ to $2.16\%$ on LM1B and from $11.88\%$ to $11.63\%$ on OWT. The position and sign controls use 192 LM1B inputs. Shifting the update gives a ratio of $1.055$ ($[1.034,1.075]$), and reversing it gives $1.216$ (Table~\ref{tab:controls_app}). With the scale-matched depth-9 reference at equal update budget, GenPPL goes from $206.40$ to $186.35$ on LM1B and from $163.89$ to $155.03$ on OWT. The Qwen3 ratios are $.909$ and $.969$. Exiting after nine blocks gives a ratio of $2.411$ on LM1B and GenPPL $290.16$ versus $166.15$ on OWT.
+
+\paragraph{Sharing (\S\ref{sec:reuse}).}
+The warm-start search selects blocks 0 and 6 for the private layout and blocks 1 and 3 for alternating. Students train for 150,000 updates at batch size 32 with a parameter exponential moving average. Evaluation averages three groups of 1,024 inputs per checkpoint. The private layout stores about $20\%$ fewer parameters than the four-call untied model at similar agreement. Across three training seeds, its mean agreement is $75.1\%$ with a $0.1$ pp standard deviation. The one-block and contiguous layouts repeat $3.05\%$ and $3.00\%$ of bigrams, versus $2.25\%$ for the release. The GenPPL ratio of private to alternating is $1.16$ ($[1.15,1.17]$). On OWT, keeping the nominated MLP raises agreement from $58.85\%$ to $67.26\%$. The source-by-position intervals are $[10.65,11.83]$ (LM1B) and $[5.84,6.18]$ (OWT). In the full-block placement factorial with block-6 weights, position 6 minus 7 is $+0.41$ pp ($[.31,.50]$, seed 0) and $+0.50$ pp ($[.40,.59]$, seed 1), and position 6 minus 9 is $+0.58$ pp ($[.48,.68]$, seed 0). With block-7 weights, position 6 minus 7 is $+0.04$ pp ($[-.05,.14]$) and $-0.24$ pp ($[-.33,-.15]$). In the MLP-only recipe the shared MLP starts from block 5 on LM1B and block 3 on OWT. Keeping the nominated block's own MLP instead of its successor's raises LM1B agreement from $59.68\%$ to $72.12\%$ at 10k updates. The LM1B ranking of own versus successor MLP persists under a second training seed, and for the successor's MLP its original position works better in both corpora. In the full-block placement factorial, KL is $0.646$, $0.639$, and $0.649$ for position 6 with block-6 weights (seeds 0--2), $0.663$ and $0.662$ at position 7, $0.671$ at position 9, and $3.51$ at position 3. With block-7 weights, KL is $0.860$ and $0.864$ at position 6 and $0.860$ and $0.849$ at position 7. The agreement interval at position 3 is $[30.72,31.00]$. Block-6 minus block-7 weights is $+3.70$ pp ($[3.58,3.83]$) and $+3.88$ pp ($[3.76,4.01]$) at position 6, and $+3.34$ pp ($[3.21,3.47]$) and $+3.15$ pp ($[3.01,3.27]$) at position 7 (seeds 0 and 1). The nominated layout minus the successor's own layout (block 7 at position 7) is $+3.75$ pp ($[3.62,3.87]$) and $+3.64$ pp ($[3.52,3.77]$). The position-by-weights interaction is $+0.36$ pp ($[.23,.50]$) and $+0.74$ pp ($[.60,.87]$). The main effect of position 6 over 7 is $+0.23$ pp ($[.16,.29]$) and $+0.13$ pp ($[.06,.19]$). With block-6 weights, position 6 minus 3 is $+44.18$ pp ($[44.00,44.36]$). KL differences for position 6 minus 7 are $-.016$ and $-.023$ with block-6 weights and $-.001$ and $+.016$ with block-7 weights. Each width allocation adds 393,472 parameters. The next-best locations are block 7 on LM1B ($[1.06,2.27]$) and block 2 on OWT ($[2.28,2.91]$). Under the fixed guidance rule, the intervals are $[.853,.872]$ for the private layout and $[.992,1.009]$ for alternating. Qwen3 gives $.856$, $.913$, and $.991$ for private, release, and alternating. Across the three private-layout training seeds, ratios agree within $.015$. The natural depth-7 ratios are $.773$--$.785$, and equal-budget depths 7--11 give $.85$--$.88$. Fixed-rule MMD$^2$ moves from $.116$ to $.105$ for the private layout and from $.130$ to $.119$ for alternating. On the private layout, distinct-2 falls from $.422$ to $.411$ and repetition rises from $2.46\%$ to $2.71\%$. On the release, distinct-2 rises from $.485$ to $.516$.
+
+\paragraph{Qualitative samples.}
+We show paired native and guided ($d=9$, $\alpha=0.2$) samples from the same noise. The selection rule was fixed before looking at any text: \emph{``the first 8 inputs of the evaluation seed, plus the 2 inputs with the lowest and the 2 with the highest change in per-token GPT-2 Large NLL (guided minus native). Display span: the same source-token positions for both, the first 48 source positions on LM1B (128-token samples) and the first 64 on OWT. Changed positions are marked.''} Evaluation seeds are 62401 (LM1B) and 62403 (OWT). For space we print the first 4 inputs and the single most extreme input in each direction. All 12 pairs per corpus are in the supplementary JSON. Bold marks changed source tokens. For readability we merge WordPiece continuations (a merged word is bold if any piece changed) and apply BERT's standard detokenization of spaces before punctuation; $\vert$ marks a newline. Content-word substitutions that fit the local context are common (``of \textbf{course}'', ``\textbf{wrongdoing}'', ``\textbf{Bernie}'s \textbf{comments}''). The largest NLL increases mainly come from awkward subword joins and fragments (``\textbf{ownmute}'', ``All\textbf{itbart Sanders}'').
+
+\begingroup\small
+\input{qualitative_samples}
+\endgroup
+
+\paragraph{Latency.}
+Guidance adds $6.9\%$ latency on LM1B and $12.4\%$ on OWT relative to native one-step generation. All timings in Table~\ref{tab:guide} come from one job on one NVIDIA GB200 GPU (Slurm GRES label \texttt{b200}). We time the BF16 generator at batch size one from GPU-resident Gaussian input to token IDs, using 20 warm-up calls and 80 measurements per mode. The node's other three GPUs were busy, so absolute values may include contention. We measure all modes in the same interleaved rounds.

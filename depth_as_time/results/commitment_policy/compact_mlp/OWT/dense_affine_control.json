@@ -1,0 +1,18 @@
+{
+  "4": {
+    "local_squared_relative_errors": {
+      "least_squares": 0.4341967493761056,
+      "ridge": 0.43402916812934283
+    },
+    "choice": "ridge",
+    "parameters": 590592
+  },
+  "5": {
+    "local_squared_relative_errors": {
+      "least_squares": 0.16751409971310488,
+      "ridge": 0.16742264183486902
+    },
+    "choice": "ridge",
+    "parameters": 590592
+  }
+}

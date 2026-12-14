@@ -1,0 +1,18 @@
+222264|dat-owt-components|COMPLETED|64|billing=24,cpu=16,gres/gpu:b200=1,gres/gpu=1,mem=173344M,node=1
+222265|dat-share-smoke|CANCELLED by 1148|4|billing=24,cpu=16,gres/gpu:b200=1,gres/gpu=1,mem=173344M,node=1
+222266|dat-share-smoke|FAILED|43|billing=24,cpu=16,gres/gpu:b200=1,gres/gpu=1,mem=173344M,node=1
+222267|dat-elf-pair-smoke|FAILED|34|billing=24,cpu=16,gres/gpu:b200=1,gres/gpu=1,mem=173344M,node=1
+222268|dat-fold-diagnose|COMPLETED|40|billing=24,cpu=16,gres/gpu:b200=1,gres/gpu=1,mem=173344M,node=1
+222269|dat-pair-diagnose|FAILED|32|billing=24,cpu=16,gres/gpu:b200=1,gres/gpu=1,mem=173344M,node=1
+222270|dat-pair-smoke-fixed|COMPLETED|35|billing=24,cpu=16,gres/gpu:b200=1,gres/gpu=1,mem=173344M,node=1
+222271|dat-share-smoke-fixed|COMPLETED|44|billing=24,cpu=16,gres/gpu:b200=1,gres/gpu=1,mem=173344M,node=1
+222272|dat-pair-pilot|COMPLETED|108|billing=24,cpu=16,gres/gpu:b200=1,gres/gpu=1,mem=173344M,node=1
+222273|dat-share-pilot|COMPLETED|135|billing=24,cpu=16,gres/gpu:b200=1,gres/gpu=1,mem=173344M,node=1
+222274|dat-pair-confirm|COMPLETED|178|billing=24,cpu=16,gres/gpu:b200=1,gres/gpu=1,mem=173344M,node=1
+222275|dat-share-longer|COMPLETED|526|billing=24,cpu=16,gres/gpu:b200=1,gres/gpu=1,mem=173344M,node=1
+222276|dat-share-seed1|COMPLETED|282|billing=24,cpu=16,gres/gpu:b200=1,gres/gpu=1,mem=173344M,node=1
+222277|dat-share-quality0|COMPLETED|56|billing=24,cpu=16,gres/gpu:b200=1,gres/gpu=1,mem=173344M,node=1
+222278|dat-share-quality1|COMPLETED|48|billing=24,cpu=16,gres/gpu:b200=1,gres/gpu=1,mem=173344M,node=1
+222279|dat-share-donor0|COMPLETED|383|billing=24,cpu=16,gres/gpu:b200=1,gres/gpu=1,mem=173344M,node=1
+222280|dat-donor0-quality|CANCELLED by 1148|0|
+222281|dat-donor0-final|COMPLETED|55|billing=24,cpu=16,gres/gpu:b200=1,gres/gpu=1,mem=173344M,node=1

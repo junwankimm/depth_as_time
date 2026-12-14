@@ -1,0 +1,24 @@
+{
+  "artifact_count": 9,
+  "all_sizes_and_sha256_verified": true,
+  "packed_random_codes_exact": true,
+  "CPU_reference_all_logits_bitwise_exact_seed": 2026112002,
+  "scoring_hf_snapshots": {
+    "google-bert--bert-base-uncased": "86b5e0934494bd15c9632b12f734a8a67f723594",
+    "openai-community--gpt2-large": "32b71b12589c2f8d625668d2335a01cac3249519"
+  },
+  "scoring_gpt2large_weight_sha256": "5f47f3e12f91cd33b662ce7e433b6150ad5512b5884a2cee961b50e9c3bbebce",
+  "source_sha256": {
+    "/ddn/scratch/nyu/awg4562/flm/models/dit.py": "a5deb76947fa3c31d21e264e10591f504be1c987bc54b98553059f556648ba7a",
+    "/ddn/scratch/nyu/awg4562/flm/depth_as_time/packed_fmlm.py": "bb32ba63dfbb89a84bed1b2b190c2866e3248a5393999b6cf8a0ba8d9e9d905b",
+    "/ddn/scratch/nyu/awg4562/flm/depth_as_time/score_cpu_tokens.py": "81247a3793a6d34044baa0b3434255ea28a7b2e5bb574bad104822f9cd242a42",
+    "/ddn/scratch/nyu/awg4562/flm/depth_as_time/results/compression_push/quant/mixed.py": "1cbae7969c78816fd21de126985ca772c510ef54c5f5232a9f24833a03e8a591",
+    "/ddn/scratch/nyu/awg4562/flm/depth_as_time/results/compression_push/quant/native_control.py": "f50935fcd80673d6b241bb162ce76699015cfbdcc3f570a8e9afc71da6e38ff2",
+    "/ddn/scratch/nyu/awg4562/flm/depth_as_time/results/compression_push/quant/render.py": "86329210ac4f8b08254f7f25209cb1f73506690c8d24738c9d711845b7fc1b09",
+    "/ddn/scratch/nyu/awg4562/flm/depth_as_time/results/compression_push/quant/run.py": "af6cc0e321c6271994d0cd9be3c3c79ab5d2f01be6f6ab784c020a4a203701b2",
+    "/ddn/scratch/nyu/awg4562/flm/depth_as_time/results/compression_push/quant/summarize.py": "0b83627a7ec121a987ec1f0609e263e3203d3536d9c752d23d70829b7d1ff58d",
+    "/ddn/scratch/nyu/awg4562/flm/depth_as_time/results/compression_push/quant/summarize_native.py": "94ef4f26486ff07c793ee55b95ef71de3b33f906429e1301701b4742a651f023",
+    "/ddn/scratch/nyu/awg4562/flm/depth_as_time/results/compression_push/quant/teacher_eval.py": "8588ae928dc1260360fe976c89a7d54056327af5b46806e8b8c801493a0c760a",
+    "/ddn/scratch/nyu/awg4562/flm/depth_as_time/results/compression_push/quant/validate.py": "4fdb8187ef81b1e2af62735c8debde6dc1380e8dd8c903db46e49613f14fb237"
+  }
+}

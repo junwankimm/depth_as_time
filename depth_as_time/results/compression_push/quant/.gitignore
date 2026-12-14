@@ -1,0 +1,4 @@
+*.safetensors
+*.log
+*.npy
+*.partial

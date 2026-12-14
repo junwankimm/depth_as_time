@@ -1,0 +1,79 @@
+{
+  "matched_joint_s0": {
+    "center_span_output_mse": {
+      "mean": -0.17720512614363337,
+      "ci": [
+        -0.19465502533545878,
+        -0.1601493257395879
+      ]
+    },
+    "mode_orthogonal_output_mse": {
+      "mean": -0.08302571644409829,
+      "ci": [
+        -0.09139493396769736,
+        -0.0750217455603155
+      ]
+    }
+  },
+  "raw_product_sigma0.25_s0": {
+    "center_span_output_mse": {
+      "mean": -0.022203271128370318,
+      "ci": [
+        -0.025302567716823092,
+        -0.019204183676551634
+      ]
+    },
+    "mode_orthogonal_output_mse": {
+      "mean": -0.029866746851950628,
+      "ci": [
+        -0.03362671659906371,
+        -0.026129784408796704
+      ]
+    },
+    "orthogonal_regression": {
+      "slope": 1.0187819219366956,
+      "cosine": 0.9992246132994295,
+      "fraction_of_student_energy_not_explained_by_scaled_exact": 0.001550172176605838
+    }
+  },
+  "raw_joint_sigma0.25_s0": {
+    "orthogonal_regression": {
+      "slope": 1.0756530879839317,
+      "cosine": 0.9955105922199702,
+      "fraction_of_student_energy_not_explained_by_scaled_exact": 0.008958660777844508
+    }
+  },
+  "raw_product_sigma0_s0": {
+    "center_span_output_mse": {
+      "mean": -0.38796227419742535,
+      "ci": [
+        -0.40209705732352796,
+        -0.374344413648759
+      ]
+    },
+    "mode_orthogonal_output_mse": {
+      "mean": -0.03458842052369254,
+      "ci": [
+        -0.054213624322537034,
+        -0.014850115276899617
+      ]
+    }
+  },
+  "raw_joint_sigma0_s0": {},
+  "matched_product_s0": {
+    "center_span_output_mse": {
+      "mean": -0.15156423474939104,
+      "ci": [
+        -0.16666538021341523,
+        -0.135878737434707
+      ]
+    },
+    "mode_orthogonal_output_mse": {
+      "mean": -0.16470869291108198,
+      "ci": [
+        -0.18205568483364987,
+        -0.14854413698533506
+      ]
+    }
+  }
+}

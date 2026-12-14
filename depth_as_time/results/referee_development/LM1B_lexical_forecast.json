@@ -1,0 +1,72 @@
+{
+  "5": {
+    "types": 419,
+    "test_teacher_events_covered": 0.6309179303160088,
+    "raw_student_spearman": 0.23568360293779075,
+    "negative_student_logfrequency_spearman": 0.437425703385281,
+    "matched_teacher_types": 358,
+    "teacher_same_word_spearman": 0.47686255971017333,
+    "raw_student_on_teacher_matched_types": 0.33750684188968766,
+    "models": {
+      "static": {
+        "spearman": 0.48814838740156113,
+        "mae": 0.041612626365205053,
+        "fold_spearman": [
+          0.4504010026744615,
+          0.5204636336971095
+        ]
+      },
+      "plus_depth": {
+        "spearman": 0.47727009582292074,
+        "mae": 0.041724241981089615,
+        "fold_spearman": [
+          0.4588440714009922,
+          0.5006980783179887
+        ]
+      }
+    },
+    "mae_gain_from_depth_by_type": {
+      "mean": -0.00011161561588454656,
+      "ci": [
+        -0.0016017227929565885,
+        0.0013948479632306526
+      ],
+      "n": 419
+    }
+  },
+  "10": {
+    "types": 202,
+    "test_teacher_events_covered": 0.5346683643940271,
+    "raw_student_spearman": 0.5192329671414008,
+    "negative_student_logfrequency_spearman": 0.5668674069961469,
+    "matched_teacher_types": 172,
+    "teacher_same_word_spearman": 0.577036189757839,
+    "raw_student_on_teacher_matched_types": 0.5469509477309424,
+    "models": {
+      "static": {
+        "spearman": 0.5861960900388576,
+        "mae": 0.02162675139257276,
+        "fold_spearman": [
+          0.5978775388777283,
+          0.578875304957719
+        ]
+      },
+      "plus_depth": {
+        "spearman": 0.5887366914334964,
+        "mae": 0.021691711931261598,
+        "fold_spearman": [
+          0.5996680157788232,
+          0.5713458299588695
+        ]
+      }
+    },
+    "mae_gain_from_depth_by_type": {
+      "mean": -6.496053868884004e-05,
+      "ci": [
+        -0.0005936954292089023,
+        0.00046842186462125817
+      ],
+      "n": 202
+    }
+  }
+}

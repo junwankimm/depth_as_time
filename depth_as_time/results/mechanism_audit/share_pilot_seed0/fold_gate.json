@@ -1,0 +1,10 @@
+{
+  "exact": true,
+  "fold_batch_size": 8,
+  "checks": [
+    {
+      "batch_size": 8,
+      "max_abs_logp_error": 0.0
+    }
+  ]
+}

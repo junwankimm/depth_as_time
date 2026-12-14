@@ -1,0 +1,152 @@
+{
+  "result": {
+    "tag": "raw_joint_sigma0.25_s0",
+    "config": "dep_c8",
+    "coupling": "joint",
+    "sigma": 0.25,
+    "job_id": "222528",
+    "archived_interrupted_artifacts": [],
+    "readout": "raw",
+    "codebook": [
+      [
+        2,
+        13,
+        10,
+        14,
+        8,
+        9,
+        15,
+        11
+      ],
+      [
+        6,
+        13,
+        8,
+        0,
+        12,
+        11,
+        13,
+        2
+      ],
+      [
+        10,
+        8,
+        8,
+        14,
+        4,
+        13,
+        10,
+        0
+      ],
+      [
+        13,
+        10,
+        8,
+        4,
+        4,
+        0,
+        1,
+        0
+      ]
+    ],
+    "args": {
+      "time_coordinate": "physical",
+      "seed": 0,
+      "data_seed": 0,
+      "n_blocks": 8,
+      "hidden": 128,
+      "flm_steps": 6000,
+      "fmlm_steps": 10000,
+      "batch_size": 1024,
+      "lr": 0.0003,
+      "ema": 0.999,
+      "ode_steps": 200,
+      "n_probe": 512,
+      "out": "depth_as_time/results/mechanism_audit/continuation_20261103/toy_physical_seed0",
+      "length": 8
+    },
+    "flm_initial_sha256": "5b44fea57acf07e9872dcbd4d257d3d04501e3f14484ba278952e8f01e538e9f",
+    "flm_seconds": 185.26063905470073,
+    "fmlm_initial_sha256": "cd8bf71a106aa016859ec998d1607ef6655a8fea1eb9faf17cc81ebae06a2915",
+    "fmlm_seconds": 535.0948853245936,
+    "flm_reused_from_parent": true,
+    "fork": {
+      "args": {
+        "parent": "depth_as_time/results/mechanism_audit/continuation_20261103/toy_physical_seed0",
+        "out": "depth_as_time/results/mechanism_audit/continuation_20261103/toy_physical_psd_quality_seed20261207",
+        "seed": 20261207,
+        "steps": 10000,
+        "checkpoint_every": 1000,
+        "couplings": [
+          "joint",
+          "product"
+        ]
+      },
+      "manifest_sha256": "58b5f043d42763893869073f4b7e8c124461bf7e1a2c89eea9e439d3d1274ecc",
+      "parent_checkpoint_sha256": "bc870d9ef035337214b9119813415074a72199d44403bb442c74e401b3203ca1",
+      "new_optimizer": true,
+      "new_ema": true,
+      "exact_parent_resume": false,
+      "full_state_saved_every": 1000,
+      "final_state_pointer": "depth_as_time/results/mechanism_audit/continuation_20261103/toy_physical_psd_quality_seed20261207/states/raw_joint_sigma0.25_s0/latest.json",
+      "curve": [
+        {
+          "step": 1000,
+          "loss": 0.012154512107372284,
+          "training_seconds": 44.843272453639656
+        },
+        {
+          "step": 2000,
+          "loss": 0.00861511379480362,
+          "training_seconds": 103.8648510449566
+        },
+        {
+          "step": 3000,
+          "loss": 0.006670137867331505,
+          "training_seconds": 150.4234518050216
+        },
+        {
+          "step": 4000,
+          "loss": 0.0048325806856155396,
+          "training_seconds": 193.54232527967542
+        },
+        {
+          "step": 5000,
+          "loss": 0.005112205632030964,
+          "training_seconds": 248.1228407616727
+        },
+        {
+          "step": 6000,
+          "loss": 0.006445297040045261,
+          "training_seconds": 313.9306474318728
+        },
+        {
+          "step": 7000,
+          "loss": 0.003849671222269535,
+          "training_seconds": 379.6663851537742
+        },
+        {
+          "step": 8000,
+          "loss": 0.0049911560490727425,
+          "training_seconds": 423.9975023539737
+        },
+        {
+          "step": 9000,
+          "loss": 0.004913731478154659,
+          "training_seconds": 470.2485318328254
+        },
+        {
+          "step": 10000,
+          "loss": 0.0073768338188529015,
+          "training_seconds": 535.0119237299077
+        }
+      ],
+      "steps": 10000
+    }
+  },
+  "files": {
+    "raw_joint_sigma0.25_s0_flm.pt": "8bf0346f2152183e795cb3a0f1bcd82c50f989bf657ff4c166f2251db2173194",
+    "raw_joint_sigma0.25_s0_fmlm.pt": "491dd1a00e9ae8c8347172c10fa738677be05a42de0cd004966335f40861adfd",
+    "raw_joint_sigma0.25_s0.json": "3e9e8b6b36b94dad9d8b8908c960a9c801e0ed25632aea675358aaf4eeafb2b7"
+  }
+}

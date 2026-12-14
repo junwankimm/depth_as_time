@@ -1,0 +1,11 @@
+{
+  "step": 128,
+  "seed": 61730,
+  "teacher": "LM1B",
+  "layout": "shared",
+  "original_parameters": 54365498,
+  "added_parameters": 99072,
+  "source": "/ddn/scratch/nyu/awg4562/flm/depth_as_time/results/mechanism_audit/share_pilot_seed0/all/last.pt",
+  "source_sha256": "c107940ad65736d64826a3bf1acc50edf406539e105ef1dab6d33c1d8bd973fa",
+  "n": 96
+}

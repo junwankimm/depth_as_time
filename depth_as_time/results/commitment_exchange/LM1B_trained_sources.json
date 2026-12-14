@@ -1,0 +1,23 @@
+{
+  "models": {
+    "0": {
+      "sha256": "dbbe5c8bacdca97e0b014f4d97bc30986e1c0b1ba13a87003939b02ec2942ec6",
+      "path": "/ddn/scratch/nyu/awg4562/flm/depth_as_time/results/continuation_20261103/lm1b_damage_anchor0_seed0/anchor0/checkpoint_step10000.pt",
+      "parameters": 59087930
+    },
+    "6": {
+      "sha256": "eebbdc41529e1e080dbb8a977083ef36c2a91786a9f42e1c479290697f1be726",
+      "path": "/ddn/scratch/nyu/awg4562/flm/depth_as_time/results/mechanism_audit/share_pilot_seed0/anchor6/checkpoint_step10000.pt",
+      "parameters": 59087930
+    },
+    "7": {
+      "sha256": "060c30ceaa6b0ed0224f18041564024d5eb5f122a94fa61cac4d9cb8f328b3dc",
+      "path": "/ddn/scratch/nyu/awg4562/flm/depth_as_time/results/mechanism_audit/share_pilot_seed0/anchor7/last.pt",
+      "parameters": 59087930
+    }
+  },
+  "reference": "/ddn/scratch/nyu/awg4562/flm/depth_as_time/results/referee_development/LM1B_fresh128_cpu_61453.npz",
+  "reference_sha256": "cd418c62ec5ae01ce6e57af7a957f652fac1cc74fe3f1710c83a3638419c0b71",
+  "seed": 61453,
+  "n": 96
+}

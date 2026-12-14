@@ -1,0 +1,10 @@
+{
+  "depth_as_time/results/commitment_policy/compact_mlp/LM1B/compact256_pruned_gelu.safetensors": "127e5f327b4f974ee6dbd6cd08eeb2982504bb064a6a6dfb6e50318c1ac774e7",
+  "depth_as_time/results/commitment_policy/compact_mlp/LM1B/compact256_pruned_gelu_successor.safetensors": "12dd1016cafafee9afa4530fa96d9456872c42b2fec8a269a6264ca32d41a5a8",
+  "depth_as_time/results/commitment_policy/compact_mlp/LM1B/compact64.safetensors": "8458098ae2dda085c249b435cae7505a64c12fb1db68887ae433f49cef30ff72",
+  "depth_as_time/results/commitment_policy/compact_mlp/LM1B/compact64_successor.safetensors": "9b244661f0dba58bd647e8c6507301410b7ba0e1fe357919cb78c4502cb2f008",
+  "depth_as_time/results/commitment_policy/compact_mlp/OWT/compact256_pruned_gelu.safetensors": "dc69f5ec50b0d0fd4a7360592e92261df5980dc9556595c7f157dacd0d84d33f",
+  "depth_as_time/results/commitment_policy/compact_mlp/OWT/compact256_pruned_gelu_successor.safetensors": "5a54d84ba8d401066fe6766a3d8bfbacfbf3338837c6e9f1e41a0743fed6650d",
+  "depth_as_time/results/commitment_policy/compact_mlp/OWT/compact64.safetensors": "d3b131c4bf278fd3b238ede9812236ed868d4d680d4911a0c6af63a83fbf13c7",
+  "depth_as_time/results/commitment_policy/compact_mlp/OWT/compact64_successor.safetensors": "852d37f7630e25fae1f126609a62c1ec953d3abe4f1d2ab214b4b3983d77fd3b"
+}

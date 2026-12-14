@@ -1,0 +1,30 @@
+{
+  "raw_product_sigma0.25_s0": {
+    "center_span_output_mse": {
+      "mean": 0.0023982955927533845,
+      "ci": [
+        0.0020121626991148186,
+        0.002827131107012117
+      ]
+    },
+    "mode_orthogonal_output_mse": {
+      "mean": 0.003266804100428399,
+      "ci": [
+        0.0024112795097300924,
+        0.0042636787733010715
+      ]
+    },
+    "orthogonal_regression": {
+      "slope": 1.0153577998500456,
+      "cosine": 0.9996428940242097,
+      "fraction_of_student_energy_not_explained_by_scaled_exact": 0.0007140844269024622
+    }
+  },
+  "raw_joint_sigma0.25_s0": {
+    "orthogonal_regression": {
+      "slope": 0.9929601601872353,
+      "cosine": 0.9983773034056207,
+      "fraction_of_student_energy_not_explained_by_scaled_exact": 0.003242760044521227
+    }
+  }
+}

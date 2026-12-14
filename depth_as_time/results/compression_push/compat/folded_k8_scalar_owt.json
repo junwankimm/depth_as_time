@@ -1,0 +1,36 @@
+{
+  "dataset": "OWT",
+  "method": "scalar_affine",
+  "mapping": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    9,
+    6,
+    6,
+    6,
+    9,
+    6,
+    11
+  ],
+  "artifact": "folded_k8_scalar_owt.safetensors",
+  "sha256": "d0bebbddb5cfb3620e16b352ecd651a0a906559fe23ac5dc0c4477a3971e75c2",
+  "folded_teacher": {
+    "file_bytes": 650412264,
+    "parameters": 162598738,
+    "tensor_bytes": 650395080
+  },
+  "folded_compressed": {
+    "file_bytes": 574839808,
+    "parameters": 143705946,
+    "tensor_bytes": 574823912
+  },
+  "file_bytes_saved": 75572456,
+  "parameters_saved": 18892792,
+  "fraction_file_bytes_saved": 0.11619162211861367,
+  "native_to_folded_teacher_max_abs_logprob_error": 0.0,
+  "repaired_to_loaded_max_abs_logprob_error": 0.0,
+  "verification": "One fresh full-length sequence, B1, repo DIT CPU BF16 use_jvp_attn=True. Both artifacts include complete FP32 one-step inference tensors, config and explicit sharing. The temporary physical folded teacher archive was used for measurement."
+}

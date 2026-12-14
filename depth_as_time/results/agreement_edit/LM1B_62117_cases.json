@@ -1,0 +1,682 @@
+[
+  {
+    "seq": 0,
+    "pos": 67,
+    "subject": "he",
+    "verb": "has",
+    "alt": "have",
+    "depth": 0,
+    "commit": 0,
+    "shuffled": 11
+  },
+  {
+    "seq": 1,
+    "pos": 121,
+    "subject": "it",
+    "verb": "is",
+    "alt": "are",
+    "depth": 8,
+    "commit": 9,
+    "shuffled": 8
+  },
+  {
+    "seq": 2,
+    "pos": 71,
+    "subject": "it",
+    "verb": "has",
+    "alt": "have",
+    "depth": 9,
+    "commit": 10,
+    "shuffled": 0
+  },
+  {
+    "seq": 3,
+    "pos": 111,
+    "subject": "they",
+    "verb": "have",
+    "alt": "has",
+    "depth": 8,
+    "commit": 9,
+    "shuffled": 10
+  },
+  {
+    "seq": 4,
+    "pos": 42,
+    "subject": "it",
+    "verb": "was",
+    "alt": "were",
+    "depth": 0,
+    "commit": 0,
+    "shuffled": 6
+  },
+  {
+    "seq": 5,
+    "pos": 57,
+    "subject": "he",
+    "verb": "was",
+    "alt": "were",
+    "depth": 0,
+    "commit": 0,
+    "shuffled": 10
+  },
+  {
+    "seq": 6,
+    "pos": 114,
+    "subject": "he",
+    "verb": "has",
+    "alt": "have",
+    "depth": 7,
+    "commit": 8,
+    "shuffled": 6
+  },
+  {
+    "seq": 7,
+    "pos": 103,
+    "subject": "it",
+    "verb": "has",
+    "alt": "have",
+    "depth": 6,
+    "commit": 7,
+    "shuffled": 0
+  },
+  {
+    "seq": 8,
+    "pos": 58,
+    "subject": "it",
+    "verb": "was",
+    "alt": "were",
+    "depth": 9,
+    "commit": 10,
+    "shuffled": 8
+  },
+  {
+    "seq": 11,
+    "pos": 68,
+    "subject": "it",
+    "verb": "does",
+    "alt": "do",
+    "depth": 6,
+    "commit": 7,
+    "shuffled": 7
+  },
+  {
+    "seq": 12,
+    "pos": 46,
+    "subject": "it",
+    "verb": "has",
+    "alt": "have",
+    "depth": 9,
+    "commit": 10,
+    "shuffled": 10
+  },
+  {
+    "seq": 13,
+    "pos": 83,
+    "subject": "they",
+    "verb": "were",
+    "alt": "was",
+    "depth": 7,
+    "commit": 8,
+    "shuffled": 0
+  },
+  {
+    "seq": 14,
+    "pos": 53,
+    "subject": "they",
+    "verb": "are",
+    "alt": "is",
+    "depth": 4,
+    "commit": 5,
+    "shuffled": 5
+  },
+  {
+    "seq": 15,
+    "pos": 49,
+    "subject": "we",
+    "verb": "were",
+    "alt": "was",
+    "depth": 6,
+    "commit": 7,
+    "shuffled": 11
+  },
+  {
+    "seq": 17,
+    "pos": 68,
+    "subject": "we",
+    "verb": "are",
+    "alt": "is",
+    "depth": 6,
+    "commit": 7,
+    "shuffled": 0
+  },
+  {
+    "seq": 18,
+    "pos": 38,
+    "subject": "we",
+    "verb": "have",
+    "alt": "has",
+    "depth": 9,
+    "commit": 10,
+    "shuffled": 2
+  },
+  {
+    "seq": 19,
+    "pos": 86,
+    "subject": "it",
+    "verb": "is",
+    "alt": "are",
+    "depth": 11,
+    "commit": 12,
+    "shuffled": 0
+  },
+  {
+    "seq": 20,
+    "pos": 104,
+    "subject": "she",
+    "verb": "was",
+    "alt": "were",
+    "depth": 10,
+    "commit": 11,
+    "shuffled": 4
+  },
+  {
+    "seq": 21,
+    "pos": 91,
+    "subject": "she",
+    "verb": "has",
+    "alt": "have",
+    "depth": 8,
+    "commit": 9,
+    "shuffled": 9
+  },
+  {
+    "seq": 22,
+    "pos": 17,
+    "subject": "they",
+    "verb": "have",
+    "alt": "has",
+    "depth": 4,
+    "commit": 5,
+    "shuffled": 6
+  },
+  {
+    "seq": 23,
+    "pos": 59,
+    "subject": "she",
+    "verb": "was",
+    "alt": "were",
+    "depth": 0,
+    "commit": 0,
+    "shuffled": 6
+  },
+  {
+    "seq": 24,
+    "pos": 34,
+    "subject": "it",
+    "verb": "is",
+    "alt": "are",
+    "depth": 10,
+    "commit": 11,
+    "shuffled": 6
+  },
+  {
+    "seq": 25,
+    "pos": 54,
+    "subject": "it",
+    "verb": "is",
+    "alt": "are",
+    "depth": 8,
+    "commit": 9,
+    "shuffled": 6
+  },
+  {
+    "seq": 26,
+    "pos": 88,
+    "subject": "it",
+    "verb": "was",
+    "alt": "were",
+    "depth": 0,
+    "commit": 0,
+    "shuffled": 11
+  },
+  {
+    "seq": 28,
+    "pos": 97,
+    "subject": "they",
+    "verb": "were",
+    "alt": "was",
+    "depth": 6,
+    "commit": 7,
+    "shuffled": 0
+  },
+  {
+    "seq": 30,
+    "pos": 104,
+    "subject": "it",
+    "verb": "is",
+    "alt": "are",
+    "depth": 4,
+    "commit": 5,
+    "shuffled": 6
+  },
+  {
+    "seq": 31,
+    "pos": 1,
+    "subject": "it",
+    "verb": "was",
+    "alt": "were",
+    "depth": 1,
+    "commit": 2,
+    "shuffled": 6
+  },
+  {
+    "seq": 33,
+    "pos": 46,
+    "subject": "he",
+    "verb": "is",
+    "alt": "are",
+    "depth": 0,
+    "commit": 0,
+    "shuffled": 0
+  },
+  {
+    "seq": 34,
+    "pos": 35,
+    "subject": "he",
+    "verb": "has",
+    "alt": "have",
+    "depth": 2,
+    "commit": 3,
+    "shuffled": 5
+  },
+  {
+    "seq": 36,
+    "pos": 38,
+    "subject": "it",
+    "verb": "is",
+    "alt": "are",
+    "depth": 6,
+    "commit": 7,
+    "shuffled": 7
+  },
+  {
+    "seq": 37,
+    "pos": 50,
+    "subject": "they",
+    "verb": "have",
+    "alt": "has",
+    "depth": 7,
+    "commit": 8,
+    "shuffled": 7
+  },
+  {
+    "seq": 38,
+    "pos": 107,
+    "subject": "it",
+    "verb": "is",
+    "alt": "are",
+    "depth": 11,
+    "commit": 12,
+    "shuffled": 10
+  },
+  {
+    "seq": 39,
+    "pos": 3,
+    "subject": "they",
+    "verb": "are",
+    "alt": "is",
+    "depth": 7,
+    "commit": 8,
+    "shuffled": 4
+  },
+  {
+    "seq": 40,
+    "pos": 37,
+    "subject": "they",
+    "verb": "have",
+    "alt": "has",
+    "depth": 6,
+    "commit": 7,
+    "shuffled": 1
+  },
+  {
+    "seq": 41,
+    "pos": 107,
+    "subject": "it",
+    "verb": "is",
+    "alt": "are",
+    "depth": 0,
+    "commit": 0,
+    "shuffled": 1
+  },
+  {
+    "seq": 44,
+    "pos": 121,
+    "subject": "they",
+    "verb": "have",
+    "alt": "has",
+    "depth": 0,
+    "commit": 0,
+    "shuffled": 10
+  },
+  {
+    "seq": 46,
+    "pos": 120,
+    "subject": "it",
+    "verb": "was",
+    "alt": "were",
+    "depth": 8,
+    "commit": 9,
+    "shuffled": 7
+  },
+  {
+    "seq": 47,
+    "pos": 15,
+    "subject": "they",
+    "verb": "were",
+    "alt": "was",
+    "depth": 6,
+    "commit": 7,
+    "shuffled": 8
+  },
+  {
+    "seq": 49,
+    "pos": 99,
+    "subject": "she",
+    "verb": "is",
+    "alt": "are",
+    "depth": 11,
+    "commit": 12,
+    "shuffled": 4
+  },
+  {
+    "seq": 50,
+    "pos": 98,
+    "subject": "he",
+    "verb": "was",
+    "alt": "were",
+    "depth": 1,
+    "commit": 2,
+    "shuffled": 8
+  },
+  {
+    "seq": 53,
+    "pos": 84,
+    "subject": "she",
+    "verb": "has",
+    "alt": "have",
+    "depth": 6,
+    "commit": 7,
+    "shuffled": 0
+  },
+  {
+    "seq": 55,
+    "pos": 38,
+    "subject": "it",
+    "verb": "was",
+    "alt": "were",
+    "depth": 6,
+    "commit": 7,
+    "shuffled": 6
+  },
+  {
+    "seq": 56,
+    "pos": 88,
+    "subject": "he",
+    "verb": "was",
+    "alt": "were",
+    "depth": 0,
+    "commit": 0,
+    "shuffled": 0
+  },
+  {
+    "seq": 58,
+    "pos": 93,
+    "subject": "we",
+    "verb": "are",
+    "alt": "is",
+    "depth": 8,
+    "commit": 9,
+    "shuffled": 0
+  },
+  {
+    "seq": 59,
+    "pos": 90,
+    "subject": "we",
+    "verb": "have",
+    "alt": "has",
+    "depth": 10,
+    "commit": 11,
+    "shuffled": 7
+  },
+  {
+    "seq": 61,
+    "pos": 111,
+    "subject": "it",
+    "verb": "has",
+    "alt": "have",
+    "depth": 6,
+    "commit": 7,
+    "shuffled": 6
+  },
+  {
+    "seq": 62,
+    "pos": 87,
+    "subject": "they",
+    "verb": "were",
+    "alt": "was",
+    "depth": 6,
+    "commit": 7,
+    "shuffled": 10
+  },
+  {
+    "seq": 66,
+    "pos": 48,
+    "subject": "he",
+    "verb": "was",
+    "alt": "were",
+    "depth": 5,
+    "commit": 6,
+    "shuffled": 4
+  },
+  {
+    "seq": 67,
+    "pos": 62,
+    "subject": "she",
+    "verb": "is",
+    "alt": "are",
+    "depth": 10,
+    "commit": 11,
+    "shuffled": 9
+  },
+  {
+    "seq": 68,
+    "pos": 87,
+    "subject": "it",
+    "verb": "is",
+    "alt": "are",
+    "depth": 7,
+    "commit": 8,
+    "shuffled": 0
+  },
+  {
+    "seq": 69,
+    "pos": 40,
+    "subject": "we",
+    "verb": "are",
+    "alt": "is",
+    "depth": 7,
+    "commit": 8,
+    "shuffled": 8
+  },
+  {
+    "seq": 70,
+    "pos": 105,
+    "subject": "he",
+    "verb": "was",
+    "alt": "were",
+    "depth": 0,
+    "commit": 1,
+    "shuffled": 6
+  },
+  {
+    "seq": 71,
+    "pos": 108,
+    "subject": "he",
+    "verb": "is",
+    "alt": "are",
+    "depth": 0,
+    "commit": 1,
+    "shuffled": 6
+  },
+  {
+    "seq": 72,
+    "pos": 65,
+    "subject": "it",
+    "verb": "does",
+    "alt": "do",
+    "depth": 8,
+    "commit": 9,
+    "shuffled": 7
+  },
+  {
+    "seq": 73,
+    "pos": 93,
+    "subject": "it",
+    "verb": "has",
+    "alt": "have",
+    "depth": 9,
+    "commit": 10,
+    "shuffled": 7
+  },
+  {
+    "seq": 79,
+    "pos": 14,
+    "subject": "it",
+    "verb": "is",
+    "alt": "are",
+    "depth": 0,
+    "commit": 0,
+    "shuffled": 8
+  },
+  {
+    "seq": 81,
+    "pos": 60,
+    "subject": "they",
+    "verb": "are",
+    "alt": "is",
+    "depth": 0,
+    "commit": 0,
+    "shuffled": 0
+  },
+  {
+    "seq": 82,
+    "pos": 92,
+    "subject": "he",
+    "verb": "is",
+    "alt": "are",
+    "depth": 4,
+    "commit": 5,
+    "shuffled": 6
+  },
+  {
+    "seq": 83,
+    "pos": 123,
+    "subject": "he",
+    "verb": "is",
+    "alt": "are",
+    "depth": 10,
+    "commit": 11,
+    "shuffled": 0
+  },
+  {
+    "seq": 84,
+    "pos": 81,
+    "subject": "it",
+    "verb": "was",
+    "alt": "were",
+    "depth": 0,
+    "commit": 0,
+    "shuffled": 0
+  },
+  {
+    "seq": 85,
+    "pos": 66,
+    "subject": "she",
+    "verb": "is",
+    "alt": "are",
+    "depth": 6,
+    "commit": 7,
+    "shuffled": 9
+  },
+  {
+    "seq": 86,
+    "pos": 27,
+    "subject": "it",
+    "verb": "was",
+    "alt": "were",
+    "depth": 7,
+    "commit": 8,
+    "shuffled": 4
+  },
+  {
+    "seq": 87,
+    "pos": 91,
+    "subject": "he",
+    "verb": "has",
+    "alt": "have",
+    "depth": 10,
+    "commit": 11,
+    "shuffled": 10
+  },
+  {
+    "seq": 88,
+    "pos": 40,
+    "subject": "it",
+    "verb": "is",
+    "alt": "are",
+    "depth": 10,
+    "commit": 11,
+    "shuffled": 8
+  },
+  {
+    "seq": 89,
+    "pos": 40,
+    "subject": "it",
+    "verb": "was",
+    "alt": "were",
+    "depth": 5,
+    "commit": 6,
+    "shuffled": 9
+  },
+  {
+    "seq": 91,
+    "pos": 78,
+    "subject": "it",
+    "verb": "is",
+    "alt": "are",
+    "depth": 4,
+    "commit": 5,
+    "shuffled": 0
+  },
+  {
+    "seq": 92,
+    "pos": 18,
+    "subject": "they",
+    "verb": "are",
+    "alt": "is",
+    "depth": 4,
+    "commit": 5,
+    "shuffled": 9
+  },
+  {
+    "seq": 93,
+    "pos": 1,
+    "subject": "they",
+    "verb": "were",
+    "alt": "was",
+    "depth": 0,
+    "commit": 0,
+    "shuffled": 4
+  }
+]

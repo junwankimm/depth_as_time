@@ -1,0 +1,758 @@
+{
+  "LM1B": {
+    "shape": [
+      1024,
+      128
+    ],
+    "target_depth": 7,
+    "sequence_seed": 20261117,
+    "strata": {
+      "token_conf1_min1": {
+        "threshold_each_group": 1,
+        "eligible_strata": 625,
+        "equalized_count_per_group": 9146,
+        "raw_transition_count": 29841,
+        "raw_neighbor_count": 11637,
+        "transition_coverage": 0.3064910693341376,
+        "neighbor_coverage": 0.7859413938300249,
+        "results": {
+          "selected_minus_one_pp": {
+            "estimate": 1.8591410576349254,
+            "jackknife_se": 0.5532935956329935,
+            "ci95_normal": [
+              0.7746856101942581,
+              2.943596505075593
+            ]
+          },
+          "selected_minus_neighbor_pp": {
+            "estimate": 0.4819249427028181,
+            "jackknife_se": 0.5380647304251996,
+            "ci95_normal": [
+              -0.5726819289305731,
+              1.5365318143362092
+            ]
+          },
+          "teacher_confidence_difference": {
+            "estimate": 0.03370029793601412,
+            "jackknife_se": 0.0028816747449472257,
+            "ci95_normal": [
+              0.028052215435917554,
+              0.03934838043611068
+            ]
+          }
+        }
+      },
+      "token_conf1_min5": {
+        "threshold_each_group": 5,
+        "eligible_strata": 261,
+        "equalized_count_per_group": 8432,
+        "raw_transition_count": 29841,
+        "raw_neighbor_count": 11637,
+        "transition_coverage": 0.28256425722998557,
+        "neighbor_coverage": 0.7245853742373464,
+        "results": {
+          "selected_minus_one_pp": {
+            "estimate": 0.9199216451263582,
+            "jackknife_se": 0.6024946820974008,
+            "ci95_normal": [
+              -0.26096793178454736,
+              2.100811222037264
+            ]
+          },
+          "selected_minus_neighbor_pp": {
+            "estimate": -0.5477418431535845,
+            "jackknife_se": 0.5894817971327379,
+            "ci95_normal": [
+              -1.7031261655337506,
+              0.6076424792265815
+            ]
+          },
+          "teacher_confidence_difference": {
+            "estimate": 0.026682811885057365,
+            "jackknife_se": 0.0031960082508938827,
+            "ci95_normal": [
+              0.020418635713305357,
+              0.03294698805680937
+            ]
+          }
+        }
+      },
+      "token_conf1_same_seq_min1": {
+        "threshold_each_group": 1,
+        "eligible_strata": 1224,
+        "equalized_count_per_group": 1227,
+        "raw_transition_count": 29841,
+        "raw_neighbor_count": 11637,
+        "transition_coverage": 0.04111792500251332,
+        "neighbor_coverage": 0.1054395462748131,
+        "results": {
+          "selected_minus_one_pp": {
+            "estimate": -3.4161912523770708,
+            "jackknife_se": 1.5883340648037365,
+            "ci95_normal": [
+              -6.5293260193923945,
+              -0.30305648536174745
+            ]
+          },
+          "selected_minus_neighbor_pp": {
+            "estimate": -3.8780222765552836,
+            "jackknife_se": 1.5155585897935318,
+            "ci95_normal": [
+              -6.848517112550606,
+              -0.9075274405599614
+            ]
+          },
+          "teacher_confidence_difference": {
+            "estimate": 0.004581507512957012,
+            "jackknife_se": 0.007612044313986253,
+            "ci95_normal": [
+              -0.010338099342456043,
+              0.019501114368370067
+            ]
+          }
+        }
+      },
+      "frequency_conf5_same_seq": {
+        "threshold_each_group": 1,
+        "eligible_strata": 4929,
+        "equalized_count_per_group": 9599,
+        "raw_transition_count": 29841,
+        "raw_neighbor_count": 11637,
+        "transition_coverage": 0.3216715257531584,
+        "neighbor_coverage": 0.8248689524791613,
+        "results": {
+          "selected_minus_one_pp": {
+            "estimate": 13.728999409799481,
+            "jackknife_se": 0.5766888280039683,
+            "ci95_normal": [
+              12.598689306911703,
+              14.85930951268726
+            ]
+          },
+          "selected_minus_neighbor_pp": {
+            "estimate": 13.278225981632591,
+            "jackknife_se": 0.577737350958748,
+            "ci95_normal": [
+              12.145860773753444,
+              14.410591189511738
+            ]
+          },
+          "teacher_confidence_difference": {
+            "estimate": 0.0011698735149237639,
+            "jackknife_se": 0.0007819592893651077,
+            "ci95_normal": [
+              -0.0003627666922318472,
+              0.0027025137220793747
+            ]
+          }
+        }
+      },
+      "token_conf5_min1": {
+        "threshold_each_group": 1,
+        "eligible_strata": 1524,
+        "equalized_count_per_group": 8700,
+        "raw_transition_count": 29841,
+        "raw_neighbor_count": 11637,
+        "transition_coverage": 0.2915451895043732,
+        "neighbor_coverage": 0.7476153647847383,
+        "results": {
+          "selected_minus_one_pp": {
+            "estimate": 0.6288361896123881,
+            "jackknife_se": 0.5901198345345344,
+            "ci95_normal": [
+              -0.5277986860752993,
+              1.7854710653000754
+            ]
+          },
+          "selected_minus_neighbor_pp": {
+            "estimate": -0.3046960256610318,
+            "jackknife_se": 0.5765900105648165,
+            "ci95_normal": [
+              -1.4348124463680723,
+              0.8254203950460086
+            ]
+          },
+          "teacher_confidence_difference": {
+            "estimate": 0.0021713883631425315,
+            "jackknife_se": 0.000926013408191659,
+            "ci95_normal": [
+              0.00035640208308687985,
+              0.003986374643198183
+            ]
+          }
+        }
+      },
+      "token_conf5_min5": {
+        "threshold_each_group": 5,
+        "eligible_strata": 466,
+        "equalized_count_per_group": 6853,
+        "raw_transition_count": 29841,
+        "raw_neighbor_count": 11637,
+        "transition_coverage": 0.22965048088200798,
+        "neighbor_coverage": 0.5888974821689439,
+        "results": {
+          "selected_minus_one_pp": {
+            "estimate": -2.1141558530292177,
+            "jackknife_se": 0.7400757064388788,
+            "ci95_normal": [
+              -3.56470423764942,
+              -0.6636074684090154
+            ]
+          },
+          "selected_minus_neighbor_pp": {
+            "estimate": -2.3318409702999454,
+            "jackknife_se": 0.7170997772653863,
+            "ci95_normal": [
+              -3.737356533740103,
+              -0.9263254068597881
+            ]
+          },
+          "teacher_confidence_difference": {
+            "estimate": 0.00013991255040724938,
+            "jackknife_se": 0.0010618729023960608,
+            "ci95_normal": [
+              -0.0019413583382890296,
+              0.0022211834391035285
+            ]
+          }
+        }
+      },
+      "token_conf5_same_seq_min1": {
+        "threshold_each_group": 1,
+        "eligible_strata": 393,
+        "equalized_count_per_group": 393,
+        "raw_transition_count": 29841,
+        "raw_neighbor_count": 11637,
+        "transition_coverage": 0.013169799939680305,
+        "neighbor_coverage": 0.03377159061613818,
+        "results": {
+          "selected_minus_one_pp": {
+            "estimate": -3.053435114503817,
+            "jackknife_se": 2.374736051174829,
+            "ci95_normal": [
+              -7.707917774806482,
+              1.6010475457988478
+            ]
+          },
+          "selected_minus_neighbor_pp": {
+            "estimate": -2.162849872773537,
+            "jackknife_se": 2.389179272941959,
+            "ci95_normal": [
+              -6.845641247739778,
+              2.519941502192703
+            ]
+          },
+          "teacher_confidence_difference": {
+            "estimate": 0.0030696495887179618,
+            "jackknife_se": 0.002683285296458273,
+            "ci95_normal": [
+              -0.0021895895923402533,
+              0.008328888769776176
+            ]
+          }
+        }
+      },
+      "token_conf10_min1": {
+        "threshold_each_group": 1,
+        "eligible_strata": 2123,
+        "equalized_count_per_group": 8404,
+        "raw_transition_count": 29841,
+        "raw_neighbor_count": 11637,
+        "transition_coverage": 0.28162595087296,
+        "neighbor_coverage": 0.7221792558219472,
+        "results": {
+          "selected_minus_one_pp": {
+            "estimate": 0.2296438578106777,
+            "jackknife_se": 0.615890593600007,
+            "ci95_normal": [
+              -0.9775017056453361,
+              1.4367894212666914
+            ]
+          },
+          "selected_minus_neighbor_pp": {
+            "estimate": -0.5650510985904068,
+            "jackknife_se": 0.5990685289622735,
+            "ci95_normal": [
+              -1.7392254153564628,
+              0.6091232181756491
+            ]
+          },
+          "teacher_confidence_difference": {
+            "estimate": 0.0006148304585764991,
+            "jackknife_se": 0.0005055059558087948,
+            "ci95_normal": [
+              -0.0003759612148087387,
+              0.0016056221319617368
+            ]
+          }
+        }
+      },
+      "token_conf10_min5": {
+        "threshold_each_group": 5,
+        "eligible_strata": 483,
+        "equalized_count_per_group": 5525,
+        "raw_transition_count": 29841,
+        "raw_neighbor_count": 11637,
+        "transition_coverage": 0.18514795080593813,
+        "neighbor_coverage": 0.4747787230385838,
+        "results": {
+          "selected_minus_one_pp": {
+            "estimate": -4.2025880221667675,
+            "jackknife_se": 0.8307259087164106,
+            "ci95_normal": [
+              -5.830810803250932,
+              -2.574365241082603
+            ]
+          },
+          "selected_minus_neighbor_pp": {
+            "estimate": -3.5074998380033433,
+            "jackknife_se": 0.8291995866175628,
+            "ci95_normal": [
+              -5.132731027773766,
+              -1.8822686482329203
+            ]
+          },
+          "teacher_confidence_difference": {
+            "estimate": -0.00016293814097291496,
+            "jackknife_se": 0.0005335329905886694,
+            "ci95_normal": [
+              -0.001208662802526707,
+              0.0008827865205808771
+            ]
+          }
+        }
+      },
+      "token_conf10_same_seq_min1": {
+        "threshold_each_group": 1,
+        "eligible_strata": 224,
+        "equalized_count_per_group": 224,
+        "raw_transition_count": 29841,
+        "raw_neighbor_count": 11637,
+        "transition_coverage": 0.00750645085620455,
+        "neighbor_coverage": 0.019248947323193263,
+        "results": {
+          "selected_minus_one_pp": {
+            "estimate": -3.125,
+            "jackknife_se": 2.5650823505814073,
+            "ci95_normal": [
+              -8.152561407139558,
+              1.902561407139558
+            ]
+          },
+          "selected_minus_neighbor_pp": {
+            "estimate": -2.6785714285714284,
+            "jackknife_se": 3.109036583958206,
+            "ci95_normal": [
+              -8.772283133129513,
+              3.4151402759866554
+            ]
+          },
+          "teacher_confidence_difference": {
+            "estimate": 0.00011184547717372593,
+            "jackknife_se": 0.0018496171163027053,
+            "ci95_normal": [
+              -0.003513404070779576,
+              0.0037370950251270282
+            ]
+          }
+        }
+      }
+    }
+  },
+  "OWT": {
+    "shape": [
+      256,
+      1024
+    ],
+    "target_depth": 5,
+    "sequence_seed": 20261117,
+    "strata": {
+      "token_conf1_min1": {
+        "threshold_each_group": 1,
+        "eligible_strata": 808,
+        "equalized_count_per_group": 20063,
+        "raw_transition_count": 71462,
+        "raw_neighbor_count": 26767,
+        "transition_coverage": 0.2807506087151213,
+        "neighbor_coverage": 0.7495423469197146,
+        "results": {
+          "selected_minus_one_pp": {
+            "estimate": 3.577563846836236,
+            "jackknife_se": 0.33393184603652853,
+            "ci95_normal": [
+              2.92305742860464,
+              4.232070265067832
+            ]
+          },
+          "selected_minus_neighbor_pp": {
+            "estimate": 4.4594156909858444,
+            "jackknife_se": 0.3504634721185235,
+            "ci95_normal": [
+              3.772507285633538,
+              5.146324096338151
+            ]
+          },
+          "teacher_confidence_difference": {
+            "estimate": 0.03895229165823186,
+            "jackknife_se": 0.002394933418134079,
+            "ci95_normal": [
+              0.03425822215868907,
+              0.04364636115777465
+            ]
+          }
+        }
+      },
+      "token_conf1_min5": {
+        "threshold_each_group": 5,
+        "eligible_strata": 491,
+        "equalized_count_per_group": 19301,
+        "raw_transition_count": 71462,
+        "raw_neighbor_count": 26767,
+        "transition_coverage": 0.2700875990036663,
+        "neighbor_coverage": 0.7210744573542048,
+        "results": {
+          "selected_minus_one_pp": {
+            "estimate": 3.178567272156346,
+            "jackknife_se": 0.34622569786955126,
+            "ci95_normal": [
+              2.4999649043320256,
+              3.8571696399806665
+            ]
+          },
+          "selected_minus_neighbor_pp": {
+            "estimate": 4.049495899365432,
+            "jackknife_se": 0.3669129261729206,
+            "ci95_normal": [
+              3.3303465640665078,
+              4.768645234664357
+            ]
+          },
+          "teacher_confidence_difference": {
+            "estimate": 0.03345478295889926,
+            "jackknife_se": 0.0027049364701195798,
+            "ci95_normal": [
+              0.028153107477464884,
+              0.03875645844033364
+            ]
+          }
+        }
+      },
+      "token_conf1_same_seq_min1": {
+        "threshold_each_group": 1,
+        "eligible_strata": 8317,
+        "equalized_count_per_group": 10689,
+        "raw_transition_count": 71462,
+        "raw_neighbor_count": 26767,
+        "transition_coverage": 0.14957599843273348,
+        "neighbor_coverage": 0.3993350020547689,
+        "results": {
+          "selected_minus_one_pp": {
+            "estimate": 1.8844580306129564,
+            "jackknife_se": 0.4129381579957116,
+            "ci95_normal": [
+              1.0750992409413618,
+              2.693816820284551
+            ]
+          },
+          "selected_minus_neighbor_pp": {
+            "estimate": 2.888058940357069,
+            "jackknife_se": 0.4254951896927438,
+            "ci95_normal": [
+              2.0540883685592912,
+              3.722029512154847
+            ]
+          },
+          "teacher_confidence_difference": {
+            "estimate": 0.02236014091242397,
+            "jackknife_se": 0.003215400003348648,
+            "ci95_normal": [
+              0.01605795690586062,
+              0.02866232491898732
+            ]
+          }
+        }
+      },
+      "frequency_conf5_same_seq": {
+        "threshold_each_group": 1,
+        "eligible_strata": 1557,
+        "equalized_count_per_group": 26068,
+        "raw_transition_count": 71462,
+        "raw_neighbor_count": 26767,
+        "transition_coverage": 0.3647812823598556,
+        "neighbor_coverage": 0.9738857548473867,
+        "results": {
+          "selected_minus_one_pp": {
+            "estimate": 17.939272271437353,
+            "jackknife_se": 0.3043980853985756,
+            "ci95_normal": [
+              17.342652024056147,
+              18.53589251881856
+            ]
+          },
+          "selected_minus_neighbor_pp": {
+            "estimate": 17.86083981766177,
+            "jackknife_se": 0.3013676362511248,
+            "ci95_normal": [
+              17.270159250609566,
+              18.451520384713973
+            ]
+          },
+          "teacher_confidence_difference": {
+            "estimate": -0.0005620903145746764,
+            "jackknife_se": 0.0005130418405583248,
+            "ci95_normal": [
+              -0.0015676523220689931,
+              0.00044347169291964015
+            ]
+          }
+        }
+      },
+      "token_conf5_min1": {
+        "threshold_each_group": 1,
+        "eligible_strata": 2337,
+        "equalized_count_per_group": 19527,
+        "raw_transition_count": 71462,
+        "raw_neighbor_count": 26767,
+        "transition_coverage": 0.27325011894433404,
+        "neighbor_coverage": 0.7295176896925318,
+        "results": {
+          "selected_minus_one_pp": {
+            "estimate": 2.76934533835384,
+            "jackknife_se": 0.3443114120916698,
+            "ci95_normal": [
+              2.094494970654167,
+              3.444195706053513
+            ]
+          },
+          "selected_minus_neighbor_pp": {
+            "estimate": 3.9020598704025606,
+            "jackknife_se": 0.3578033503805541,
+            "ci95_normal": [
+              3.2007653036566746,
+              4.603354437148447
+            ]
+          },
+          "teacher_confidence_difference": {
+            "estimate": 0.0031801439456290883,
+            "jackknife_se": 0.0006852572417761236,
+            "ci95_normal": [
+              0.0018370397517478861,
+              0.004523248139510291
+            ]
+          }
+        }
+      },
+      "token_conf5_min5": {
+        "threshold_each_group": 5,
+        "eligible_strata": 778,
+        "equalized_count_per_group": 16567,
+        "raw_transition_count": 71462,
+        "raw_neighbor_count": 26767,
+        "transition_coverage": 0.23182950379222525,
+        "neighbor_coverage": 0.6189337617215228,
+        "results": {
+          "selected_minus_one_pp": {
+            "estimate": 1.8986913242481684,
+            "jackknife_se": 0.4293013397216117,
+            "ci95_normal": [
+              1.0572606983938095,
+              2.7401219501025276
+            ]
+          },
+          "selected_minus_neighbor_pp": {
+            "estimate": 3.1475247913272213,
+            "jackknife_se": 0.4399985492916763,
+            "ci95_normal": [
+              2.285127634715536,
+              4.009921947938907
+            ]
+          },
+          "teacher_confidence_difference": {
+            "estimate": 0.0009361817354639704,
+            "jackknife_se": 0.000802475194208816,
+            "ci95_normal": [
+              -0.0006366696451853089,
+              0.00250903311611325
+            ]
+          }
+        }
+      },
+      "token_conf5_same_seq_min1": {
+        "threshold_each_group": 1,
+        "eligible_strata": 4537,
+        "equalized_count_per_group": 5031,
+        "raw_transition_count": 71462,
+        "raw_neighbor_count": 26767,
+        "transition_coverage": 0.07040105230752008,
+        "neighbor_coverage": 0.1879553181155901,
+        "results": {
+          "selected_minus_one_pp": {
+            "estimate": 1.227658359441305,
+            "jackknife_se": 0.5671017418014407,
+            "ci95_normal": [
+              0.11613894551048132,
+              2.339177773372129
+            ]
+          },
+          "selected_minus_neighbor_pp": {
+            "estimate": 1.9693140623373184,
+            "jackknife_se": 0.5942711711888242,
+            "ci95_normal": [
+              0.804542566807223,
+              3.134085557867414
+            ]
+          },
+          "teacher_confidence_difference": {
+            "estimate": 0.0019670483891199584,
+            "jackknife_se": 0.001126616468715096,
+            "ci95_normal": [
+              -0.0002411198895616298,
+              0.0041752166678015465
+            ]
+          }
+        }
+      },
+      "token_conf10_min1": {
+        "threshold_each_group": 1,
+        "eligible_strata": 3537,
+        "equalized_count_per_group": 19153,
+        "raw_transition_count": 71462,
+        "raw_neighbor_count": 26767,
+        "transition_coverage": 0.26801656824606085,
+        "neighbor_coverage": 0.7155452609556544,
+        "results": {
+          "selected_minus_one_pp": {
+            "estimate": 2.700124334616513,
+            "jackknife_se": 0.36582374318900085,
+            "ci95_normal": [
+              1.9831097979660712,
+              3.4171388712669546
+            ]
+          },
+          "selected_minus_neighbor_pp": {
+            "estimate": 3.8531997138297966,
+            "jackknife_se": 0.3649901823687883,
+            "ci95_normal": [
+              3.1378189563869716,
+              4.568580471272622
+            ]
+          },
+          "teacher_confidence_difference": {
+            "estimate": 0.00048228606475620014,
+            "jackknife_se": 0.00038257399249795566,
+            "ci95_normal": [
+              -0.000267558960539793,
+              0.0012321310900521932
+            ]
+          }
+        }
+      },
+      "token_conf10_min5": {
+        "threshold_each_group": 5,
+        "eligible_strata": 919,
+        "equalized_count_per_group": 14636,
+        "raw_transition_count": 71462,
+        "raw_neighbor_count": 26767,
+        "transition_coverage": 0.2048081497859002,
+        "neighbor_coverage": 0.5467926924944895,
+        "results": {
+          "selected_minus_one_pp": {
+            "estimate": 1.3898982678586012,
+            "jackknife_se": 0.42952108599357525,
+            "ci95_normal": [
+              0.5480369393111937,
+              2.2317595964060084
+            ]
+          },
+          "selected_minus_neighbor_pp": {
+            "estimate": 2.539340809342526,
+            "jackknife_se": 0.4382399157339816,
+            "ci95_normal": [
+              1.6803905745039223,
+              3.39829104418113
+            ]
+          },
+          "teacher_confidence_difference": {
+            "estimate": 2.142044511693962e-05,
+            "jackknife_se": 0.0004827213709487292,
+            "ci95_normal": [
+              -0.0009247134419425695,
+              0.0009675543321764487
+            ]
+          }
+        }
+      },
+      "token_conf10_same_seq_min1": {
+        "threshold_each_group": 1,
+        "eligible_strata": 2962,
+        "equalized_count_per_group": 3176,
+        "raw_transition_count": 71462,
+        "raw_neighbor_count": 26767,
+        "transition_coverage": 0.044443200582127564,
+        "neighbor_coverage": 0.11865356595808271,
+        "results": {
+          "selected_minus_one_pp": {
+            "estimate": 1.3811922753988244,
+            "jackknife_se": 0.7551443317809448,
+            "ci95_normal": [
+              -0.09889061489182738,
+              2.8612751656894764
+            ]
+          },
+          "selected_minus_neighbor_pp": {
+            "estimate": 2.345193115029387,
+            "jackknife_se": 0.6987807444138405,
+            "ci95_normal": [
+              0.9755828559782596,
+              3.7148033740805144
+            ]
+          },
+          "teacher_confidence_difference": {
+            "estimate": 0.0009130507176025902,
+            "jackknife_se": 0.0007078204030398237,
+            "ci95_normal": [
+              -0.0004742772723554642,
+              0.0023003787075606447
+            ]
+          }
+        }
+      }
+    }
+  },
+  "input_sha256": {
+    "native_attention_no_exception_seed1/shared_mlp5/eval_step10000.npz": "f1cfc8c9171f19dca30f1c2453c5de868dde66d6d4e1b35c6b9887dd05268617",
+    "native_attention_seed1/mlp_anchor6/eval_step10000.npz": "3b0a364df75d9edab426a5bf193e442d3bf92fdb79f77128cbe12c2bf6a10344",
+    "native_attention_neighbor_seed1/mlp_anchor7/eval_step10000.npz": "1c2ac73875ddc48fbc720ec5ea0354740815a6041c73cbad8f76e4135828cc87",
+    "no_exception_seed1_10000_n1024_shared_mlp5.npz": "2c25779544662b162e91708c9b15ed6e6079d6ab3e49288add1f73c8b31c6994",
+    "native_attention_seed1_10000_n1024_mlp_anchor6.npz": "5792b8c024dcc8a4f63ef8a016cbb433ad78fdaa890acce85f8147d7a34b2e87",
+    "native_attention_neighbor_seed1_10000_n1024_mlp_anchor7.npz": "e91ebb04313d60d5e140136e973bca8b3f497a97c4ba1ace8bef11276a9f982e",
+    "native_attention_no_exception_seed1/shared_mlp5/eval_step10000.json": "41bf0ec3f2faa390077fba28d763ccc5db5d01ae2c8b6865b30c087ea6a01e86",
+    "native_attention_seed1/mlp_anchor6/eval_step10000.json": "084540e066400b53cf7697875cdabb1167b6651e0abeb4f0f3bdf2f2d1912097",
+    "native_attention_neighbor_seed1/mlp_anchor7/eval_step10000.json": "e7dc65c6c64cb8dc264f921cc56bd244bd8d38c30d931ec4787e8d0d362f381b",
+    "no_exception_seed1_10000_n1024.json": "b3743b8e22e2053317b10cae6d167715288d0f06aeccfaeaee642a6d7ca0b68d",
+    "native_attention_seed1_10000_n1024.json": "175e1860dee67afa2b87443964fd3dfb46a6a151aad0fbbcfe7d24b8791b011a",
+    "native_attention_neighbor_seed1_10000_n1024.json": "9f90460dca5771858bb6359ad4b06453737e1324c4945d26c31808c3c17f67c8",
+    "commit_lm1b_seed20261117.npz": "abc8230b700857fa16108f7ed56d8585f2da15a4ff39b908b94e631cac62459c",
+    "commit_lm1b_seed20261117.json": "d728f185e1d5886d11cb7ad59de59f0513e759ac2b84061adc08ef69a3d2ca14",
+    "native_attention_neighbor_retention_10000.json": "53bc3e0220dca67d4b0f0b976bd3e6452fc04b17f8497c46907a88a2f076e853",
+    "depth_as_time/results/mechanism_audit/share_pilot_seed0/all/initial.npz": "b866b8e3a1df6066019cf0dc3d8fdee6bb394de08fe0c0bc1788b9c9a9bbad7f",
+    "owt_no_exception_matched_10000_shared_mlp3.npz": "9261da155f5f15a9d1d277f3901c18e40772aecc4b8ccc92f51b8243010cf5fb",
+    "owt_no_exception_matched_10000_mlp_anchor4.npz": "2676a580fd57d89466999521a71da1112497cfaee9bdc2f4be055c2d8d478447",
+    "owt_no_exception_matched_10000_mlp_anchor5.npz": "bc8ed1755150e1b2d5c9a2f901f5d6ae617a1c9c36135c3d720ca66ee5ad9ad1",
+    "owt_no_exception_matched_10000.json": "518f5bb5d677cb12460541a46358646c53ca55ecbb5eccd723b259ea89d54b71",
+    "owt_one_mlp_preservation_seed20261229/summary.json": "194a0a43171dc94731bd076067ae663fc90b30c389118e7bf6daaca077202dd7",
+    "owt_preservation_generation_seed20261229/manifest.json": "fe648bec27f6f316e1042e726b6754766df7933151d8c03d2bfe3fd66f3cb002",
+    "owt_preservation_generation_seed20261229/original_a.npz": "91f8428c6fec031780bddc532922ea429e716dfc0d89ca404d32d6ddad5e49aa",
+    "owt_one_mlp_preservation_seed20261229/one_mlp_a_tokens.npz": "74b7054dd43a220b46dc796fc336d7b38fe1aa96d9e0eeb861a5d6263029b46a",
+    "owt_allocation_preservation_seed20261229/native_attention_a_tokens.npz": "ee8ffabee4c646d831de8b7dab5a978ea61f9bb6b18053ddbde1adca485084f3",
+    "owt_neighbor_preservation_seed20261229/native_neighbor_a_tokens.npz": "ab494975c47329d02a0dae86750c361f44a674a405de36315240468668dea220",
+    "commit_owt_seed20261117.npz": "1da44924b5e093956611e2af34be0733bbdcbed377029daf69e1d1c18f729c88",
+    "commit_owt_seed20261117.json": "59077b29b5200ef8f051e144c89662b1d134612554f649facaaf7221c56b81c9",
+    "native_attention_owt_neighbor_retention_10000.json": "4fe3505f7f7604caa1fe35e5b5cfcc561d0592dff2fc52fa083c182ce45d6768",
+    "/ddn/scratch/nyu/awg4562/flm/depth_as_time/results/continuation_20261103/owt_pilot_seed0/anchor3/initial.npz": "99d690bc2c8434108e7b9a0fc05ea1958283d33b49532db42de80a784daee25f"
+  },
+  "source_sha256": {
+    "analyze.py": "b660c39af066c05be961de1bb28e222eb24175343df464cfdd3e57f9bd03bc69",
+    "commit.py": "d04bef09879ff57d8c9b091867d9223e44b5fb84291f35f22d8676919b129694"
+  }
+}

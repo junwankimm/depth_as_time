@@ -1,0 +1,8155 @@
+{
+  "tag": "matched_joint_s0",
+  "checkpoint_dir": "depth_as_time/results/mechanism_audit/continuation_20261103/toy_component_smoke_fixture",
+  "training_result": {
+    "tag": "matched_joint_s0",
+    "config": "dep_c8",
+    "coupling": "joint",
+    "codebook": [
+      [
+        2,
+        13,
+        10,
+        14,
+        8,
+        9,
+        15,
+        11
+      ],
+      [
+        6,
+        13,
+        8,
+        0,
+        12,
+        11,
+        13,
+        2
+      ],
+      [
+        10,
+        8,
+        8,
+        14,
+        4,
+        13,
+        10,
+        0
+      ],
+      [
+        13,
+        10,
+        8,
+        4,
+        4,
+        0,
+        1,
+        0
+      ]
+    ],
+    "args": {
+      "seed": 0,
+      "data_seed": 0,
+      "n_blocks": 8,
+      "hidden": 128,
+      "flm_steps": 100,
+      "fmlm_steps": 100,
+      "batch_size": 1024,
+      "lr": 0.0003,
+      "ema": 0.999,
+      "ode_steps": 200,
+      "n_probe": 64,
+      "out": "depth_as_time/results/mechanism_audit/continuation_20261103/toy_matched_smoke",
+      "length": 8
+    },
+    "initializations": [
+      {
+        "sha256": "5b44fea57acf07e9872dcbd4d257d3d04501e3f14484ba278952e8f01e538e9f",
+        "parameter_count": 2459280
+      },
+      {
+        "sha256": "150c05c103b44dc14c25bd027519a8b9aa36d2d7da0dbd647e40fb8cb1b2ac24",
+        "parameter_count": 2508688
+      }
+    ],
+    "flm_seconds": 3.310737395659089,
+    "fmlm_seconds": 4.73594786087051,
+    "endpoint_agree_exact": 0.0,
+    "endpoint_token_agree_exact": 0.140625,
+    "final_valid": 0.0,
+    "agree_by_layer": [
+      0.9921875,
+      0.990234375,
+      0.99609375,
+      0.99609375,
+      0.99609375,
+      0.99609375,
+      0.998046875,
+      0.998046875,
+      1.0
+    ],
+    "marginals": [
+      [
+        0.0,
+        0.0,
+        0.25,
+        0.0,
+        0.0,
+        0.0,
+        0.25,
+        0.0,
+        0.0,
+        0.0,
+        0.25,
+        0.0,
+        0.0,
+        0.25,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.25,
+        0.0,
+        0.25,
+        0.0,
+        0.0,
+        0.5,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.75,
+        0.0,
+        0.25,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.25,
+        0.0,
+        0.0,
+        0.0,
+        0.25,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.5,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.5,
+        0.0,
+        0.0,
+        0.0,
+        0.25,
+        0.0,
+        0.0,
+        0.0,
+        0.25,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.25,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.25,
+        0.0,
+        0.25,
+        0.0,
+        0.25,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.25,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.25,
+        0.0,
+        0.0,
+        0.25,
+        0.0,
+        0.25
+      ],
+      [
+        0.5,
+        0.0,
+        0.25,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.25,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "posterior_sanity_passed": true
+  },
+  "readout": "probability",
+  "coupling": "joint",
+  "sigma": 0.0,
+  "normalization_variance": 0.640625,
+  "normalization_definition": "mean_position[1 - sum_vocab(marginal_probability**2) + V*sigma**2]",
+  "calibration_mse_to_own_final": [
+    4.718901150594287e-11,
+    3.7829851040345306e-11,
+    2.8658589052012966e-11,
+    2.1631889030715173e-11,
+    1.5600080001500442e-11,
+    1.0897058154198487e-11,
+    7.285957237264216e-12,
+    3.900697177185671e-12,
+    0.0
+  ],
+  "calibration_agreement_to_own_final": [
+    0.99609375,
+    0.99609375,
+    0.99609375,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "transition_slots": {
+    "mse_progress": 0,
+    "argmax": 2
+  },
+  "transition_selection_before_interventions": true,
+  "fit_per_sequence": {
+    "normalized_mse_to_exact": [
+      1.4633530378341675,
+      1.4633936882019043,
+      1.4633220434188843,
+      1.4633278846740723,
+      1.4634073972702026,
+      1.4633064270019531,
+      1.4632842540740967,
+      1.463670015335083
+    ],
+    "token_agreement_exact": [
+      0.125,
+      0.0,
+      0.125,
+      0.0,
+      0.0,
+      0.125,
+      0.25,
+      0.125
+    ],
+    "sequence_agreement_exact": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "fit_summary": {
+    "normalized_mse_to_exact": 1.4633830934762955,
+    "token_agreement_exact": 0.09375,
+    "sequence_agreement_exact": 0.0
+  },
+  "exact_flow_grid": "400 uniform physical-time Euler steps by default; sigma0 snaps only at final interval",
+  "all_slots": [
+    {
+      "recipient": 0,
+      "attention_raw_mse": 2.2583974925891818e-12,
+      "attention_raw_agreement": 0.9888392857142857,
+      "attention_norm_matched_mse": 2.2777811949379437e-12,
+      "attention_norm_matched_agreement": 0.9888392857142857,
+      "mlp_raw_mse": 3.88961331250257e-12,
+      "mlp_raw_agreement": 0.984375,
+      "mlp_norm_matched_mse": 3.994176950988804e-12,
+      "mlp_norm_matched_agreement": 0.984375
+    },
+    {
+      "recipient": 1,
+      "attention_raw_mse": 2.4709341904347522e-12,
+      "attention_raw_agreement": 0.9866071428571429,
+      "attention_norm_matched_mse": 2.5012503379375917e-12,
+      "attention_norm_matched_agreement": 0.9866071428571429,
+      "mlp_raw_mse": 4.383047387956323e-12,
+      "mlp_raw_agreement": 0.984375,
+      "mlp_norm_matched_mse": 4.509789208584903e-12,
+      "mlp_norm_matched_agreement": 0.984375
+    },
+    {
+      "recipient": 2,
+      "attention_raw_mse": 2.333668393464408e-12,
+      "attention_raw_agreement": 0.984375,
+      "attention_norm_matched_mse": 2.3522065594521284e-12,
+      "attention_norm_matched_agreement": 0.984375,
+      "mlp_raw_mse": 4.126903749600583e-12,
+      "mlp_raw_agreement": 0.984375,
+      "mlp_norm_matched_mse": 4.1617396610378216e-12,
+      "mlp_norm_matched_agreement": 0.984375
+    },
+    {
+      "recipient": 3,
+      "attention_raw_mse": 2.5290966617590767e-12,
+      "attention_raw_agreement": 0.984375,
+      "attention_norm_matched_mse": 2.559924545427047e-12,
+      "attention_norm_matched_agreement": 0.984375,
+      "mlp_raw_mse": 4.395697107707664e-12,
+      "mlp_raw_agreement": 0.9888392857142857,
+      "mlp_norm_matched_mse": 4.423494887828932e-12,
+      "mlp_norm_matched_agreement": 0.9888392857142857
+    },
+    {
+      "recipient": 4,
+      "attention_raw_mse": 2.366714064950231e-12,
+      "attention_raw_agreement": 0.9866071428571429,
+      "attention_norm_matched_mse": 2.3413583432543254e-12,
+      "attention_norm_matched_agreement": 0.9866071428571429,
+      "mlp_raw_mse": 4.665987030731008e-12,
+      "mlp_raw_agreement": 0.984375,
+      "mlp_norm_matched_mse": 4.643348811926499e-12,
+      "mlp_norm_matched_agreement": 0.9866071428571429
+    },
+    {
+      "recipient": 5,
+      "attention_raw_mse": 2.305937254507298e-12,
+      "attention_raw_agreement": 0.9910714285714286,
+      "attention_norm_matched_mse": 2.244458676783546e-12,
+      "attention_norm_matched_agreement": 0.9888392857142857,
+      "mlp_raw_mse": 4.301776568888765e-12,
+      "mlp_raw_agreement": 0.984375,
+      "mlp_norm_matched_mse": 4.331868267181147e-12,
+      "mlp_norm_matched_agreement": 0.984375
+    },
+    {
+      "recipient": 6,
+      "attention_raw_mse": 2.7550532593098725e-12,
+      "attention_raw_agreement": 0.9866071428571429,
+      "attention_norm_matched_mse": 2.7142667691074703e-12,
+      "attention_norm_matched_agreement": 0.9888392857142857,
+      "mlp_raw_mse": 4.357315926801185e-12,
+      "mlp_raw_agreement": 0.984375,
+      "mlp_norm_matched_mse": 4.211345554122763e-12,
+      "mlp_norm_matched_agreement": 0.984375
+    },
+    {
+      "recipient": 7,
+      "attention_raw_mse": 2.469011853033109e-12,
+      "attention_raw_agreement": 0.984375,
+      "attention_norm_matched_mse": 2.49117630549741e-12,
+      "attention_norm_matched_agreement": 0.984375,
+      "mlp_raw_mse": 4.7257978818967794e-12,
+      "mlp_raw_agreement": 0.9866071428571429,
+      "mlp_norm_matched_mse": 4.669159609575608e-12,
+      "mlp_norm_matched_agreement": 0.9866071428571429
+    }
+  ],
+  "interventions": [
+    {
+      "recipient": 0,
+      "donor": 0,
+      "component": "attention",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "token_agreement": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.0,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 0,
+      "donor": 0,
+      "component": "attention",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "token_agreement": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.0,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 0,
+      "donor": 0,
+      "component": "mlp",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "token_agreement": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.0,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 0,
+      "donor": 0,
+      "component": "mlp",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "token_agreement": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.0,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 0,
+      "donor": 1,
+      "component": "attention",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        4.206626800368207e-12,
+        1.2353884191670939e-12,
+        3.3502521503553373e-12,
+        3.1604040131444355e-12,
+        1.5478105993074753e-12,
+        8.537246430628809e-12,
+        1.6349008735358495e-12,
+        7.49007897805215e-13
+      ],
+      "token_agreement": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.0002644273918122053,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 0,
+      "donor": 1,
+      "component": "attention",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        4.3557457987675186e-12,
+        1.946323744533851e-12,
+        5.731883717663422e-12,
+        3.1285135072833814e-12,
+        1.0392309842538472e-12,
+        8.541238029347031e-12,
+        1.6505874358280215e-12,
+        2.704110589960007e-12
+      ],
+      "token_agreement": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 5.675246939063072e-09,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 0,
+      "donor": 1,
+      "component": "mlp",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        3.4024434745344445e-12,
+        3.873278434096683e-12,
+        6.7338760435797784e-12,
+        4.593100639410652e-12,
+        2.3854061087513756e-12,
+        9.830233849150716e-12,
+        5.804324468977606e-12,
+        3.751432758186679e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.0004402764607220888,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 0,
+      "donor": 1,
+      "component": "mlp",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        3.669194722361047e-12,
+        3.125478174881291e-12,
+        5.818841068705449e-12,
+        4.610187231968155e-12,
+        2.3286628701713052e-12,
+        9.906069887988256e-12,
+        5.857920919172255e-12,
+        2.9418418655974277e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 4.540197551250458e-09,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 0,
+      "donor": 2,
+      "component": "attention",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        2.434063801209918e-12,
+        8.737346783582733e-13,
+        2.133190542610852e-12,
+        3.121023621835417e-12,
+        1.7583251478089923e-12,
+        3.5947232603777968e-12,
+        1.5245635700059101e-12,
+        2.0090107962639214e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.0002094547962769866,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 0,
+      "donor": 2,
+      "component": "attention",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        2.2904386720590253e-12,
+        8.598649678566439e-13,
+        1.3763001155409071e-12,
+        1.7316040094861318e-12,
+        1.6465933434448021e-12,
+        3.730075710112191e-12,
+        1.5421701459253367e-12,
+        2.023254177044298e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 6.024492904543877e-09,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 0,
+      "donor": 2,
+      "component": "mlp",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        3.146033347029009e-12,
+        3.756092659124022e-12,
+        3.547425157443551e-12,
+        4.6563590656856224e-12,
+        2.6227204002332583e-12,
+        4.278596140577795e-12,
+        3.3169808046074056e-12,
+        2.4558809846864094e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.0002732725697569549,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 0,
+      "donor": 2,
+      "component": "mlp",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        2.5425163276832086e-12,
+        3.430857160868772e-12,
+        3.8670147813058e-12,
+        4.47260371100322e-12,
+        2.9047766796075347e-12,
+        1.1117212185551839e-11,
+        3.1481644548192467e-12,
+        3.36856540925079e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 6.373738870024681e-09,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 0,
+      "donor": 3,
+      "component": "attention",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        2.3724949956005492e-12,
+        9.413878097191963e-13,
+        2.0976985339732357e-12,
+        2.2882102029136986e-12,
+        9.563812415624984e-13,
+        2.4642536275432114e-12,
+        1.3812581720756834e-12,
+        1.6849772445370892e-12
+      ],
+      "token_agreement": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.0002500551054254174,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 0,
+      "donor": 3,
+      "component": "attention",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        2.9440839956901277e-12,
+        9.592137197381168e-13,
+        2.098131781161361e-12,
+        2.2936474768087134e-12,
+        9.553089656139102e-13,
+        2.2256695184769137e-12,
+        1.1953852621301997e-12,
+        1.6518466282311461e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 6.170012056827545e-09,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 0,
+      "donor": 3,
+      "component": "mlp",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        2.5694268761256023e-12,
+        1.586332627756537e-12,
+        4.845495098909636e-12,
+        4.720359519927442e-12,
+        2.505562163995778e-12,
+        4.41836541312246e-12,
+        5.8004222085183965e-12,
+        2.8152790428753738e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.00028726726304739714,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 0,
+      "donor": 3,
+      "component": "mlp",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        5.027422922410096e-12,
+        1.7080834359764485e-12,
+        4.2304614672472596e-12,
+        5.324117448995969e-12,
+        2.3656170338587357e-12,
+        1.1413639131041542e-11,
+        5.8782922106315194e-12,
+        3.0596228675627835e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 5.8498699218034744e-09,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 0,
+      "donor": 4,
+      "component": "attention",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        1.7103228555637173e-12,
+        7.067733442771285e-13,
+        1.791268956080616e-12,
+        2.405709745995077e-12,
+        3.8992385167045673e-13,
+        1.9120666421706956e-12,
+        1.2997759335844905e-12,
+        1.3512253382169659e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.0002597470593173057,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 0,
+      "donor": 4,
+      "component": "attention",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        2.108494802366412e-12,
+        7.120103660308852e-13,
+        1.8905580226324936e-12,
+        2.3504774515625826e-12,
+        3.783287973267019e-13,
+        2.097750141996646e-12,
+        2.8393546194771524e-12,
+        1.5399740944249674e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 6.344635039567947e-09,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 0,
+      "donor": 4,
+      "component": "mlp",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        3.367522840441728e-12,
+        3.3189141539213818e-12,
+        6.98102816873436e-12,
+        6.709575603447426e-12,
+        2.987431265907836e-12,
+        3.727500513112103e-12,
+        3.878983505928302e-12,
+        3.183380208743314e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.0002729784173425287,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 0,
+      "donor": 4,
+      "component": "mlp",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        3.474315453388943e-12,
+        2.5894787616248527e-12,
+        6.9498035798476465e-12,
+        6.205399041836479e-12,
+        3.3407935706025738e-12,
+        3.049552364103869e-12,
+        4.2171522350586965e-12,
+        3.664805438285956e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 5.908077582716942e-09,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 0,
+      "donor": 5,
+      "component": "attention",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        2.0041962880967823e-12,
+        1.3195297719065247e-12,
+        3.640047464836815e-12,
+        1.3409570762817902e-12,
+        1.314173704754229e-12,
+        4.110438118348769e-12,
+        1.905635371723946e-12,
+        1.8444377969384362e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.00023443560348823667,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 0,
+      "donor": 5,
+      "component": "attention",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        1.97720962866188e-12,
+        1.3975270593546973e-12,
+        3.652208310084282e-12,
+        1.163408128515564e-12,
+        6.581103934380494e-13,
+        4.14147839286616e-12,
+        1.6128020143349464e-12,
+        2.6308467123564716e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 6.548361852765083e-09,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 0,
+      "donor": 5,
+      "component": "mlp",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        2.478943699618652e-12,
+        2.926306766348752e-12,
+        6.6616898629356935e-12,
+        3.404921310179443e-12,
+        2.0903305128494587e-12,
+        5.574757235699002e-12,
+        2.309339568531965e-12,
+        2.947547154269481e-12
+      ],
+      "token_agreement": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.0003141536144539714,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 0,
+      "donor": 5,
+      "component": "mlp",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        2.4435061179300943e-12,
+        3.041767358824554e-12,
+        2.8917300411851476e-12,
+        3.3972145842969814e-12,
+        2.0652936826015544e-12,
+        5.571681137295226e-12,
+        2.7048632431081465e-12,
+        2.8872405768293197e-12
+      ],
+      "token_agreement": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 6.693881005048752e-09,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 0,
+      "donor": 6,
+      "component": "attention",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        5.4705775499874765e-12,
+        1.6568534738636842e-12,
+        2.161035456485494e-12,
+        2.7596325832129898e-12,
+        1.2110420088626284e-12,
+        3.1350746651503947e-12,
+        1.3984557869356484e-12,
+        2.0469370556192024e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.00024081600713543594,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 0,
+      "donor": 6,
+      "component": "attention",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        5.508674679605141e-12,
+        7.707898989212092e-13,
+        1.8648416144628754e-12,
+        2.10864659067056e-12,
+        1.4842841582554667e-12,
+        3.133019451512231e-12,
+        1.4637044831386503e-12,
+        1.8866425349067795e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 5.675246939063072e-09,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 0,
+      "donor": 6,
+      "component": "mlp",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        6.253645171150346e-12,
+        3.555976476818379e-12,
+        2.734506197865638e-12,
+        3.0727397622859476e-12,
+        2.822295131973962e-12,
+        5.0121447790763e-12,
+        2.4367606456937585e-12,
+        3.5920832280877946e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.0003572749556042254,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 0,
+      "donor": 6,
+      "component": "mlp",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        3.24442621206511e-12,
+        2.8637092697181288e-12,
+        3.4528989910354024e-12,
+        3.1075248711071035e-12,
+        2.4894285851478903e-12,
+        5.069708541860507e-12,
+        2.648033485194712e-12,
+        3.6045988242860982e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 5.73345459997654e-09,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 0,
+      "donor": 7,
+      "component": "attention",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        4.684263827520185e-12,
+        1.3486094836354101e-12,
+        3.588183786554233e-12,
+        2.8235786105057503e-12,
+        1.3343986289202081e-12,
+        3.753314499477245e-12,
+        2.6715782364128415e-12,
+        1.3233072406956814e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.0001751255476847291,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 0,
+      "donor": 7,
+      "component": "attention",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        1.308896025419004e-12,
+        1.445147495594823e-12,
+        4.248888133689954e-12,
+        2.8243828716773e-12,
+        1.4337635896241596e-12,
+        3.832497687261682e-12,
+        2.6755019640750666e-12,
+        1.794304505323141e-12
+      ],
+      "token_agreement": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 5.617039278149605e-09,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 0,
+      "donor": 7,
+      "component": "mlp",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        3.648122168936618e-12,
+        3.1427785721072077e-12,
+        5.619818846391844e-12,
+        4.431677247396237e-12,
+        1.488668238160129e-12,
+        2.3941742685607004e-12,
+        2.8097225067413856e-12,
+        4.839632600922572e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.0002900928957387805,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 0,
+      "donor": 7,
+      "component": "mlp",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        3.697586941492359e-12,
+        2.3243492634078544e-12,
+        5.084306673591721e-12,
+        4.289221755549022e-12,
+        1.4364877560027467e-12,
+        2.3622512366344717e-12,
+        2.8490595299635046e-12,
+        4.5385561628363824e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 5.558831617236137e-09,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 1,
+      "donor": 0,
+      "component": "attention",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        1.1033287998507557e-12,
+        2.6465414061649373e-12,
+        4.335770024260777e-12,
+        3.112650978978615e-12,
+        9.300906399223319e-13,
+        4.444599202568789e-12,
+        9.861948497419393e-13,
+        1.954956379071615e-12
+      ],
+      "token_agreement": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.0002536673564463854,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 1,
+      "donor": 0,
+      "component": "attention",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        1.0877694144734162e-12,
+        2.5298840713311455e-12,
+        4.325810543104325e-12,
+        2.5400142059095465e-12,
+        1.0961015081689673e-12,
+        4.06241706940591e-12,
+        2.878578018311595e-12,
+        2.871746026741895e-12
+      ],
+      "token_agreement": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 5.73345459997654e-09,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 1,
+      "donor": 0,
+      "component": "mlp",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        7.498278040141138e-12,
+        2.6781990253993415e-12,
+        5.2862102715989234e-12,
+        4.226085627279108e-12,
+        2.9151828520590506e-12,
+        4.550013144033471e-12,
+        3.1776666801347497e-12,
+        2.8902895701787834e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.0004447451210580766,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 1,
+      "donor": 0,
+      "component": "mlp",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        7.622615212643513e-12,
+        2.6383825679765494e-12,
+        5.204292292254609e-12,
+        4.077922027834191e-12,
+        3.2829754539887013e-12,
+        4.128123190505484e-12,
+        3.1747558141420607e-12,
+        3.760641971439771e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 5.326000973582268e-09,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 1,
+      "donor": 1,
+      "component": "attention",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "token_agreement": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.0,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 1,
+      "donor": 1,
+      "component": "attention",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "token_agreement": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.0,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 1,
+      "donor": 1,
+      "component": "mlp",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "token_agreement": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.0,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 1,
+      "donor": 1,
+      "component": "mlp",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "token_agreement": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.0,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 1,
+      "donor": 2,
+      "component": "attention",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        1.2292957450588116e-12,
+        8.327295016735681e-13,
+        3.546247280203363e-12,
+        2.576667828754764e-12,
+        7.968991135379189e-13,
+        2.928196964416263e-12,
+        4.233282994980936e-12,
+        2.1891783091171346e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.0003390953061170876,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 1,
+      "donor": 2,
+      "component": "attention",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        1.1656231535539519e-12,
+        7.870127076078925e-13,
+        4.544064343553478e-12,
+        3.2294952302669433e-12,
+        1.0099887506193062e-12,
+        2.702948975752406e-12,
+        3.4763789069636175e-12,
+        2.0132159828101237e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 5.326000973582268e-09,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 1,
+      "donor": 2,
+      "component": "mlp",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        5.034985883084486e-12,
+        3.38347774277159e-12,
+        6.79167529507585e-12,
+        3.9047380780143914e-12,
+        2.8180897285873252e-12,
+        5.429683612445668e-12,
+        3.882601271737451e-12,
+        3.4717242101967027e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.0002993108064401895,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 1,
+      "donor": 2,
+      "component": "mlp",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        4.979352867529041e-12,
+        3.67984765922702e-12,
+        6.572774442770157e-12,
+        4.344169989012325e-12,
+        2.8227580863016133e-12,
+        5.165902861731242e-12,
+        3.332369536562796e-12,
+        5.707055054232635e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 5.6461431086063385e-09,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 1,
+      "donor": 3,
+      "component": "attention",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        1.169083710048091e-12,
+        1.6540074431609098e-12,
+        2.87214696470528e-12,
+        2.7052479180389444e-12,
+        1.7257224295408324e-12,
+        9.730882766234572e-12,
+        1.641453899886569e-12,
+        2.341175864284395e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.00023129917099140584,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 1,
+      "donor": 3,
+      "component": "attention",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        1.2395450334559688e-12,
+        1.5964248152589011e-12,
+        2.8871241335159947e-12,
+        1.699236888350053e-12,
+        1.7223539218111372e-12,
+        1.0330522028090261e-11,
+        1.6673707770378798e-12,
+        2.248038994540069e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 5.2677933126688e-09,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 1,
+      "donor": 3,
+      "component": "mlp",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        6.617692505095363e-12,
+        4.85902377361791e-12,
+        6.401274909445531e-12,
+        3.3490688521042866e-12,
+        3.183182667107487e-12,
+        4.806854133482252e-12,
+        3.508380435127134e-12,
+        4.232294636280498e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.0002678201417438686,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 1,
+      "donor": 3,
+      "component": "mlp",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        6.511167906925186e-12,
+        5.063697291335378e-12,
+        6.0226728118562e-12,
+        3.5412267736234515e-12,
+        2.8495415662493917e-12,
+        3.66088452954938e-12,
+        4.2081026163653945e-12,
+        4.792050003338266e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 5.791662260890007e-09,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 1,
+      "donor": 4,
+      "component": "attention",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        1.209249497410858e-12,
+        2.414653763396779e-12,
+        8.157512209130968e-13,
+        2.3618368545641477e-12,
+        3.4701779752684125e-13,
+        2.752091089741615e-12,
+        1.8187402538866193e-12,
+        2.124492855942739e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.00028846730128861964,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 1,
+      "donor": 4,
+      "component": "attention",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        1.217725031053829e-12,
+        2.4056230098212783e-12,
+        1.3720136138317685e-12,
+        3.0581823965564192e-12,
+        3.4701779752684125e-13,
+        4.0572393535109885e-12,
+        1.0150660693930558e-12,
+        2.0903224897533823e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 7.275957614183426e-09,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 1,
+      "donor": 4,
+      "component": "mlp",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        9.52083377414592e-12,
+        2.8350492526502125e-12,
+        7.99964088027405e-12,
+        3.9095987731940784e-12,
+        2.3273089184983053e-12,
+        4.708815802556554e-12,
+        5.353468102847758e-12,
+        3.4854530286260177e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.00036050958442501724,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 1,
+      "donor": 4,
+      "component": "mlp",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        9.037025468228155e-12,
+        3.0983399439826753e-12,
+        7.288906457569855e-12,
+        3.862484550948286e-12,
+        3.0872891049193996e-12,
+        4.5864935113715255e-12,
+        4.9155150436130945e-12,
+        2.707186688363783e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 5.326000973582268e-09,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 1,
+      "donor": 5,
+      "component": "attention",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        2.2243480928690884e-12,
+        6.807562326349714e-13,
+        5.4035634473870164e-12,
+        2.3654220943081228e-12,
+        8.01589101085548e-13,
+        3.2365924176880334e-12,
+        3.748919577550858e-12,
+        2.8267063169329365e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.00018864500452764332,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 1,
+      "donor": 5,
+      "component": "attention",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        2.2321519632662046e-12,
+        1.1922873712627569e-12,
+        5.466426356709464e-12,
+        3.0351140437728796e-12,
+        7.909418020708714e-13,
+        3.5352912004099624e-12,
+        3.953693709229933e-12,
+        2.8372425936451506e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 5.0640664994716644e-09,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 1,
+      "donor": 5,
+      "component": "mlp",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        5.208072254708762e-12,
+        2.999188787947138e-12,
+        4.7785677324829745e-12,
+        6.019531661322075e-12,
+        2.701917248965069e-12,
+        5.242938895533289e-12,
+        2.944963934173317e-12,
+        2.913701615051001e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.00028036083676852286,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 1,
+      "donor": 5,
+      "component": "mlp",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        5.149826311917627e-12,
+        3.382359279810454e-12,
+        6.1606353699006355e-12,
+        6.8441237920102704e-12,
+        3.084410764991885e-12,
+        5.585144759873151e-12,
+        3.943428049379971e-12,
+        3.915615661570504e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 6.868503987789154e-09,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 1,
+      "donor": 6,
+      "component": "attention",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        1.2866509073450327e-12,
+        2.2895127634037227e-12,
+        5.1785810882554184e-12,
+        1.8822638760129795e-12,
+        7.551249122522696e-13,
+        4.063131775478013e-12,
+        6.574388386124119e-13,
+        2.7758201553290673e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.00044779738527722657,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 1,
+      "donor": 6,
+      "component": "attention",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        1.4312805498087333e-12,
+        1.3587152236649302e-12,
+        5.1445731355515e-12,
+        2.463046043163497e-12,
+        7.603592235005951e-13,
+        2.641699792943486e-12,
+        6.882137004379785e-13,
+        1.9009455468066427e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 6.111804395914078e-09,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 1,
+      "donor": 6,
+      "component": "mlp",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        4.3170831492966855e-12,
+        3.5057781330727344e-12,
+        6.047907400580366e-12,
+        5.572577555651437e-12,
+        2.476227773176576e-12,
+        5.744304337751416e-12,
+        2.052190231985329e-12,
+        2.2639722128264816e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.0003065572236664593,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 1,
+      "donor": 6,
+      "component": "mlp",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        4.653041840718686e-12,
+        3.5833773014831705e-12,
+        5.816997057650486e-12,
+        5.419989543981041e-12,
+        3.1590069102249707e-12,
+        5.501528486245855e-12,
+        2.0257155328162746e-12,
+        1.7854524282656659e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 6.83940015733242e-09,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 1,
+      "donor": 7,
+      "component": "attention",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        1.5366434253510919e-12,
+        1.6941975166523404e-12,
+        4.2446098719173264e-12,
+        3.2110655280581657e-12,
+        1.9323757004252595e-12,
+        3.791026954164112e-12,
+        3.497102130448071e-12,
+        2.7586875925994514e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.00022792324307374656,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 1,
+      "donor": 7,
+      "component": "attention",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        1.538471173373468e-12,
+        1.539370193814893e-12,
+        4.322439108028764e-12,
+        2.5359822748705074e-12,
+        1.8991609500307316e-12,
+        3.958402616105472e-12,
+        2.8971647129949485e-12,
+        2.672190376959427e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 4.94765117764473e-09,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 1,
+      "donor": 7,
+      "component": "mlp",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        5.717109511499396e-12,
+        3.964887879820411e-12,
+        6.78770841616716e-12,
+        3.278174389928501e-12,
+        2.621818560866185e-12,
+        5.313608494178501e-12,
+        3.597609840241822e-12,
+        4.343972230536064e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.0003232042072340846,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 1,
+      "donor": 7,
+      "component": "mlp",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        5.92289325224149e-12,
+        4.295531378512019e-12,
+        6.727009140700124e-12,
+        3.921678520119043e-12,
+        2.642395633897787e-12,
+        5.639778574706433e-12,
+        3.590341999398783e-12,
+        4.071390793947138e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 5.529727786779404e-09,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 2,
+      "donor": 0,
+      "component": "attention",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        1.860362775288338e-12,
+        1.1862055391761994e-12,
+        1.5030848744476688e-12,
+        3.12004350307149e-12,
+        4.196507507811531e-13,
+        2.974831752461382e-12,
+        2.206722434991426e-12,
+        1.974534251381055e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.00016642033006064594,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 2,
+      "donor": 0,
+      "component": "attention",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        2.0751341183594674e-12,
+        1.1909199754828181e-12,
+        4.7918062746898915e-12,
+        3.0318401868928424e-12,
+        6.012588430609478e-13,
+        3.2202938232694933e-12,
+        1.7210297856978807e-12,
+        1.9583900473518767e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 6.810296326875687e-09,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 2,
+      "donor": 0,
+      "component": "mlp",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        5.9515860122150155e-12,
+        2.222766675580301e-12,
+        4.180555641247752e-12,
+        3.688621023206773e-12,
+        2.3015816683069623e-12,
+        2.3123209076658657e-12,
+        3.447429191075213e-12,
+        3.1755652794840383e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.0002884614223148674,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 2,
+      "donor": 0,
+      "component": "mlp",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        6.877205836058886e-12,
+        2.2370397635002037e-12,
+        5.489540679665117e-12,
+        3.5038881518456577e-12,
+        2.3984850563985027e-12,
+        2.4485235887439227e-12,
+        2.88904924289346e-12,
+        3.2258015703057197e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 7.53789208829403e-09,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 2,
+      "donor": 1,
+      "component": "attention",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        3.318629876111756e-12,
+        1.7057465466138733e-12,
+        3.4486478343170868e-12,
+        2.4876305442650404e-12,
+        1.0477039158116042e-12,
+        8.312163457535604e-12,
+        1.3983691591820668e-12,
+        3.616026098343661e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.0001597254304215312,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 2,
+      "donor": 1,
+      "component": "attention",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        3.0619029447315205e-12,
+        2.0589870954046408e-12,
+        3.273283987609288e-12,
+        2.3156869217305642e-12,
+        1.4283587333741021e-12,
+        8.070161726381198e-12,
+        7.272502370279932e-13,
+        2.9215841985258395e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 7.101334631443024e-09,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 2,
+      "donor": 1,
+      "component": "mlp",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        6.194754344907016e-12,
+        2.133569579690353e-12,
+        4.296197512326794e-12,
+        4.000721195301926e-12,
+        2.582484356569714e-12,
+        5.1767097553057084e-12,
+        3.6290048657100504e-12,
+        3.4710335734128295e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.00032954566995613277,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 2,
+      "donor": 1,
+      "component": "mlp",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        6.218329236945541e-12,
+        2.2407954398256935e-12,
+        5.006222866810184e-12,
+        3.4295383373461608e-12,
+        2.7940332339437823e-12,
+        4.421853074670912e-12,
+        4.496758000682721e-12,
+        3.359957277682124e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 6.315531209111214e-09,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 2,
+      "donor": 2,
+      "component": "attention",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "token_agreement": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.0,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 2,
+      "donor": 2,
+      "component": "attention",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "token_agreement": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.0,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 2,
+      "donor": 2,
+      "component": "mlp",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "token_agreement": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.0,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 2,
+      "donor": 2,
+      "component": "mlp",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "token_agreement": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.0,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 2,
+      "donor": 3,
+      "component": "attention",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        3.649765819430106e-12,
+        1.7513929759585545e-12,
+        1.66251019027841e-12,
+        2.4028448501745014e-12,
+        1.5271604510494474e-12,
+        2.9153886336313883e-12,
+        1.581431383415599e-12,
+        2.987152409109073e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.00014685001224279404,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 2,
+      "donor": 3,
+      "component": "attention",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        2.244608145185456e-12,
+        2.3954035369838644e-12,
+        1.0527540211108244e-12,
+        2.264567873500045e-12,
+        1.8666179713022757e-12,
+        2.989191359714649e-12,
+        1.6013233490944079e-12,
+        2.7593860356389666e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 8.381903171539307e-09,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 2,
+      "donor": 3,
+      "component": "mlp",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        3.6760837429650195e-12,
+        3.276194853601977e-12,
+        5.147635356167468e-12,
+        6.018339906294079e-12,
+        2.1663836089619304e-12,
+        5.252378393327817e-12,
+        5.10947924595162e-12,
+        3.1324860240433683e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.0002957032702397555,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 2,
+      "donor": 3,
+      "component": "mlp",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        6.411012345997058e-12,
+        3.248447517922859e-12,
+        5.18222834436366e-12,
+        5.822872999744488e-12,
+        2.233644042295979e-12,
+        5.064826596318239e-12,
+        5.510169143879695e-12,
+        3.337473743550423e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 6.9267116487026215e-09,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 2,
+      "donor": 4,
+      "component": "attention",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        2.8101774379729605e-12,
+        9.76844581786207e-13,
+        1.7388257717368405e-12,
+        2.6087992443385444e-12,
+        9.03900218562903e-13,
+        3.464984375811664e-12,
+        2.76761794905378e-12,
+        2.9631228026794076e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.0001700885477475822,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 2,
+      "donor": 4,
+      "component": "attention",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        2.768863697349966e-12,
+        9.047179780515002e-13,
+        1.7783145832631075e-12,
+        2.9584761290085693e-12,
+        1.2323285837959053e-12,
+        3.3330519334101583e-12,
+        2.6377192530874227e-12,
+        2.1862782851461704e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 5.471520125865936e-09,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 2,
+      "donor": 4,
+      "component": "mlp",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        6.786197472019584e-12,
+        3.29605158271018e-12,
+        5.963059039604257e-12,
+        4.340693169485599e-12,
+        2.4824396011036143e-12,
+        5.283949059547988e-12,
+        4.420729407539348e-12,
+        4.006745889933994e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.00026752467965707183,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 2,
+      "donor": 4,
+      "component": "mlp",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        5.831668047767691e-12,
+        3.43286098332396e-12,
+        6.151802591641831e-12,
+        4.8555278721329476e-12,
+        2.4882778129620142e-12,
+        4.799109460523754e-12,
+        4.7265876108870675e-12,
+        3.871983896702735e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 4.773028194904327e-09,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 2,
+      "donor": 5,
+      "component": "attention",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        2.5766758518508404e-12,
+        2.3717557865593486e-12,
+        2.1120232299165487e-12,
+        2.282596854585872e-12,
+        7.211304578653988e-13,
+        2.3933429023348385e-12,
+        8.990423423088645e-13,
+        2.0770186785756817e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.00016405031783506274,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 2,
+      "donor": 5,
+      "component": "attention",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        2.9215924384623504e-12,
+        1.7271414333441815e-12,
+        1.5103446921946317e-12,
+        2.1453570257096155e-12,
+        7.013901178604121e-13,
+        2.3588041242472713e-12,
+        7.536978853528442e-13,
+        1.898827883123344e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 6.461050361394882e-09,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 2,
+      "donor": 5,
+      "component": "mlp",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        6.026742473130842e-12,
+        2.516201223073944e-12,
+        5.98617336255991e-12,
+        3.640962531470393e-12,
+        2.398953648577451e-12,
+        3.673727988484643e-12,
+        4.545317681264871e-12,
+        3.5562770176605918e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.0003387883771210909,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 2,
+      "donor": 5,
+      "component": "mlp",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        6.859014658328055e-12,
+        2.4914946408077787e-12,
+        5.472037319792511e-12,
+        4.221286948463687e-12,
+        2.398915701501414e-12,
+        3.688101039844849e-12,
+        4.44619384712408e-12,
+        3.641024981515528e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 4.48198989033699e-09,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 2,
+      "donor": 6,
+      "component": "attention",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        2.4880043771741134e-12,
+        2.666433263423529e-12,
+        1.7339922900316829e-12,
+        3.6144743881943997e-12,
+        7.226576650455618e-13,
+        1.7157466853517933e-12,
+        2.1590290319450922e-12,
+        2.297186746380575e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.00039310051943175495,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 2,
+      "donor": 6,
+      "component": "attention",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        2.306157868836589e-12,
+        2.6983157461885066e-12,
+        1.0892072833945665e-12,
+        3.6078076290357863e-12,
+        6.102083356836208e-13,
+        1.889082423475741e-12,
+        2.7914200898676578e-12,
+        2.785982815972643e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 5.50062395632267e-09,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 2,
+      "donor": 6,
+      "component": "mlp",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        4.984075218511519e-12,
+        2.2914324517703255e-12,
+        4.566176430020885e-12,
+        4.362358564657942e-12,
+        2.579029004246003e-12,
+        5.013065483561174e-12,
+        3.690126763183921e-12,
+        3.4297983290271228e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.00028371732332743704,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 2,
+      "donor": 6,
+      "component": "mlp",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        4.99939889833656e-12,
+        2.643053744616486e-12,
+        4.722379605415217e-12,
+        3.5422042903021644e-12,
+        2.6193355210507585e-12,
+        5.2928581656397355e-12,
+        2.2116453633758137e-12,
+        3.404195545245181e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 5.122274160385132e-09,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 2,
+      "donor": 7,
+      "component": "attention",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        2.249298186943194e-12,
+        1.7255112269576323e-12,
+        1.4146487800625884e-12,
+        1.8954701089951564e-12,
+        1.122121276106447e-12,
+        9.746387724662853e-12,
+        1.1481411524641438e-12,
+        1.2604686175018975e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.00018752270261757076,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 2,
+      "donor": 7,
+      "component": "attention",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        2.0414238875721136e-12,
+        1.697855831622741e-12,
+        3.3957632712688923e-12,
+        2.0110200397299716e-12,
+        1.210332615381171e-12,
+        9.157893193778577e-12,
+        9.106022142921222e-13,
+        2.081846847690194e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 7.770722731947899e-09,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 2,
+      "donor": 7,
+      "component": "mlp",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        6.869875762011146e-12,
+        2.043159695250263e-12,
+        6.16200016359536e-12,
+        4.0101932191616285e-12,
+        2.308787275945301e-12,
+        5.682359530828629e-12,
+        7.324067567704429e-12,
+        4.322000656670211e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.00033938634442165494,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 2,
+      "donor": 7,
+      "component": "mlp",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        7.0495883436327844e-12,
+        2.7106418238470598e-12,
+        5.561329174952334e-12,
+        3.052774612960496e-12,
+        2.377260931510361e-12,
+        5.008291524555286e-12,
+        6.8799436633848465e-12,
+        3.758936304582017e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 5.558831617236137e-09,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 3,
+      "donor": 0,
+      "component": "attention",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        1.6636204133030352e-12,
+        1.380730165617683e-12,
+        4.471783186799083e-12,
+        1.1717861923832285e-12,
+        1.9445176805549247e-12,
+        2.1848781464606226e-12,
+        2.5682463968002e-12,
+        3.6014199435163707e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.0001617079833522439,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 3,
+      "donor": 0,
+      "component": "attention",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        1.6077951687024084e-12,
+        1.3609383802196118e-12,
+        4.401319152885774e-12,
+        1.1781632527213537e-12,
+        1.5792570159586794e-12,
+        2.501562542181479e-12,
+        2.527723256401382e-12,
+        4.311567162323948e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 6.6356733441352844e-09,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 3,
+      "donor": 0,
+      "component": "mlp",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        5.205586395967687e-12,
+        2.9724432550753965e-12,
+        5.5283230250557924e-12,
+        6.0428324670513955e-12,
+        2.491705843390979e-12,
+        4.748147621608245e-12,
+        3.2693819439905125e-12,
+        3.775524597821045e-12
+      ],
+      "token_agreement": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.0002716724411584437,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 3,
+      "donor": 0,
+      "component": "mlp",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        5.7818055898550824e-12,
+        2.255282549254445e-12,
+        5.526346307654917e-12,
+        5.105585225428921e-12,
+        2.4482555739668843e-12,
+        5.001958049144495e-12,
+        3.0755641089452723e-12,
+        3.4268983050561586e-12
+      ],
+      "token_agreement": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 4.918547347187996e-09,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 3,
+      "donor": 1,
+      "component": "attention",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        2.433254119027506e-12,
+        2.331961013180006e-12,
+        5.933012761638601e-12,
+        3.011858991375238e-12,
+        1.3722436815327699e-12,
+        2.1048122012673476e-12,
+        2.9047901237144735e-12,
+        3.555261553905842e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.0001540725934319198,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 3,
+      "donor": 1,
+      "component": "attention",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        2.3950162599678526e-12,
+        2.486761447803576e-12,
+        5.200698812574123e-12,
+        3.168768632905161e-12,
+        1.5995469922550076e-12,
+        2.260836483303219e-12,
+        2.9191039776360617e-12,
+        3.5020441407906944e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 5.1513779908418655e-09,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 3,
+      "donor": 1,
+      "component": "mlp",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        7.2406117559986605e-12,
+        4.2579867583214526e-12,
+        7.47158671737802e-12,
+        5.300329185969899e-12,
+        2.4005430889623147e-12,
+        5.15446452881152e-12,
+        2.996332132063073e-12,
+        3.123371353219717e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.0003334480570629239,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 3,
+      "donor": 1,
+      "component": "mlp",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        7.362492560059053e-12,
+        3.868867032297274e-12,
+        7.253828614162128e-12,
+        4.974039843202993e-12,
+        2.388078883946987e-12,
+        5.108834362499426e-12,
+        2.723054637679412e-12,
+        3.1362716243488187e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 5.529727786779404e-09,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 3,
+      "donor": 2,
+      "component": "attention",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        1.2465854086832207e-12,
+        3.581725627893606e-12,
+        4.531090780357516e-12,
+        2.243814726035631e-12,
+        8.292986523189549e-13,
+        2.4714538141706877e-12,
+        2.7590692317641663e-12,
+        3.88904360104636e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.00017074952484108508,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 3,
+      "donor": 2,
+      "component": "attention",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        1.0313727953278895e-12,
+        3.208880210159304e-12,
+        5.181841067347648e-12,
+        2.384891546400314e-12,
+        1.2607692667643278e-12,
+        2.6266495489063457e-12,
+        2.782362231237845e-12,
+        4.156520613807224e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 6.28642737865448e-09,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 3,
+      "donor": 2,
+      "component": "mlp",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        5.469819475828475e-12,
+        2.23412868066708e-12,
+        5.234658193020714e-12,
+        4.831384424475171e-12,
+        2.5970282781923038e-12,
+        5.16362256772207e-12,
+        3.971140256908701e-12,
+        4.1077978692183326e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.00025086262030526996,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 3,
+      "donor": 2,
+      "component": "mlp",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        5.5267522329482954e-12,
+        1.5601828639785764e-12,
+        5.222345559469099e-12,
+        4.7695992121121744e-12,
+        2.451770340569648e-12,
+        5.8943635562747065e-12,
+        4.107930575564245e-12,
+        4.139937524738624e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 5.326000973582268e-09,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 3,
+      "donor": 3,
+      "component": "attention",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "token_agreement": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.0,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 3,
+      "donor": 3,
+      "component": "attention",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "token_agreement": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.0,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 3,
+      "donor": 3,
+      "component": "mlp",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "token_agreement": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.0,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 3,
+      "donor": 3,
+      "component": "mlp",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "token_agreement": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.0,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 3,
+      "donor": 4,
+      "component": "attention",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        2.468123145096812e-12,
+        2.7233471554255484e-12,
+        2.447508124989173e-12,
+        2.672063091624377e-12,
+        1.0108823500498687e-12,
+        1.9717018816256537e-12,
+        3.257824782512686e-12,
+        3.1884061363340876e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.000168355880305171,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 3,
+      "donor": 4,
+      "component": "attention",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        2.014981497627799e-12,
+        3.041144376256244e-12,
+        3.615663107456313e-12,
+        2.6872460420074296e-12,
+        1.009931938425468e-12,
+        1.9343875459765236e-12,
+        3.2676435342271493e-12,
+        3.196678598910152e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 7.654307410120964e-09,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 3,
+      "donor": 4,
+      "component": "mlp",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        5.908601299203786e-12,
+        4.30352498428932e-12,
+        6.7487612720462664e-12,
+        4.979572310048752e-12,
+        3.483124162359519e-12,
+        5.017062286449825e-12,
+        3.2562271021913114e-12,
+        2.3408159091631298e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.0002941772690974176,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 3,
+      "donor": 4,
+      "component": "mlp",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        6.4370865408835964e-12,
+        4.019532536675419e-12,
+        7.376817039161931e-12,
+        5.068311222100608e-12,
+        3.841447125674247e-12,
+        5.0491100016258894e-12,
+        3.5555703346845657e-12,
+        3.4574294382333504e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 6.664777174592018e-09,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 3,
+      "donor": 5,
+      "component": "attention",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        2.1911578454436587e-12,
+        2.6502619543400385e-12,
+        3.819286033268643e-12,
+        1.1205074411727023e-12,
+        7.6643839929183e-13,
+        1.2797919191412377e-12,
+        2.6919415047760298e-12,
+        2.6017859741656046e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.00019039784092456102,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 3,
+      "donor": 5,
+      "component": "attention",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        2.0553096984760044e-12,
+        1.7521647110649297e-12,
+        3.2236273112690172e-12,
+        1.739860209029609e-12,
+        7.650736055971052e-13,
+        1.577101513619561e-12,
+        3.1953680153240516e-12,
+        2.600499676708168e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 5.413312464952469e-09,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 3,
+      "donor": 5,
+      "component": "mlp",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        6.850316754819508e-12,
+        1.5031931862447001e-12,
+        5.7210711862376584e-12,
+        6.252827249031423e-12,
+        3.2993200185793548e-12,
+        3.934773947639192e-12,
+        3.0117750741270877e-12,
+        3.5763234821489798e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.00027474295347929,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 3,
+      "donor": 5,
+      "component": "mlp",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        6.912240311379714e-12,
+        1.5924280123702506e-12,
+        5.816165691424624e-12,
+        6.915310771932193e-12,
+        3.2747190376047897e-12,
+        3.9736235135645614e-12,
+        4.3983241528045e-12,
+        3.64813864880964e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 5.9371814131736755e-09,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 3,
+      "donor": 6,
+      "component": "attention",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        1.337236528106689e-12,
+        1.3494895305388166e-12,
+        4.34147292768805e-12,
+        2.957271146714069e-12,
+        5.47827354226843e-13,
+        1.6487596878056454e-12,
+        3.302374432939681e-12,
+        3.050199632800843e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.00021850885241292417,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 3,
+      "donor": 6,
+      "component": "attention",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        1.2965508658022151e-12,
+        1.989162090251795e-12,
+        3.830705284230129e-12,
+        3.552694596842265e-12,
+        4.0458692711180244e-13,
+        1.4919690916742612e-12,
+        2.992738652382587e-12,
+        2.791281962510883e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 6.2282197177410126e-09,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 3,
+      "donor": 6,
+      "component": "mlp",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        7.110193076670379e-12,
+        3.2703703026909503e-12,
+        6.34144473043996e-12,
+        5.222318237574353e-12,
+        3.2767310999964883e-12,
+        3.839321655735306e-12,
+        2.686666427526019e-12,
+        2.797450422351022e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.0002611287636682391,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 3,
+      "donor": 6,
+      "component": "mlp",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        7.0602083207527144e-12,
+        3.053486933787819e-12,
+        6.3464272899438345e-12,
+        5.464116572401201e-12,
+        3.7080906921393986e-12,
+        4.540909315231545e-12,
+        2.8621170104076166e-12,
+        2.6706252227032268e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 5.413312464952469e-09,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 3,
+      "donor": 7,
+      "component": "attention",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        1.6766587033686942e-12,
+        2.90766325947156e-12,
+        5.2274092172954756e-12,
+        2.4411906957705343e-12,
+        1.831177353847635e-12,
+        1.9319450553223483e-12,
+        2.630023369226686e-12,
+        3.4014280107796946e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.00017033834592439234,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 3,
+      "donor": 7,
+      "component": "attention",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        1.4770893926388529e-12,
+        2.5693266958448646e-12,
+        5.027246847977285e-12,
+        2.458515595965549e-12,
+        1.820077942527032e-12,
+        2.1269761125985998e-12,
+        2.8220108541643363e-12,
+        3.3937702908354295e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 5.529727786779404e-09,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 3,
+      "donor": 7,
+      "component": "mlp",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        6.5207049829152375e-12,
+        2.6923068809081574e-12,
+        5.93571242504809e-12,
+        5.233182377023526e-12,
+        3.0867014673419124e-12,
+        3.8732485101167224e-12,
+        4.996796813122595e-12,
+        3.4998479808701077e-12
+      ],
+      "token_agreement": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.00027427394525147974,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 3,
+      "donor": 7,
+      "component": "mlp",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        6.40138332966278e-12,
+        2.5078231592062794e-12,
+        5.936215928536992e-12,
+        5.117199199100586e-12,
+        2.19083822264321e-12,
+        3.857253058625609e-12,
+        4.7793882566871115e-12,
+        2.7733316945027786e-12
+      ],
+      "token_agreement": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 6.752088665962219e-09,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 4,
+      "donor": 0,
+      "component": "attention",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        1.9877133793089197e-12,
+        1.9663673900965906e-12,
+        1.773302316619707e-12,
+        2.852127605271204e-12,
+        1.5837574307564495e-12,
+        2.538733329462972e-12,
+        4.47214070246546e-13,
+        1.251424419819458e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.0001825729850679636,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 4,
+      "donor": 0,
+      "component": "attention",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        2.0114749709615465e-12,
+        1.9655874150537045e-12,
+        1.8603382723192396e-12,
+        2.4985027068102905e-12,
+        1.6366067572340381e-12,
+        2.3512708707124075e-12,
+        5.145666878703103e-13,
+        1.1988134009793816e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 5.296897143125534e-09,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 4,
+      "donor": 0,
+      "component": "mlp",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        7.387245329337766e-12,
+        3.2120050976608416e-12,
+        4.611340823079679e-12,
+        5.833293049983812e-12,
+        1.428085189165984e-12,
+        5.8172568324910134e-12,
+        3.240703061804795e-12,
+        3.559339671957429e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.00036953514791093767,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 4,
+      "donor": 0,
+      "component": "mlp",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        7.164553238875326e-12,
+        3.284031466904702e-12,
+        4.3698105030298695e-12,
+        5.941918831964266e-12,
+        1.4751262277651334e-12,
+        5.926402597833391e-12,
+        3.2671018668217755e-12,
+        3.4504456583595022e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 7.0140231400728226e-09,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 4,
+      "donor": 1,
+      "component": "attention",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        1.1483930126288122e-12,
+        2.1371955854360136e-12,
+        3.650394223009279e-12,
+        2.9473305306754183e-12,
+        1.367759529767587e-12,
+        2.419682293072767e-12,
+        8.743899701513236e-13,
+        1.9013217649604952e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.00022815511329099536,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 4,
+      "donor": 1,
+      "component": "attention",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        1.2590795376785091e-12,
+        2.1085626734224094e-12,
+        3.648078800849719e-12,
+        2.9460498710692784e-12,
+        1.4586244538594695e-12,
+        2.446024285895909e-12,
+        8.766049951897115e-13,
+        2.095518853925671e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 4.831235855817795e-09,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 4,
+      "donor": 1,
+      "component": "mlp",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        8.165869022636052e-12,
+        3.024891968850252e-12,
+        5.3415509862486665e-12,
+        7.691833281420202e-12,
+        3.1396456615095936e-12,
+        4.882406111350601e-12,
+        6.606259810026938e-12,
+        4.5790931810230084e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.00041538794175721705,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 4,
+      "donor": 1,
+      "component": "mlp",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        8.08642042215979e-12,
+        3.2382143841380717e-12,
+        5.3632437033157565e-12,
+        6.9607271335758725e-12,
+        3.1902555683999134e-12,
+        4.8357875863380695e-12,
+        6.4581482522863e-12,
+        4.402981885337498e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 5.326000973582268e-09,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 4,
+      "donor": 2,
+      "component": "attention",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        1.5409190850385057e-12,
+        4.871224951186193e-13,
+        2.971682361990746e-12,
+        2.1652651460007943e-12,
+        1.203070087128777e-12,
+        2.9108638242847373e-12,
+        1.1750302337035223e-12,
+        2.3361989426318175e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.00017087333253584802,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 4,
+      "donor": 2,
+      "component": "attention",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        1.5626740353102964e-12,
+        7.192809715894644e-13,
+        3.636784449978503e-12,
+        2.1641061338784073e-12,
+        1.5651409205133526e-12,
+        2.5053507445721435e-12,
+        8.310939826963737e-13,
+        2.0982510434003343e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 6.111804395914078e-09,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 4,
+      "donor": 2,
+      "component": "mlp",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        5.1874004224072845e-12,
+        3.4391810146278123e-12,
+        5.334642883686458e-12,
+        5.8478478136281264e-12,
+        2.396676173493928e-12,
+        5.033415090976989e-12,
+        5.415342653469768e-12,
+        3.6084737628505614e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.0003455483238212764,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 4,
+      "donor": 2,
+      "component": "mlp",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        4.437135988494267e-12,
+        3.556553272374141e-12,
+        5.999428384639849e-12,
+        6.1983100943519e-12,
+        2.2475597771798306e-12,
+        4.950435460865377e-12,
+        5.542888630721832e-12,
+        3.739986619011315e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 6.111804395914078e-09,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 4,
+      "donor": 3,
+      "component": "attention",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        1.263330802817042e-12,
+        1.650021482293984e-12,
+        2.788436148648543e-12,
+        3.1269186458876552e-12,
+        1.3204504763913993e-12,
+        2.666430661338315e-12,
+        8.992535448920647e-13,
+        8.465937911643351e-13
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.00021853265934623778,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 4,
+      "donor": 3,
+      "component": "attention",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        1.27778809668605e-12,
+        1.151442005978276e-12,
+        2.753889130624465e-12,
+        2.693457869934468e-12,
+        6.703418202469447e-13,
+        2.4440096214189966e-12,
+        1.9359932493939747e-12,
+        1.723396382199982e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 7.596099749207497e-09,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 4,
+      "donor": 3,
+      "component": "mlp",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        6.9194350769963275e-12,
+        3.0775922175291237e-12,
+        7.449063067765938e-12,
+        3.842679213023059e-12,
+        2.8279247433343757e-12,
+        5.1621983597482934e-12,
+        4.686505957612885e-12,
+        4.365453745019954e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.0002994048409163952,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 4,
+      "donor": 3,
+      "component": "mlp",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        6.529253700204851e-12,
+        2.850608638027552e-12,
+        7.70553239270999e-12,
+        3.900974161752391e-12,
+        2.6974058837253567e-12,
+        5.0885962110669425e-12,
+        4.671209166001722e-12,
+        4.406375004456509e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 6.315531209111214e-09,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 4,
+      "donor": 4,
+      "component": "attention",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "token_agreement": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.0,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 4,
+      "donor": 4,
+      "component": "attention",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "token_agreement": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.0,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 4,
+      "donor": 4,
+      "component": "mlp",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "token_agreement": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.0,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 4,
+      "donor": 4,
+      "component": "mlp",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "token_agreement": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.0,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 4,
+      "donor": 5,
+      "component": "attention",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        2.96604732961947e-12,
+        1.6656215252527917e-12,
+        5.487886187149904e-12,
+        3.4930268313221324e-12,
+        1.0188137226224692e-12,
+        2.934820355487977e-12,
+        7.244205235679146e-13,
+        1.7838900929351142e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.0001940511865541339,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 4,
+      "donor": 5,
+      "component": "attention",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        2.538703622323446e-12,
+        1.6803359918771132e-12,
+        5.0264397678800865e-12,
+        2.632249236286799e-12,
+        1.3692272142484807e-12,
+        2.554271030796862e-12,
+        1.011380649368343e-12,
+        1.7468220880195728e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 4.685716703534126e-09,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 4,
+      "donor": 5,
+      "component": "mlp",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        7.353367047213677e-12,
+        2.7576150998104287e-12,
+        7.392256945459863e-12,
+        4.875855795505313e-12,
+        2.6455367844319122e-12,
+        4.523162226710564e-12,
+        4.228777050752086e-12,
+        3.6309518759714e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.00035522508551366627,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 4,
+      "donor": 5,
+      "component": "mlp",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        8.500270799738363e-12,
+        3.511221044819046e-12,
+        8.156063498188093e-12,
+        6.576172766059596e-12,
+        2.882095603840007e-12,
+        4.689871754837149e-12,
+        4.470578421345017e-12,
+        3.941150791136883e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 5.529727786779404e-09,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 4,
+      "donor": 6,
+      "component": "attention",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        3.747316693059055e-12,
+        1.220814681984761e-12,
+        2.631296222577184e-12,
+        3.0545132395642938e-12,
+        1.7506320828739041e-12,
+        9.570268189040831e-12,
+        3.0652578999340596e-12,
+        3.3458058372459742e-12
+      ],
+      "token_agreement": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.0003473875403869897,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 4,
+      "donor": 6,
+      "component": "attention",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        3.5921534843885716e-12,
+        1.3698933480632558e-12,
+        2.1418799893424545e-12,
+        3.002281149383501e-12,
+        1.9263722561557728e-12,
+        9.54345803771961e-12,
+        2.958419316814731e-12,
+        2.92095883071275e-12
+      ],
+      "token_agreement": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 4.627509042620659e-09,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 4,
+      "donor": 6,
+      "component": "mlp",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        7.722304566637472e-12,
+        2.9587632257438434e-12,
+        7.050760583021676e-12,
+        4.302444251563786e-12,
+        2.5312868121019072e-12,
+        4.916378935904131e-12,
+        4.174698347431116e-12,
+        3.660919657699768e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.000352114177076146,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 4,
+      "donor": 6,
+      "component": "mlp",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        5.977221322062132e-12,
+        3.0238845281915783e-12,
+        6.42694794952825e-12,
+        4.395735511697474e-12,
+        2.376624504835112e-12,
+        4.474878367161095e-12,
+        5.186363491449519e-12,
+        4.373138570018531e-12
+      ],
+      "token_agreement": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 4.802132025361061e-09,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 4,
+      "donor": 7,
+      "component": "attention",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        2.7284867074039987e-12,
+        1.0856870957809406e-12,
+        2.8142744211423487e-12,
+        3.2269902895676328e-12,
+        1.0227537133172815e-12,
+        9.307253752421918e-12,
+        1.6175841048571282e-12,
+        2.0738315578694433e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.0001988880685530603,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 4,
+      "donor": 7,
+      "component": "attention",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        2.742556832677212e-12,
+        2.054007354826415e-12,
+        2.5970417222992426e-12,
+        3.2593845157580237e-12,
+        1.0033139683646164e-12,
+        9.35580345834408e-12,
+        1.4985438020684305e-12,
+        1.9818645422692294e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 5.326000973582268e-09,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 4,
+      "donor": 7,
+      "component": "mlp",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        6.159324786314535e-12,
+        3.275439381528189e-12,
+        4.9816435698790684e-12,
+        5.010891441364906e-12,
+        8.665019656656225e-13,
+        5.529105385343458e-12,
+        3.840380270736521e-12,
+        3.79225643942771e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.00030550893279723823,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 4,
+      "donor": 7,
+      "component": "mlp",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        5.557754777230084e-12,
+        2.9607048149943305e-12,
+        2.333883737312692e-12,
+        4.4294242752818125e-12,
+        8.040993001653951e-13,
+        5.893532190048845e-12,
+        3.759298861788496e-12,
+        3.389193873465368e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 6.111804395914078e-09,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 5,
+      "donor": 0,
+      "component": "attention",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        2.126499497323575e-12,
+        2.3703207365638468e-12,
+        5.063261442062039e-12,
+        1.0453236583621295e-12,
+        6.232412589485259e-13,
+        2.5769466855535272e-12,
+        1.2018894993831575e-12,
+        2.340989164670293e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.00019942974904552102,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 5,
+      "donor": 0,
+      "component": "attention",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        1.9249640943741486e-12,
+        2.1238971952691754e-12,
+        5.213588241681499e-12,
+        1.8935801277680797e-12,
+        5.88477779960711e-13,
+        1.7574775185505431e-12,
+        1.1670664434859646e-12,
+        2.56973825898954e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 5.471520125865936e-09,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 5,
+      "donor": 0,
+      "component": "mlp",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        6.3631591315505e-12,
+        2.472068556802487e-12,
+        7.484858219330981e-12,
+        3.973577543392448e-12,
+        3.521627217270562e-12,
+        5.444208452110022e-12,
+        3.463148387852777e-12,
+        2.5452918852447715e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.00033739604987204075,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 5,
+      "donor": 0,
+      "component": "mlp",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        6.941171162150317e-12,
+        2.1961375860218846e-12,
+        6.657739030219156e-12,
+        3.970241236467276e-12,
+        3.2330830720961323e-12,
+        5.222976131452617e-12,
+        3.769634777939235e-12,
+        2.408999649067267e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 5.50062395632267e-09,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 5,
+      "donor": 1,
+      "component": "attention",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        1.3142440694752233e-12,
+        2.9975371143575735e-12,
+        4.876966018529938e-12,
+        2.3271790310780416e-12,
+        6.346603472796863e-13,
+        4.197284447088334e-12,
+        2.863844578149255e-12,
+        1.6545464000608523e-12
+      ],
+      "token_agreement": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.0002118232659995556,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 5,
+      "donor": 1,
+      "component": "attention",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        1.0223230682143702e-12,
+        2.4669886359435234e-12,
+        4.141749009728413e-12,
+        2.3378723002648316e-12,
+        8.170049923053591e-13,
+        3.3121417934711683e-12,
+        3.0404919033888422e-12,
+        1.5550731275598695e-12
+      ],
+      "token_agreement": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 4.94765117764473e-09,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 5,
+      "donor": 1,
+      "component": "mlp",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        4.0341358725770604e-12,
+        2.5537241592210602e-12,
+        7.414277525263913e-12,
+        4.504009578493173e-12,
+        2.6307545551718103e-12,
+        4.1746658213659416e-12,
+        3.2230179896480804e-12,
+        3.2852932613930408e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.00038494038744829595,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 5,
+      "donor": 1,
+      "component": "mlp",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        3.878712889066049e-12,
+        2.4743161079060494e-12,
+        7.158945311558362e-12,
+        4.38326328358607e-12,
+        2.7654868412635425e-12,
+        4.746641881631097e-12,
+        3.8214795911040156e-12,
+        3.1054887394271757e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 5.791662260890007e-09,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 5,
+      "donor": 2,
+      "component": "attention",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        1.810091356316268e-12,
+        2.2065166534190883e-12,
+        3.1293422714240293e-12,
+        3.0922011912820624e-12,
+        4.331738147431846e-13,
+        2.7136476659500586e-12,
+        1.307355265711685e-12,
+        2.3132687172050526e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.0001874470035545528,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 5,
+      "donor": 2,
+      "component": "attention",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        1.8167120368825507e-12,
+        2.4487538732853587e-12,
+        3.149377677050258e-12,
+        3.095155425361651e-12,
+        6.034441067497009e-13,
+        2.1109889010439975e-12,
+        1.5541497125695636e-12,
+        2.3529036791841706e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 5.122274160385132e-09,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 5,
+      "donor": 2,
+      "component": "mlp",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        4.331109689642565e-12,
+        2.13360752676639e-12,
+        6.326971065118148e-12,
+        5.284296004243183e-12,
+        2.6419407026662123e-12,
+        4.894818925182953e-12,
+        5.0851514839245215e-12,
+        2.6488945585601e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.000370878929970786,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 5,
+      "donor": 2,
+      "component": "mlp",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        6.213132872773253e-12,
+        2.1517095830786426e-12,
+        6.211296667973931e-12,
+        5.324634830272679e-12,
+        3.100346368523077e-12,
+        4.106809510517895e-12,
+        5.340478493459644e-12,
+        2.763141928804891e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 5.326000973582268e-09,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 5,
+      "donor": 3,
+      "component": "attention",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        1.6999733868858224e-12,
+        1.7351999828316145e-12,
+        2.6381253952212358e-12,
+        3.040632632830831e-12,
+        1.1432561711557931e-12,
+        2.839723031375363e-12,
+        1.7083434276574105e-12,
+        2.2388404064682677e-12
+      ],
+      "token_agreement": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.0001866786042228341,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 5,
+      "donor": 3,
+      "component": "attention",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        4.479603320228787e-12,
+        1.12656758921581e-12,
+        2.3185110515494545e-12,
+        2.9102519005785865e-12,
+        9.703564991456193e-13,
+        2.2160970974960392e-12,
+        1.5305290671993599e-12,
+        2.3837733002796124e-12
+      ],
+      "token_agreement": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 5.50062395632267e-09,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 5,
+      "donor": 3,
+      "component": "mlp",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        3.86617821090951e-12,
+        3.866776690508722e-12,
+        6.363492198457887e-12,
+        4.915152052725746e-12,
+        3.655950542302833e-12,
+        6.396197807512216e-12,
+        4.638969330200693e-12,
+        3.3545197869466747e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.0003296849608886987,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 5,
+      "donor": 3,
+      "component": "mlp",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        3.832914888257655e-12,
+        3.20981977976198e-12,
+        6.386238326355764e-12,
+        5.6355814112563074e-12,
+        3.7809508128539004e-12,
+        5.50247911471069e-12,
+        4.6986910889890154e-12,
+        3.1472628322926077e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 6.9267116487026215e-09,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 5,
+      "donor": 4,
+      "component": "attention",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        1.9661156383521394e-12,
+        3.099796678021627e-12,
+        2.9922865400766607e-12,
+        1.9328792039141618e-12,
+        1.2102161720678462e-12,
+        2.124704058525939e-12,
+        7.734435921585847e-13,
+        3.3754054239165665e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.00020851544104516506,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 5,
+      "donor": 4,
+      "component": "attention",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        1.9403556452551873e-12,
+        3.2456311943596106e-12,
+        3.303571392138105e-12,
+        1.816129820315926e-12,
+        1.2102161720678462e-12,
+        2.129239709894315e-12,
+        1.127374560892791e-12,
+        3.402302745092456e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 5.326000973582268e-09,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 5,
+      "donor": 4,
+      "component": "mlp",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        7.281803632297468e-12,
+        2.2353987150919297e-12,
+        5.7524770537276115e-12,
+        3.805730470346491e-12,
+        2.7272682810025595e-12,
+        5.736963421681951e-12,
+        5.037228013177186e-12,
+        3.623973517108414e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.00032477080821990967,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 5,
+      "donor": 4,
+      "component": "mlp",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        8.044112251304192e-12,
+        2.4219729954227942e-12,
+        4.031447051189296e-12,
+        4.21320964227867e-12,
+        2.725253616525647e-12,
+        5.4010940685189635e-12,
+        6.612791477594859e-12,
+        3.8513337484447074e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 6.373738870024681e-09,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 5,
+      "donor": 5,
+      "component": "attention",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "token_agreement": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.0,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 5,
+      "donor": 5,
+      "component": "attention",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "token_agreement": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.0,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 5,
+      "donor": 5,
+      "component": "mlp",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "token_agreement": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.0,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 5,
+      "donor": 5,
+      "component": "mlp",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "token_agreement": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.0,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 5,
+      "donor": 6,
+      "component": "attention",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        3.800748344523486e-12,
+        1.7512251414622537e-12,
+        3.659416953488703e-12,
+        2.9225320080650263e-12,
+        5.432321259490891e-13,
+        2.868098553793219e-12,
+        3.050686873257158e-12,
+        3.603044512051623e-12
+      ],
+      "token_agreement": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.00039209917304106057,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 5,
+      "donor": 6,
+      "component": "attention",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        4.300310541688335e-12,
+        2.0038116131659844e-12,
+        4.225050864725688e-12,
+        2.9280722811664273e-12,
+        3.753203531384891e-13,
+        2.5846206685303796e-12,
+        3.0701049341663733e-12,
+        3.30110721744048e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 5.995389074087143e-09,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 5,
+      "donor": 6,
+      "component": "mlp",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        5.194779502393221e-12,
+        2.5285977738737087e-12,
+        5.528555911682442e-12,
+        3.817268983546951e-12,
+        2.1417095527609398e-12,
+        3.2222896226286046e-12,
+        3.5614490957042166e-12,
+        3.924448873510178e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.0003511075919959694,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 5,
+      "donor": 6,
+      "component": "mlp",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        5.186192621187136e-12,
+        2.339886964741744e-12,
+        5.931507021661453e-12,
+        4.335077002232124e-12,
+        2.569735656904326e-12,
+        3.0099878752659626e-12,
+        3.467819347652279e-12,
+        3.647120366129242e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 6.548361852765083e-09,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 5,
+      "donor": 7,
+      "component": "attention",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        1.8066225598856178e-12,
+        1.7626089390126998e-12,
+        2.555960868302898e-12,
+        2.602733566864357e-12,
+        1.080401284929422e-12,
+        3.691997662452762e-12,
+        1.3228226023245804e-12,
+        2.371081629648497e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.00020045522251166403,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 5,
+      "donor": 7,
+      "component": "attention",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        1.7886720750370788e-12,
+        1.114455316225671e-12,
+        1.4943547701345983e-12,
+        1.961300913344566e-12,
+        1.080401284929422e-12,
+        2.8045478266125468e-12,
+        1.337927056470345e-12,
+        2.145197214309391e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 6.170012056827545e-09,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 5,
+      "donor": 7,
+      "component": "mlp",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        7.021429444808991e-12,
+        3.0755829740630736e-12,
+        7.933117704417292e-12,
+        3.60511338663716e-12,
+        3.045249599362143e-12,
+        5.281295366310612e-12,
+        3.6920115402405695e-12,
+        3.633900689040126e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.00030483127920888364,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 5,
+      "donor": 7,
+      "component": "mlp",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        6.539427419710586e-12,
+        2.867066827005882e-12,
+        7.910184660064878e-12,
+        4.817877433810347e-12,
+        2.670210840632903e-12,
+        5.440336115630773e-12,
+        3.1653269415288232e-12,
+        3.245845215868459e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 5.73345459997654e-09,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 6,
+      "donor": 0,
+      "component": "attention",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        4.624758475485491e-12,
+        3.1784412341667734e-12,
+        2.085185539860146e-12,
+        3.1576392976045975e-12,
+        6.468159341466162e-13,
+        8.608802039289376e-12,
+        2.6206298416042717e-12,
+        2.4984105496256293e-12
+      ],
+      "token_agreement": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.00015506634372286499,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 6,
+      "donor": 0,
+      "component": "attention",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        4.663274974503473e-12,
+        3.185262166874314e-12,
+        2.5037315970477536e-12,
+        2.9487955046508807e-12,
+        7.89782844158593e-13,
+        9.089403708861798e-12,
+        2.6433000753500746e-12,
+        2.2390732930949175e-12
+      ],
+      "token_agreement": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 5.617039278149605e-09,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 6,
+      "donor": 0,
+      "component": "mlp",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        5.655944462779061e-12,
+        2.3554760572586098e-12,
+        6.261300072168963e-12,
+        4.846640450084649e-12,
+        2.8546459900774535e-12,
+        4.412410541110301e-12,
+        3.3956576699772922e-12,
+        3.50110175226237e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.0002346741675864905,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 6,
+      "donor": 0,
+      "component": "mlp",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        5.766931637091188e-12,
+        2.1093478526357234e-12,
+        6.257850574536983e-12,
+        4.9524746283113874e-12,
+        2.7901121083667713e-12,
+        4.140465748037059e-12,
+        4.1081066499970564e-12,
+        3.3245140581422694e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 5.878973752260208e-09,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 6,
+      "donor": 1,
+      "component": "attention",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        4.816591570033779e-12,
+        2.355240568546746e-12,
+        2.3381619990853197e-12,
+        2.350453165433919e-12,
+        1.2101700934755155e-12,
+        2.6424606860281363e-12,
+        6.624212896960691e-13,
+        1.538928815110474e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.00027113809483125806,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 6,
+      "donor": 1,
+      "component": "attention",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        4.860266269307578e-12,
+        2.353894856810257e-12,
+        4.018679486406107e-12,
+        2.343106611513157e-12,
+        6.429057590115472e-13,
+        2.6685509271068275e-12,
+        8.570704909671711e-13,
+        1.6234735994782867e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 5.326000973582268e-09,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 6,
+      "donor": 1,
+      "component": "mlp",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        6.838088255356478e-12,
+        2.2051518597243636e-12,
+        4.557720086756367e-12,
+        5.2076741356710254e-12,
+        1.521991191931471e-12,
+        4.0561941826167125e-12,
+        3.2313635274505703e-12,
+        2.9120037544488886e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.0003314964415039867,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 6,
+      "donor": 1,
+      "component": "mlp",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        6.9238460451148676e-12,
+        3.171062154180837e-12,
+        4.040169240826508e-12,
+        5.319465354314268e-12,
+        1.479412729474272e-12,
+        4.177146475936588e-12,
+        2.2282661826800165e-12,
+        3.2247943464874806e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 6.082700565457344e-09,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 6,
+      "donor": 2,
+      "component": "attention",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        1.877405999758941e-12,
+        1.684920432343251e-12,
+        1.8541589704573758e-12,
+        2.5634587768469386e-12,
+        8.373897278715625e-13,
+        2.036693296653125e-12,
+        2.064570736592941e-12,
+        2.977347318341983e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.00021297828061506152,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 6,
+      "donor": 2,
+      "component": "attention",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        1.8478172551100736e-12,
+        1.6928301208724017e-12,
+        1.2732064751455607e-12,
+        2.2708039875557473e-12,
+        1.1683336589851656e-12,
+        2.0653099456341417e-12,
+        2.1166482195439373e-12,
+        2.9405664101617157e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 5.50062395632267e-09,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 6,
+      "donor": 2,
+      "component": "mlp",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        3.279975032896565e-12,
+        1.977846055337129e-12,
+        3.7687548394560455e-12,
+        5.193179219986632e-12,
+        2.0245782047373373e-12,
+        4.703280733625581e-12,
+        4.046147965286462e-12,
+        3.3117950656164075e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.0003212312003597617,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 6,
+      "donor": 2,
+      "component": "mlp",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        2.836963520005953e-12,
+        2.6979475511307305e-12,
+        4.7784944404161145e-12,
+        5.028370515108849e-12,
+        2.563374859598788e-12,
+        5.018023756936385e-12,
+        3.5187000882452857e-12,
+        3.323585113720884e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 6.28642737865448e-09,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 6,
+      "donor": 3,
+      "component": "attention",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        4.7507471047369965e-12,
+        3.4948762633879582e-12,
+        4.143993741906327e-12,
+        3.149261233736933e-12,
+        7.915510694816996e-13,
+        2.229159782110579e-12,
+        4.092430821306392e-12,
+        1.063062832207251e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.0002197960566263646,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 6,
+      "donor": 3,
+      "component": "attention",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        1.8967158572913423e-12,
+        3.4655826385704414e-12,
+        4.120703778198731e-12,
+        2.5166372891877176e-12,
+        1.4172673451495754e-12,
+        2.0599240629221027e-12,
+        3.4621301051723785e-12,
+        1.0934044468446924e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 4.94765117764473e-09,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 6,
+      "donor": 3,
+      "component": "mlp",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        6.855223420171308e-12,
+        2.841106690187889e-12,
+        6.884181159155789e-12,
+        5.023263489195573e-12,
+        2.6015123215372693e-12,
+        1.135366280158312e-11,
+        3.1389144755644693e-12,
+        2.7396973578674988e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.00024075453984551132,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 6,
+      "donor": 3,
+      "component": "mlp",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        6.543407742726215e-12,
+        3.6890976384817975e-12,
+        6.26889859467461e-12,
+        4.9295064558085855e-12,
+        1.9920161440506456e-12,
+        4.460808458728316e-12,
+        4.640629026886334e-12,
+        2.8524173040916923e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 5.6461431086063385e-09,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 6,
+      "donor": 4,
+      "component": "attention",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        1.6558380101089343e-12,
+        2.5652054265468127e-12,
+        3.2082383624731925e-12,
+        1.7017173260802654e-12,
+        7.425225256700585e-13,
+        9.379943870235774e-12,
+        3.3350041478419357e-12,
+        2.6177840277419318e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.000277148064924404,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 6,
+      "donor": 4,
+      "component": "attention",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        7.53218613782497e-13,
+        2.711072468949971e-12,
+        3.0353443283143156e-12,
+        1.9743907030134178e-12,
+        9.867445402433894e-13,
+        1.0027737321061103e-11,
+        3.3141239318829063e-12,
+        2.632836873864286e-12
+      ],
+      "token_agreement": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 5.034962669014931e-09,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 6,
+      "donor": 4,
+      "component": "mlp",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        7.855228620345933e-12,
+        3.2497335985398612e-12,
+        4.964177940242065e-12,
+        4.663892536060921e-12,
+        2.711059024843032e-12,
+        1.110482365784815e-11,
+        3.4039923657580573e-12,
+        3.028834561630278e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.0002904510183725506,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 6,
+      "donor": 4,
+      "component": "mlp",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        7.216322157888033e-12,
+        3.356621187597386e-12,
+        4.9648766001220146e-12,
+        4.693516408860177e-12,
+        2.7563830124616162e-12,
+        1.0946186665417024e-11,
+        3.3489144617149247e-12,
+        2.9738134697809837e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 5.878973752260208e-09,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 6,
+      "donor": 5,
+      "component": "attention",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        6.164626968618858e-12,
+        2.7979216166151843e-12,
+        4.641520241072117e-12,
+        2.135665559330202e-12,
+        2.406475897460264e-13,
+        2.1167592418464e-12,
+        3.0134295666423005e-12,
+        2.5828200255623157e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.00020534440409392118,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 6,
+      "donor": 5,
+      "component": "attention",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        5.66405993288055e-12,
+        2.5573417081897754e-12,
+        4.6864218235243005e-12,
+        2.1367649403331024e-12,
+        8.673170146487885e-13,
+        2.1313519525667513e-12,
+        3.4524794047946505e-12,
+        2.5102411468913566e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 4.743924364447594e-09,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 6,
+      "donor": 5,
+      "component": "mlp",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        7.109605439092892e-12,
+        3.109249836763528e-12,
+        7.621875353081009e-12,
+        4.522228078118751e-12,
+        2.2801597849425592e-12,
+        4.628763518310652e-12,
+        4.188229624224604e-12,
+        2.9994921477149994e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.000301715248497203,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 6,
+      "donor": 5,
+      "component": "mlp",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        7.0987929076671286e-12,
+        2.637816614442512e-12,
+        6.60868625448896e-12,
+        4.691994622690876e-12,
+        2.0186777596742367e-12,
+        4.381208069947906e-12,
+        4.106822954624834e-12,
+        3.041894644159604e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 6.693881005048752e-09,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 6,
+      "donor": 6,
+      "component": "attention",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "token_agreement": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.0,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 6,
+      "donor": 6,
+      "component": "attention",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "token_agreement": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.0,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 6,
+      "donor": 6,
+      "component": "mlp",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "token_agreement": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.0,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 6,
+      "donor": 6,
+      "component": "mlp",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "token_agreement": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.0,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 6,
+      "donor": 7,
+      "component": "attention",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        4.863781252750776e-12,
+        2.8728970157682054e-12,
+        3.1546770404289326e-12,
+        2.351446945145219e-12,
+        5.695498326435677e-13,
+        2.4522632188772597e-12,
+        6.922917100693482e-13,
+        3.4802917926041177e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.0001533566100988537,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 6,
+      "donor": 7,
+      "component": "attention",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        4.895590443448894e-12,
+        2.8270231208077368e-12,
+        3.3569488334939113e-12,
+        2.347514977546483e-12,
+        4.0041681450588007e-13,
+        1.8170749193496816e-12,
+        8.164200652333031e-13,
+        3.258049429202825e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 4.976755008101463e-09,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 6,
+      "donor": 7,
+      "component": "mlp",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        3.845032365418222e-12,
+        3.4121837300116198e-12,
+        5.145856397242854e-12,
+        4.2480381191867256e-12,
+        2.9140997340887376e-12,
+        5.460878277352421e-12,
+        4.60448476222175e-12,
+        3.38128960594708e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.000409042026149109,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 6,
+      "donor": 7,
+      "component": "mlp",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        4.586222894509273e-12,
+        3.614385049935387e-12,
+        5.4020581410907376e-12,
+        4.852102226948762e-12,
+        2.2264926447662647e-12,
+        5.460715647026548e-12,
+        3.2130611105768425e-12,
+        2.4815785277382263e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 4.802132025361061e-09,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 7,
+      "donor": 0,
+      "component": "attention",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        4.4977081954666875e-12,
+        2.495537630708977e-12,
+        2.0931305733801198e-12,
+        3.3476960353134855e-12,
+        1.2340156023762927e-12,
+        2.9242894997866253e-12,
+        2.2203079218935384e-12,
+        1.0218411403487004e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.00014173000818118453,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 7,
+      "donor": 0,
+      "component": "attention",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        4.5939779758086274e-12,
+        2.497714708671328e-12,
+        1.2626051463029975e-12,
+        4.363585014155458e-12,
+        1.5870826788194625e-12,
+        3.744172940439716e-12,
+        2.3564915210133597e-12,
+        2.4782938288364642e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 8.440110832452774e-09,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 7,
+      "donor": 0,
+      "component": "mlp",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        7.1776321865224535e-12,
+        4.063700331097264e-12,
+        7.165484785381926e-12,
+        2.331265172225705e-12,
+        2.4535358553873232e-12,
+        4.9376626919117594e-12,
+        2.717354770018221e-12,
+        4.403236456007598e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.00036052503855898976,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 7,
+      "donor": 0,
+      "component": "mlp",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        7.681966174288846e-12,
+        4.220266063698075e-12,
+        6.349836455254998e-12,
+        2.2747710833048718e-12,
+        2.742123585489087e-12,
+        5.157240086373083e-12,
+        3.6309896062070024e-12,
+        4.4895059891914e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 5.209585651755333e-09,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 7,
+      "donor": 1,
+      "component": "attention",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        1.9317772208260475e-12,
+        3.063346234663533e-12,
+        1.8571106024517503e-12,
+        3.4182708746888224e-12,
+        1.3730967318020815e-12,
+        3.6356471218995656e-12,
+        2.039021946079189e-12,
+        1.3894900854904968e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.0001715360558591783,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 7,
+      "donor": 1,
+      "component": "attention",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        2.101007735844096e-12,
+        2.778010677398357e-12,
+        1.919020498064583e-12,
+        3.31286755840543e-12,
+        1.5452354023073878e-12,
+        3.711665089861649e-12,
+        1.757786299329267e-12,
+        2.276799191888723e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 6.257323548197746e-09,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 7,
+      "donor": 1,
+      "component": "mlp",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        8.796913718300825e-12,
+        3.615598272166398e-12,
+        8.722832352259235e-12,
+        3.6154059347009992e-12,
+        3.480871190245094e-12,
+        5.651148819729723e-12,
+        5.860799259099769e-12,
+        3.9202109440583666e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.00042955181561410427,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 7,
+      "donor": 1,
+      "component": "mlp",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        9.180574703226974e-12,
+        4.1993535385143055e-12,
+        8.594620674873266e-12,
+        3.674542874837483e-12,
+        3.026400094072179e-12,
+        4.572188114226883e-12,
+        5.433951032196571e-12,
+        4.401257136521508e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 6.082700565457344e-09,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 7,
+      "donor": 2,
+      "component": "attention",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        1.6144212702795535e-12,
+        2.1722406859381316e-12,
+        3.756239243257742e-12,
+        3.1210695920075304e-12,
+        1.0328891604863277e-12,
+        2.4251791980872683e-12,
+        2.8673404796342172e-12,
+        1.3774698612648018e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.00019263275316916406,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 7,
+      "donor": 2,
+      "component": "attention",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        1.6136414036568847e-12,
+        2.165844760482205e-12,
+        3.062772041192985e-12,
+        2.9628413437954304e-12,
+        9.93752497825684e-13,
+        2.3911575844359767e-12,
+        2.905044694384573e-12,
+        1.9477019823355146e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 5.50062395632267e-09,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 7,
+      "donor": 2,
+      "component": "mlp",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        6.773906522511419e-12,
+        2.2875657531423732e-12,
+        6.16543665080127e-12,
+        3.596759608898159e-12,
+        2.904443612700147e-12,
+        3.750701572241555e-12,
+        3.996556124236106e-12,
+        3.5089760958006977e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.00028162842500023544,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 7,
+      "donor": 2,
+      "component": "mlp",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        8.106149432252074e-12,
+        3.0966177972518993e-12,
+        6.858808659915283e-12,
+        3.573588473748668e-12,
+        2.3965382629775878e-12,
+        4.311388485805923e-12,
+        3.996066064854142e-12,
+        3.53427031564435e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 5.704350769519806e-09,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 7,
+      "donor": 3,
+      "component": "attention",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        1.8035544845779183e-12,
+        2.5909435187598806e-12,
+        3.1811977097701005e-12,
+        2.7797059359152554e-12,
+        1.4079631557861738e-12,
+        3.13595200154837e-12,
+        1.0468671285748798e-12,
+        1.0330408403702585e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.00013611497706733644,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 7,
+      "donor": 3,
+      "component": "attention",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        1.8008602421792919e-12,
+        2.4719601365852384e-12,
+        3.0964634068625374e-12,
+        2.402425047093315e-12,
+        1.3574724027146101e-12,
+        3.518079924602624e-12,
+        1.864614148847088e-12,
+        1.0153774522569936e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 4.831235855817795e-09,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 7,
+      "donor": 3,
+      "component": "mlp",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        7.108500420238695e-12,
+        2.469544750985375e-12,
+        5.0750514901665156e-12,
+        6.784166544510084e-12,
+        2.9446471302985167e-12,
+        5.711322907664407e-12,
+        4.140319163903339e-12,
+        3.162440361664798e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.0003033778630197048,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 7,
+      "donor": 3,
+      "component": "mlp",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        7.728749931712464e-12,
+        2.4727184275846747e-12,
+        4.985480778207929e-12,
+        5.084455859810655e-12,
+        2.693631125441631e-12,
+        5.743462563184698e-12,
+        3.802973994743164e-12,
+        3.94554571306327e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 6.51925802230835e-09,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 7,
+      "donor": 4,
+      "component": "attention",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        5.12061660434826e-12,
+        2.101974410501084e-12,
+        3.514451533612184e-12,
+        3.7475118494501025e-12,
+        1.083049557155935e-12,
+        2.5561963570147617e-12,
+        6.13235753409852e-13,
+        1.997561838162909e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.0001440678897779435,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 7,
+      "donor": 4,
+      "component": "attention",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        4.8931505548799326e-12,
+        2.132497303741765e-12,
+        3.673868501086197e-12,
+        3.0122300053586626e-12,
+        1.2501760694380581e-12,
+        2.4817762862144876e-12,
+        1.6582642377305223e-12,
+        1.7729340131417137e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 4.802132025361061e-09,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 7,
+      "donor": 4,
+      "component": "mlp",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        6.46099406614864e-12,
+        2.30700267916939e-12,
+        4.760660615721335e-12,
+        2.0549686084725405e-12,
+        2.6028716942211316e-12,
+        5.939262536641676e-12,
+        3.0356880204029935e-12,
+        3.823789375412279e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.0003091856196988374,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 7,
+      "donor": 4,
+      "component": "mlp",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        8.146017714538711e-12,
+        2.9228353678328878e-12,
+        4.65247068301422e-12,
+        2.059731725456704e-12,
+        2.607883960864532e-12,
+        5.873853920618233e-12,
+        2.7098403816011585e-12,
+        3.861991889481109e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 4.220055416226387e-09,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 7,
+      "donor": 5,
+      "component": "attention",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        1.6624668221915107e-12,
+        2.09209342558192e-12,
+        3.0480793670323303e-12,
+        3.4367684479535976e-12,
+        1.4487029197790546e-12,
+        5.326763335977702e-12,
+        1.9177396216180087e-12,
+        2.349973731233246e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.00015788868768140674,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 7,
+      "donor": 5,
+      "component": "attention",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        1.313575225155017e-12,
+        2.27472229420711e-12,
+        3.2651279683465484e-12,
+        3.29331137013944e-12,
+        1.2800519108221997e-12,
+        3.927828114841381e-12,
+        1.9267812172152343e-12,
+        1.7383546858928955e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 6.344635039567947e-09,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 7,
+      "donor": 5,
+      "component": "mlp",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        8.048306812669104e-12,
+        2.303937422787339e-12,
+        7.1671258337902e-12,
+        5.341171949169166e-12,
+        2.7059140518537195e-12,
+        1.296581765564131e-11,
+        4.4983123129171965e-12,
+        3.65283411157824e-12
+      ],
+      "token_agreement": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.0003367448807694018,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 7,
+      "donor": 5,
+      "component": "mlp",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        7.802382004373776e-12,
+        2.355557372421546e-12,
+        7.0775525197463995e-12,
+        4.849713946403211e-12,
+        2.919699638309625e-12,
+        6.968542062835148e-12,
+        4.1720472562789546e-12,
+        3.67874827822412e-12
+      ],
+      "token_agreement": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 6.315531209111214e-09,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 7,
+      "donor": 6,
+      "component": "attention",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        5.1107325836630135e-12,
+        2.5288768475129064e-12,
+        2.942776014189241e-12,
+        4.169829845995787e-12,
+        1.7602747601555557e-12,
+        3.407729176965746e-12,
+        9.837442275714703e-13,
+        1.4551530553436054e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.00015762969269417226,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 7,
+      "donor": 6,
+      "component": "attention",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        5.167557354246455e-12,
+        2.554715120006712e-12,
+        2.9607562061773063e-12,
+        2.9600980954586076e-12,
+        1.8064898535397056e-12,
+        3.689650147908896e-12,
+        1.166941868656346e-12,
+        1.4486893672518986e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 5.4424162954092026e-09,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 7,
+      "donor": 6,
+      "component": "mlp",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        7.969007398411776e-12,
+        2.7735021310842933e-12,
+        6.677931645160395e-12,
+        4.685422622802138e-12,
+        2.500855859205453e-12,
+        5.275749889038783e-12,
+        3.708981472644313e-12,
+        4.090581172400132e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.0003090961545240134,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 7,
+      "donor": 6,
+      "component": "mlp",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        7.948755369191485e-12,
+        2.671061071976566e-12,
+        6.811044783727738e-12,
+        3.978743983584776e-12,
+        2.491169813836902e-12,
+        4.7472321212937985e-12,
+        4.159366427669564e-12,
+        4.046662744477958e-12
+      ],
+      "token_agreement": [
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 6.83940015733242e-09,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 7,
+      "donor": 7,
+      "component": "attention",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "token_agreement": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.0,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 7,
+      "donor": 7,
+      "component": "attention",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "token_agreement": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.0,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 7,
+      "donor": 7,
+      "component": "mlp",
+      "oracle_norm_matching": false,
+      "normalized_output_mse": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "token_agreement": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.0,
+      "unmatchable_tokens": 0
+    },
+    {
+      "recipient": 7,
+      "donor": 7,
+      "component": "mlp",
+      "oracle_norm_matching": true,
+      "normalized_output_mse": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "token_agreement": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "identity_max_error": 0.0,
+      "max_recipient_input_difference": 0.0,
+      "max_sequence_mean_update_norm_error": 0.0,
+      "unmatchable_tokens": 0
+    }
+  ],
+  "all_self_controls_exact": true,
+  "native_final_max_error": 0.0,
+  "contrasts": {
+    "mse_progress": {
+      "normalized_output_mse": {
+        "available": false,
+        "reason": "Two neighbors unavailable at boundary transition"
+      },
+      "token_agreement": {
+        "available": false,
+        "reason": "Two neighbors unavailable at boundary transition"
+      }
+    },
+    "argmax": {
+      "normalized_output_mse": {
+        "available": true,
+        "donors": [
+          0,
+          4,
+          5,
+          6,
+          7
+        ],
+        "per_sequence": [
+          -1.0011593875973446e-12,
+          -9.564755671514925e-15,
+          8.193318419558173e-13,
+          -1.5705541034360947e-12,
+          -4.3934067538511903e-13,
+          -1.7421359060215693e-12,
+          1.4595381218722447e-12,
+          1.0430766710436966e-12
+        ],
+        "mean": -1.8010102415498552e-13,
+        "sequence_bootstrap_95ci": [
+          -9.495348027277994e-13,
+          6.504241508451316e-13
+        ],
+        "sign": "positive means more transition-local MLP than attention disruption"
+      },
+      "token_agreement": {
+        "available": true,
+        "donors": [
+          0,
+          4,
+          5,
+          6,
+          7
+        ],
+        "per_sequence": [
+          0.0125,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mean": 0.0015625,
+        "sequence_bootstrap_95ci": [
+          0.0,
+          0.004687500000000001
+        ],
+        "sign": "positive means more transition-local MLP than attention disruption"
+      }
+    }
+  },
+  "limitations": [
+    "Interpret component comparisons only when endpoint fitting is adequate",
+    "Native intermediate heads are not calibrated semantic clocks",
+    "Bootstrap intervals condition on one checkpoint and fixed donors",
+    "Support geometry and dependence controls do not establish language exclusivity"
+  ]
+}

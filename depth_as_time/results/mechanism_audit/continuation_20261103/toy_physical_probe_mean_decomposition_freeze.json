@@ -1,0 +1,8 @@
+{
+  "reason": "Before pending222494 starts, separate orthogonal output mean shift from sample-varying deformation; primary metrics unchanged",
+  "source_sha256": {
+    "depth_as_time/toy/probe_matched_components.py": "fc9454322c4d0814ea3761a248aea57756b8464fb64af8fcaec5c534e0836361",
+    "depth_as_time/tests/test_matched_components.py": "74f99a90f04e9d76d3b64285f89f9a6c3668c90fe6cb661a04bf0db6e7c04dcb"
+  },
+  "validation": "Six focused tests passed including exact total=mean_shift+variation decomposition"
+}

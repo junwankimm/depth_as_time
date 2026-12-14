@@ -1,0 +1,95 @@
+{
+ "name": "owt_tied_struct_K12_pf_p4i5_s0",
+ "args": {
+  "teacher": "FMLM-B-OWT",
+  "variant": "tied_struct",
+  "K": null,
+  "split": 7,
+  "groups": "0-3,5-11|4",
+  "init": "0,5",
+  "log_every": 1000,
+  "tag": "_pf_p4i5_s0",
+  "steps": 150000,
+  "batch_size": 4,
+  "lr": 0.0001,
+  "warmup": 2000,
+  "ema": 0.999,
+  "lam": 1.0,
+  "eval_every": 25000,
+  "n_eval": 128,
+  "ckpt_every": 2000,
+  "ppl_model": "openai-community/gpt2-large",
+  "tokenizer": "openai-community/gpt2",
+  "seed": 0,
+  "out": "results/compress"
+ },
+ "init": [
+  0,
+  5
+ ],
+ "n_teacher": 169676626,
+ "n_student": 92998482,
+ "n_trainable": 15454208,
+ "log": [
+  {
+   "agree_teacher": 0.5628662109375,
+   "kl_teacher": 1.569393366575241,
+   "gen_ppl": 227.23109544014034,
+   "entropy": 4.659625928848982,
+   "gen_ppl_teacher": 169.72871328132481,
+   "entropy_teacher": 5.165729120373726,
+   "sample": "<|endoftext|>2 for government like (. or this so, \ufffd the I will be was \u2013 above the it but of the same\n\nBr. had have a a office of the. coming\ufffd the so one the the- how to what up at be when the I will not able to.",
+   "step": 25000
+  },
+  {
+   "agree_teacher": 0.5995712280273438,
+   "kl_teacher": 1.344197928905487,
+   "gen_ppl": 233.17719927389484,
+   "entropy": 4.75153961405158,
+   "gen_ppl_teacher": 169.72871328132481,
+   "entropy_teacher": 5.165729120373726,
+   "sample": "<|endoftext|> the for government like (and or this so, \ufffd the I will be an \u2013 above to it but of the same\n\n\nr. had have a a office of the police coming\ufffd the so one also in- how to will up at be when the I will not made to.",
+   "step": 50000
+  },
+  {
+   "agree_teacher": 0.6222305297851562,
+   "kl_teacher": 1.2083170115947723,
+   "gen_ppl": 230.17567524666916,
+   "entropy": 4.794013507664204,
+   "gen_ppl_teacher": 169.72871328132481,
+   "entropy_teacher": 5.165729120373726,
+   "sample": "<|endoftext|> am for government like withoutand or this so, \ufffd the I will be an \u2013 above to it but behind the same\n \ufffd policer. had have a 1 office of the.\u201d the so one also in- how to will up at the when the I will during made to.",
+   "step": 75000
+  },
+  {
+   "agree_teacher": 0.6473617553710938,
+   "kl_teacher": 1.0747646987438202,
+   "gen_ppl": 221.71603539474998,
+   "entropy": 4.839018855243921,
+   "gen_ppl_teacher": 169.72871328132481,
+   "entropy_teacher": 5.165729120373726,
+   "sample": "<|endoftext|> the for government like withoutand or this so, \u201cWe will be an away above to it but behind the same\n \ufffd.r. had have a be office of the. coming or the so one in the, how to will up at the when the I will not able to.",
+   "step": 100000
+  },
+  {
+   "agree_teacher": 0.6620941162109375,
+   "kl_teacher": 0.9831336289644241,
+   "gen_ppl": 213.99638781088845,
+   "entropy": 4.86297008022666,
+   "gen_ppl_teacher": 169.72871328132481,
+   "entropy_teacher": 5.165729120373726,
+   "sample": "<|endoftext|> the for government like withoutand or this so, \u201cWe will be an away above to it but behind the I\n U.r.\n have a be office of the.\u201d the so one in the, how to will up at the when the I will not able to.",
+   "step": 125000
+  },
+  {
+   "agree_teacher": 0.6761856079101562,
+   "kl_teacher": 0.9043954163789749,
+   "gen_ppl": 209.58062307143783,
+   "entropy": 4.886315770447254,
+   "gen_ppl_teacher": 169.72871328132481,
+   "entropy_teacher": 5.165729120373726,
+   "sample": "<|endoftext|> the for government like withoutand or this so, \u201cWe will be an away above to, but behind the I as U.r.\n have a be members of the.\u201d the so one in the, how to will up at least when the I will not able to.",
+   "step": 150000
+  }
+ ]
+}

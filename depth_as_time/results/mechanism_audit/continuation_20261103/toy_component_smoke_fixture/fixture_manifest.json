@@ -1,0 +1,7 @@
+{
+  "purpose": "Implementation smoke ONLY; intentionally underfit100step models",
+  "source_directories": {
+    "matched_joint_s0": "depth_as_time/results/mechanism_audit/continuation_20261103/toy_matched_smoke",
+    "raw_joint_sigma0.25_s0": "depth_as_time/results/mechanism_audit/continuation_20261103/toy_matched_mse_smoke"
+  }
+}

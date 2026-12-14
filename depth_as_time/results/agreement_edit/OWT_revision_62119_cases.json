@@ -1,0 +1,1457 @@
+[
+  {
+    "seq": 0,
+    "subject_index": 646,
+    "verb_index": 647,
+    "subject": "he",
+    "verb": "is",
+    "requested": "they",
+    "wanted": "are",
+    "original_tokens": [
+      "Ġto",
+      "Ġthat",
+      "Ġthat",
+      "Ġhe",
+      "Ġis",
+      "Ġpart",
+      "Ġon",
+      "Ġthe"
+    ],
+    "proposals": {
+      "original": "Ġbe",
+      "early": "Ġwhich",
+      "late": "Ġbe",
+      "early_sham": "Ġwhich",
+      "late_sham": "Ġbe"
+    }
+  },
+  {
+    "seq": 1,
+    "subject_index": 222,
+    "verb_index": 223,
+    "subject": "they",
+    "verb": "are",
+    "requested": "he",
+    "wanted": "is",
+    "original_tokens": [
+      "Ġmore",
+      "Ġbooks",
+      ",",
+      "Ġthey",
+      "Ġare",
+      "Ġthe",
+      "Ġgame",
+      "Ġof"
+    ],
+    "proposals": {
+      "original": "Ġunder",
+      "early": "Ġplays",
+      "late": "Ġunder",
+      "early_sham": "Ġunder",
+      "late_sham": "Ġunder"
+    }
+  },
+  {
+    "seq": 2,
+    "subject_index": 1007,
+    "verb_index": 1008,
+    "subject": "they",
+    "verb": "were",
+    "requested": "he",
+    "wanted": "was",
+    "original_tokens": [
+      "Ġwhence",
+      "Ġher",
+      "Ġas",
+      "Ġthey",
+      "Ġwere",
+      "Ġtaking",
+      ".",
+      "Ċ"
+    ],
+    "proposals": {
+      "original": "Ġline",
+      "early": "Ġwould",
+      "late": "Ġline",
+      "early_sham": "Ġwould",
+      "late_sham": "Ġline"
+    }
+  },
+  {
+    "seq": 3,
+    "subject_index": 495,
+    "verb_index": 496,
+    "subject": "it",
+    "verb": "has",
+    "requested": "they",
+    "wanted": "have",
+    "original_tokens": [
+      "ĠAt",
+      "el",
+      ",",
+      "Ġit",
+      "Ġhas",
+      "Ġcome",
+      "Ġon",
+      "Ġwhether"
+    ],
+    "proposals": {
+      "original": "Ġyoung",
+      "early": "Ġyoung",
+      "late": "Ġyoung",
+      "early_sham": "Ġread",
+      "late_sham": "Ġyoung"
+    }
+  },
+  {
+    "seq": 4,
+    "subject_index": 43,
+    "verb_index": 44,
+    "subject": "it",
+    "verb": "is",
+    "requested": "they",
+    "wanted": "are",
+    "original_tokens": [
+      "Ġsaid",
+      "Ġto",
+      "Ġrealize",
+      "Ġit",
+      "Ġis",
+      "Ġstill",
+      "Ġmade",
+      "."
+    ],
+    "proposals": {
+      "original": "Ġaround",
+      "early": "Ġaround",
+      "late": "Ġaround",
+      "early_sham": "Ġwho",
+      "late_sham": "Ġaround"
+    }
+  },
+  {
+    "seq": 5,
+    "subject_index": 846,
+    "verb_index": 847,
+    "subject": "it",
+    "verb": "has",
+    "requested": "they",
+    "wanted": "have",
+    "original_tokens": [
+      ";",
+      "Ġ(",
+      "if",
+      "Ġit",
+      "Ġhas",
+      "Ġnot",
+      "Ġthe",
+      "Ġand"
+    ],
+    "proposals": {
+      "original": "Ġand",
+      "early": "Ġhand",
+      "late": "Ġand",
+      "early_sham": "Ġdoes",
+      "late_sham": "Ġand"
+    }
+  },
+  {
+    "seq": 6,
+    "subject_index": 770,
+    "verb_index": 771,
+    "subject": "we",
+    "verb": "are",
+    "requested": "he",
+    "wanted": "is",
+    "original_tokens": [
+      "Ċ",
+      "Ċ",
+      "Here",
+      "Ġwe",
+      "Ġare",
+      "Ġleft",
+      "Ġbut",
+      "Ġboth"
+    ],
+    "proposals": {
+      "original": "Ġnow",
+      "early": "Ġis",
+      "late": "Ġis",
+      "early_sham": "Ġwere",
+      "late_sham": "Ġwere"
+    }
+  },
+  {
+    "seq": 7,
+    "subject_index": 808,
+    "verb_index": 809,
+    "subject": "he",
+    "verb": "was",
+    "requested": "they",
+    "wanted": "were",
+    "original_tokens": [
+      "Ġthe",
+      "Ġpast",
+      "Ġthat",
+      "Ġhe",
+      "Ġwas",
+      "Ġafter",
+      "ĠWashington",
+      "."
+    ],
+    "proposals": {
+      "original": "ľ",
+      "early": "Ġwere",
+      "late": "ľ",
+      "early_sham": "ľ",
+      "late_sham": "ľ"
+    }
+  },
+  {
+    "seq": 8,
+    "subject_index": 233,
+    "verb_index": 234,
+    "subject": "he",
+    "verb": "has",
+    "requested": "they",
+    "wanted": "have",
+    "original_tokens": [
+      ",",
+      "Ġalmost",
+      "Ġeveryone",
+      "Ġhe",
+      "Ġhas",
+      "Ġalready",
+      "Ġa",
+      "Ġway"
+    ],
+    "proposals": {
+      "original": "Ġwas",
+      "early": "Ġwas",
+      "late": "Ġwas",
+      "early_sham": "Ġwas",
+      "late_sham": "Ġwas"
+    }
+  },
+  {
+    "seq": 9,
+    "subject_index": 648,
+    "verb_index": 649,
+    "subject": "he",
+    "verb": "is",
+    "requested": "they",
+    "wanted": "are",
+    "original_tokens": [
+      "man",
+      ",",
+      "Ġbut",
+      "Ġhe",
+      "Ġis",
+      "Ġin",
+      "Ġthe",
+      "Ġpast"
+    ],
+    "proposals": {
+      "original": "Ġwas",
+      "early": "Ġwas",
+      "late": "Ġwas",
+      "early_sham": "Ġwas",
+      "late_sham": "Ġwas"
+    }
+  },
+  {
+    "seq": 10,
+    "subject_index": 484,
+    "verb_index": 485,
+    "subject": "it",
+    "verb": "was",
+    "requested": "they",
+    "wanted": "were",
+    "original_tokens": [
+      "Ġother",
+      ",",
+      "Ġbut",
+      "Ġit",
+      "Ġwas",
+      "Ġclose",
+      "Ġto",
+      "Ġtalk"
+    ],
+    "proposals": {
+      "original": "Ġhas",
+      "early": ".",
+      "late": "Ġhas",
+      "early_sham": "Ġhas",
+      "late_sham": "Ġhas"
+    }
+  },
+  {
+    "seq": 11,
+    "subject_index": 821,
+    "verb_index": 822,
+    "subject": "they",
+    "verb": "are",
+    "requested": "he",
+    "wanted": "is",
+    "original_tokens": [
+      "Ġfinding",
+      "Ġout",
+      "Ġwell",
+      "Ġthey",
+      "Ġare",
+      "Ġable",
+      "Ġand",
+      "Ġis"
+    ],
+    "proposals": {
+      "original": "Ġwere",
+      "early": "being",
+      "late": "Ġwere",
+      "early_sham": "Ġwere",
+      "late_sham": "Ġwere"
+    }
+  },
+  {
+    "seq": 12,
+    "subject_index": 848,
+    "verb_index": 849,
+    "subject": "he",
+    "verb": "was",
+    "requested": "they",
+    "wanted": "were",
+    "original_tokens": [
+      "Ġmodern",
+      "Ġlook",
+      ",",
+      "Ġhe",
+      "Ġwas",
+      "Ġregarded",
+      "Ġas",
+      "Ġa"
+    ],
+    "proposals": {
+      "original": "Ġsees",
+      "early": "-",
+      "late": "Ġhad",
+      "early_sham": "-",
+      "late_sham": "Ġsees"
+    }
+  },
+  {
+    "seq": 13,
+    "subject_index": 848,
+    "verb_index": 849,
+    "subject": "it",
+    "verb": "is",
+    "requested": "they",
+    "wanted": "are",
+    "original_tokens": [
+      "Ġpower",
+      ",",
+      "Ġand",
+      "Ġit",
+      "Ġis",
+      "Ġa",
+      "Ġgood",
+      "Ġidea"
+    ],
+    "proposals": {
+      "original": "Ġbut",
+      "early": "Ġbut",
+      "late": "Ġbut",
+      "early_sham": "Ġbut",
+      "late_sham": "Ġbut"
+    }
+  },
+  {
+    "seq": 14,
+    "subject_index": 42,
+    "verb_index": 43,
+    "subject": "we",
+    "verb": "are",
+    "requested": "he",
+    "wanted": "is",
+    "original_tokens": [
+      "Ġpeople",
+      ".",
+      "ĠAll",
+      "Ġwe",
+      "Ġare",
+      "Ġused",
+      "Ġto",
+      "Ġseeing"
+    ],
+    "proposals": {
+      "original": "'re",
+      "early": "Ġwants",
+      "late": "'re",
+      "early_sham": "Ġthey",
+      "late_sham": "'re"
+    }
+  },
+  {
+    "seq": 15,
+    "subject_index": 563,
+    "verb_index": 564,
+    "subject": "they",
+    "verb": "are",
+    "requested": "he",
+    "wanted": "is",
+    "original_tokens": [
+      "Ġyears",
+      "Ġfor",
+      "Ġwhom",
+      "Ġthey",
+      "Ġare",
+      "Ġin",
+      "Ġpublic",
+      "."
+    ],
+    "proposals": {
+      "original": "Ġheld",
+      "early": "Ġheld",
+      "late": "Ġheld",
+      "early_sham": "Ġheld",
+      "late_sham": "Ġheld"
+    }
+  },
+  {
+    "seq": 17,
+    "subject_index": 859,
+    "verb_index": 860,
+    "subject": "he",
+    "verb": "was",
+    "requested": "they",
+    "wanted": "were",
+    "original_tokens": [
+      "And",
+      "Ġoff",
+      ",",
+      "Ġhe",
+      "Ġwas",
+      "Ġlike",
+      ":",
+      "ĠâĢ"
+    ],
+    "proposals": {
+      "original": "Ġwere",
+      "early": "Ġwere",
+      "late": "Ġwere",
+      "early_sham": "Ġis",
+      "late_sham": "Ġwere"
+    }
+  },
+  {
+    "seq": 19,
+    "subject_index": 5,
+    "verb_index": 6,
+    "subject": "we",
+    "verb": "have",
+    "requested": "he",
+    "wanted": "has",
+    "original_tokens": [
+      "Ġto",
+      "Ġthe",
+      "Ġrole",
+      "Ġwe",
+      "Ġhave",
+      "Ġcontributed",
+      "Ġto",
+      "Ġall"
+    ],
+    "proposals": {
+      "original": "Ġcould",
+      "early": "Ġbe",
+      "late": "Ġcould",
+      "early_sham": "Ġbe",
+      "late_sham": "Ġcould"
+    }
+  },
+  {
+    "seq": 21,
+    "subject_index": 151,
+    "verb_index": 152,
+    "subject": "it",
+    "verb": "was",
+    "requested": "they",
+    "wanted": "were",
+    "original_tokens": [
+      "Ġfour",
+      "Ġout",
+      ",",
+      "Ġit",
+      "Ġwas",
+      "Ġhas",
+      "Ġan",
+      "Ġis"
+    ],
+    "proposals": {
+      "original": "Ġthat",
+      "early": "Ġth",
+      "late": "Ġthat",
+      "early_sham": "'ll",
+      "late_sham": "Ġthat"
+    }
+  },
+  {
+    "seq": 22,
+    "subject_index": 372,
+    "verb_index": 373,
+    "subject": "he",
+    "verb": "was",
+    "requested": "they",
+    "wanted": "were",
+    "original_tokens": [
+      "ľ",
+      "I",
+      "Ġthought",
+      "Ġhe",
+      "Ġwas",
+      "Ġgood",
+      "Ġfor",
+      "Ġme"
+    ],
+    "proposals": {
+      "original": "Ġlooked",
+      "early": "Ġlooked",
+      "late": "Ġlooked",
+      "early_sham": "Ġgood",
+      "late_sham": "Ġlooked"
+    }
+  },
+  {
+    "seq": 23,
+    "subject_index": 396,
+    "verb_index": 397,
+    "subject": "it",
+    "verb": "was",
+    "requested": "they",
+    "wanted": "were",
+    "original_tokens": [
+      "Ġthese",
+      "Ġjust",
+      "Ġthough",
+      "Ġit",
+      "Ġwas",
+      "Ġon",
+      "Ġa",
+      "Ġscale"
+    ],
+    "proposals": {
+      "original": "ed",
+      "early": "Ġheld",
+      "late": "ed",
+      "early_sham": "ed",
+      "late_sham": "ed"
+    }
+  },
+  {
+    "seq": 24,
+    "subject_index": 229,
+    "verb_index": 230,
+    "subject": "it",
+    "verb": "has",
+    "requested": "they",
+    "wanted": "have",
+    "original_tokens": [
+      "Ġany",
+      "Ġgiven",
+      "Ġthat",
+      "Ġit",
+      "Ġhas",
+      "Ġtaken",
+      "Ġthe",
+      "Ġpeople"
+    ],
+    "proposals": {
+      "original": "Ġto",
+      "early": "Ġwould",
+      "late": "Ġto",
+      "early_sham": "Ġwould",
+      "late_sham": "Ġto"
+    }
+  },
+  {
+    "seq": 25,
+    "subject_index": 201,
+    "verb_index": 203,
+    "subject": "he",
+    "verb": "has",
+    "requested": "they",
+    "wanted": "have",
+    "original_tokens": [
+      "ĠB",
+      ":",
+      "ĠYes",
+      "Ġhe",
+      "Ġnever",
+      "Ġhas",
+      "Ġbeen",
+      "Ġgood",
+      "Ġin"
+    ],
+    "proposals": {
+      "original": "Ġbe",
+      "early": "Ġhave",
+      "late": "Ġhave",
+      "early_sham": "Ġhave",
+      "late_sham": "Ġhave"
+    }
+  },
+  {
+    "seq": 26,
+    "subject_index": 307,
+    "verb_index": 308,
+    "subject": "we",
+    "verb": "are",
+    "requested": "he",
+    "wanted": "is",
+    "original_tokens": [
+      "Ġof",
+      "Ġher",
+      "Ġand",
+      "Ġwe",
+      "Ġare",
+      "Ġassociated",
+      "Ġwith",
+      "Ġand"
+    ],
+    "proposals": {
+      "original": "Ġnow",
+      "early": "Ġnow",
+      "late": "Ġnow",
+      "early_sham": "Ġwere",
+      "late_sham": "Ġnow"
+    }
+  },
+  {
+    "seq": 27,
+    "subject_index": 855,
+    "verb_index": 856,
+    "subject": "it",
+    "verb": "was",
+    "requested": "they",
+    "wanted": "were",
+    "original_tokens": [
+      "Ġme",
+      "Ġway",
+      "\"",
+      "Ġit",
+      "Ġwas",
+      "Ġso",
+      "Ġdifferent",
+      "Ġagainst"
+    ],
+    "proposals": {
+      "original": "Ġlaw",
+      "early": "Ġlaw",
+      "late": "Ġlaw",
+      "early_sham": "Ġlaw",
+      "late_sham": "Ġlaw"
+    }
+  },
+  {
+    "seq": 28,
+    "subject_index": 236,
+    "verb_index": 237,
+    "subject": "it",
+    "verb": "has",
+    "requested": "they",
+    "wanted": "have",
+    "original_tokens": [
+      "Ġone",
+      "Ġon",
+      "Ġwhat",
+      "Ġit",
+      "Ġhas",
+      "Ġis",
+      ",",
+      "Ġ$"
+    ],
+    "proposals": {
+      "original": "Ġmeans",
+      "early": "Ġfor",
+      "late": "Ġfor",
+      "early_sham": "Ġfor",
+      "late_sham": "Ġfor"
+    }
+  },
+  {
+    "seq": 29,
+    "subject_index": 99,
+    "verb_index": 100,
+    "subject": "it",
+    "verb": "was",
+    "requested": "they",
+    "wanted": "were",
+    "original_tokens": [
+      "Ġproceed",
+      ".",
+      "ĠAnd",
+      "Ġit",
+      "Ġwas",
+      "Ġjust",
+      "Ġinto",
+      "Ġkind"
+    ],
+    "proposals": {
+      "original": "Ġgets",
+      "early": "Ġcan",
+      "late": "Ġcan",
+      "early_sham": "Ġcan",
+      "late_sham": "Ġcan"
+    }
+  },
+  {
+    "seq": 30,
+    "subject_index": 171,
+    "verb_index": 172,
+    "subject": "they",
+    "verb": "were",
+    "requested": "he",
+    "wanted": "was",
+    "original_tokens": [
+      "000",
+      "Ġand",
+      "Ġif",
+      "Ġthey",
+      "Ġwere",
+      "Ġfour",
+      "Ġso",
+      "ĠâĢ"
+    ],
+    "proposals": {
+      "original": "ĠThis",
+      "early": "ĠThis",
+      "late": "ĠThis",
+      "early_sham": "ĠThis",
+      "late_sham": "ĠThis"
+    }
+  },
+  {
+    "seq": 31,
+    "subject_index": 824,
+    "verb_index": 825,
+    "subject": "it",
+    "verb": "is",
+    "requested": "they",
+    "wanted": "are",
+    "original_tokens": [
+      "-",
+      "ism",
+      ",",
+      "Ġit",
+      "Ġis",
+      "Ġthe",
+      "ĠEast",
+      "Ġand"
+    ],
+    "proposals": {
+      "original": "ĠAmerican",
+      "early": "ĠAmerican",
+      "late": "ĠAmerican",
+      "early_sham": "Ġsaid",
+      "late_sham": "ĠAmerican"
+    }
+  },
+  {
+    "seq": 32,
+    "subject_index": 501,
+    "verb_index": 502,
+    "subject": "they",
+    "verb": "have",
+    "requested": "he",
+    "wanted": "has",
+    "original_tokens": [
+      "Ġare",
+      "Ġalso",
+      ".",
+      "Ġthey",
+      "Ġhave",
+      "Ġin",
+      "Ġfederal",
+      "Ġfunding"
+    ],
+    "proposals": {
+      "original": "Ġmoney",
+      "early": "Ġpaid",
+      "late": "Ġmoney",
+      "early_sham": "Ġmoney",
+      "late_sham": "Ġmoney"
+    }
+  },
+  {
+    "seq": 35,
+    "subject_index": 197,
+    "verb_index": 198,
+    "subject": "we",
+    "verb": "are",
+    "requested": "he",
+    "wanted": "is",
+    "original_tokens": [
+      "The",
+      "Ġlesson",
+      "Ġthat",
+      "Ġwe",
+      "Ġare",
+      "Ġaction",
+      "Ġwas",
+      "Ġa"
+    ],
+    "proposals": {
+      "original": "Ġwere",
+      "early": "Ġwanted",
+      "late": "Ġknew",
+      "early_sham": "Ġwere",
+      "late_sham": "Ġwere"
+    }
+  },
+  {
+    "seq": 36,
+    "subject_index": 824,
+    "verb_index": 825,
+    "subject": "she",
+    "verb": "was",
+    "requested": "they",
+    "wanted": "were",
+    "original_tokens": [
+      "Ġshowed",
+      "Ġthat",
+      "Ġeverything",
+      "Ġshe",
+      "Ġwas",
+      "Ġdone",
+      ",",
+      "Ġwhich"
+    ],
+    "proposals": {
+      "original": "Ġabout",
+      "early": "Ġabout",
+      "late": "Ġabout",
+      "early_sham": "Ġabout",
+      "late_sham": "Ġabout"
+    }
+  },
+  {
+    "seq": 37,
+    "subject_index": 178,
+    "verb_index": 179,
+    "subject": "it",
+    "verb": "was",
+    "requested": "they",
+    "wanted": "were",
+    "original_tokens": [
+      "Ġstill",
+      ".",
+      "ĠSo",
+      "Ġit",
+      "Ġwas",
+      "Ġa",
+      "Ġbit",
+      "Ġbetter"
+    ],
+    "proposals": {
+      "original": "-",
+      "early": "Ġwanted",
+      "late": "-",
+      "early_sham": "-",
+      "late_sham": "-"
+    }
+  },
+  {
+    "seq": 39,
+    "subject_index": 573,
+    "verb_index": 574,
+    "subject": "it",
+    "verb": "was",
+    "requested": "they",
+    "wanted": "were",
+    "original_tokens": [
+      "Ġthat",
+      "Ġnothing",
+      "Ġtake",
+      "Ġit",
+      "Ġwas",
+      "Ġright",
+      "Ġto",
+      "ĠâĢĶ"
+    ],
+    "proposals": {
+      "original": "Ġby",
+      "early": "Ġwere",
+      "late": "Ġby",
+      "early_sham": "Ġdid",
+      "late_sham": "Ġby"
+    }
+  },
+  {
+    "seq": 41,
+    "subject_index": 407,
+    "verb_index": 408,
+    "subject": "they",
+    "verb": "are",
+    "requested": "he",
+    "wanted": "is",
+    "original_tokens": [
+      "Ġwill",
+      "Ġsee",
+      "Ġthat",
+      "Ġthey",
+      "Ġare",
+      "Ġabout",
+      "Ġnot",
+      "-"
+    ],
+    "proposals": {
+      "original": "Ġtalk",
+      "early": "Ġcan",
+      "late": "Ġcan",
+      "early_sham": "Ġtalk",
+      "late_sham": "Ġtalk"
+    }
+  },
+  {
+    "seq": 42,
+    "subject_index": 363,
+    "verb_index": 364,
+    "subject": "he",
+    "verb": "was",
+    "requested": "they",
+    "wanted": "were",
+    "original_tokens": [
+      "Ġremember",
+      "Ġthat",
+      "Ġthat",
+      "Ġhe",
+      "Ġwas",
+      "Ġthere",
+      "Ġbefore",
+      "Ġthe"
+    ],
+    "proposals": {
+      "original": "Ġthat",
+      "early": "Ġthat",
+      "late": "Ġthat",
+      "early_sham": "Ġthat",
+      "late_sham": "Ġthat"
+    }
+  },
+  {
+    "seq": 43,
+    "subject_index": 674,
+    "verb_index": 675,
+    "subject": "it",
+    "verb": "was",
+    "requested": "they",
+    "wanted": "were",
+    "original_tokens": [
+      "Ġyou",
+      "Ġfelt",
+      "Ġlike",
+      "Ġit",
+      "Ġwas",
+      "Ġreferring",
+      "Ġto",
+      "Ġthe"
+    ],
+    "proposals": {
+      "original": "s",
+      "early": "s",
+      "late": "s",
+      "early_sham": "s",
+      "late_sham": "s"
+    }
+  },
+  {
+    "seq": 44,
+    "subject_index": 608,
+    "verb_index": 609,
+    "subject": "it",
+    "verb": "is",
+    "requested": "they",
+    "wanted": "are",
+    "original_tokens": [
+      "ch",
+      "Ġneed",
+      "Ġand",
+      "Ġit",
+      "Ġis",
+      "Ġonly",
+      "Ġfor",
+      "Ġthe"
+    ],
+    "proposals": {
+      "original": "'s",
+      "early": "Ġaircraft",
+      "late": "Ġvehicles",
+      "early_sham": "Ġequipment",
+      "late_sham": "'s"
+    }
+  },
+  {
+    "seq": 45,
+    "subject_index": 775,
+    "verb_index": 776,
+    "subject": "he",
+    "verb": "is",
+    "requested": "they",
+    "wanted": "are",
+    "original_tokens": [
+      "Ċ",
+      "One",
+      "Ġof",
+      "Ġhe",
+      "Ġis",
+      "Ġto",
+      "Ġa",
+      "Ġit"
+    ],
+    "proposals": {
+      "original": "Ġgo",
+      "early": "Ġgo",
+      "late": "Ġgo",
+      "early_sham": "Ġgo",
+      "late_sham": "Ġgo"
+    }
+  },
+  {
+    "seq": 46,
+    "subject_index": 419,
+    "verb_index": 420,
+    "subject": "he",
+    "verb": "has",
+    "requested": "they",
+    "wanted": "have",
+    "original_tokens": [
+      "Ġgone",
+      ",",
+      "Ġthough",
+      "Ġhe",
+      "Ġhas",
+      "Ġand",
+      "âĢ",
+      "Ġwill"
+    ],
+    "proposals": {
+      "original": "Ġknows",
+      "early": "Ġfake",
+      "late": "Ġlies",
+      "early_sham": "time",
+      "late_sham": "Ġknows"
+    }
+  },
+  {
+    "seq": 47,
+    "subject_index": 765,
+    "verb_index": 766,
+    "subject": "it",
+    "verb": "is",
+    "requested": "they",
+    "wanted": "are",
+    "original_tokens": [
+      "âĢ",
+      "Ġtop",
+      "Ġof",
+      "Ġit",
+      "Ġis",
+      "Ġnot",
+      "Ġto",
+      "Ġmention"
+    ],
+    "proposals": {
+      "original": "Ġare",
+      "early": "Ġare",
+      "late": "Ġare",
+      "early_sham": "Ġare",
+      "late_sham": "Ġare"
+    }
+  },
+  {
+    "seq": 48,
+    "subject_index": 160,
+    "verb_index": 161,
+    "subject": "we",
+    "verb": "are",
+    "requested": "he",
+    "wanted": "is",
+    "original_tokens": [
+      "Ġfront",
+      "Ġof",
+      "Ġthat",
+      "Ġwe",
+      "Ġare",
+      "Ġtalking",
+      "Ġabout",
+      "Ġwhen"
+    ],
+    "proposals": {
+      "original": "Ġhave",
+      "early": "'s",
+      "late": "Ġone",
+      "early_sham": "Ġhave",
+      "late_sham": "Ġhave"
+    }
+  },
+  {
+    "seq": 49,
+    "subject_index": 339,
+    "verb_index": 340,
+    "subject": "he",
+    "verb": "is",
+    "requested": "they",
+    "wanted": "are",
+    "original_tokens": [
+      "Ġformer",
+      ",",
+      "Ġand",
+      "Ġhe",
+      "Ġis",
+      "Ġready",
+      "Ġto",
+      "Ġcontinue"
+    ],
+    "proposals": {
+      "original": "Ġwas",
+      "early": "Ġit",
+      "late": "Ġwas",
+      "early_sham": "Ġgot",
+      "late_sham": "Ġwas"
+    }
+  },
+  {
+    "seq": 50,
+    "subject_index": 209,
+    "verb_index": 210,
+    "subject": "it",
+    "verb": "was",
+    "requested": "they",
+    "wanted": "were",
+    "original_tokens": [
+      "Ġfor",
+      "Ġmost",
+      "Ġthought",
+      "Ġit",
+      "Ġwas",
+      ",",
+      "Ġin",
+      "Ġfact"
+    ],
+    "proposals": {
+      "original": "Ġown",
+      "early": "Ġown",
+      "late": "Ġown",
+      "early_sham": "Ġown",
+      "late_sham": "Ġown"
+    }
+  },
+  {
+    "seq": 51,
+    "subject_index": 1021,
+    "verb_index": 1022,
+    "subject": "it",
+    "verb": "has",
+    "requested": "they",
+    "wanted": "have",
+    "original_tokens": [
+      "Ġhead",
+      "Ġ(",
+      "h",
+      "Ġit",
+      "Ġhas",
+      "<|endoftext|>"
+    ],
+    "proposals": {
+      "original": "Ġthat",
+      "early": "Ġthat",
+      "late": "Ġthat",
+      "early_sham": "Ġthat",
+      "late_sham": "Ġthat"
+    }
+  },
+  {
+    "seq": 52,
+    "subject_index": 1010,
+    "verb_index": 1011,
+    "subject": "it",
+    "verb": "is",
+    "requested": "they",
+    "wanted": "are",
+    "original_tokens": [
+      "Ġif",
+      "Ġfull",
+      ",",
+      "Ġit",
+      "Ġis",
+      "Ġnot",
+      "Ġwill",
+      "Ġbe"
+    ],
+    "proposals": {
+      "original": "en",
+      "early": "Ġlikely",
+      "late": "en",
+      "early_sham": "en",
+      "late_sham": "en"
+    }
+  },
+  {
+    "seq": 53,
+    "subject_index": 285,
+    "verb_index": 286,
+    "subject": "we",
+    "verb": "are",
+    "requested": "he",
+    "wanted": "is",
+    "original_tokens": [
+      ".",
+      "ĠThe",
+      "Ġformer",
+      "Ġwe",
+      "Ġare",
+      "Ġhow",
+      "Ġthe",
+      "ĠUS"
+    ],
+    "proposals": {
+      "original": "Ġlike",
+      "early": "Ġreceived",
+      "late": "Ġis",
+      "early_sham": "Ġwere",
+      "late_sham": "Ġwere"
+    }
+  },
+  {
+    "seq": 54,
+    "subject_index": 270,
+    "verb_index": 271,
+    "subject": "they",
+    "verb": "were",
+    "requested": "he",
+    "wanted": "was",
+    "original_tokens": [
+      "Ġwhat",
+      "Ġnot",
+      "Ġwhen",
+      "Ġthey",
+      "Ġwere",
+      "Ġasked",
+      "Ġof",
+      "Ġyour"
+    ],
+    "proposals": {
+      "original": "Ġdid",
+      "early": ",",
+      "late": "Ġdid",
+      "early_sham": "Ġeven",
+      "late_sham": "Ġdid"
+    }
+  },
+  {
+    "seq": 55,
+    "subject_index": 816,
+    "verb_index": 817,
+    "subject": "it",
+    "verb": "has",
+    "requested": "they",
+    "wanted": "have",
+    "original_tokens": [
+      "ĠWashington",
+      ",",
+      "Ġas",
+      "Ġit",
+      "Ġhas",
+      "Ġdone",
+      ",",
+      "Ġin"
+    ],
+    "proposals": {
+      "original": "Ġmade",
+      "early": "Ġmade",
+      "late": "Ġmade",
+      "early_sham": "Ġmade",
+      "late_sham": "Ġmade"
+    }
+  },
+  {
+    "seq": 56,
+    "subject_index": 17,
+    "verb_index": 18,
+    "subject": "they",
+    "verb": "are",
+    "requested": "he",
+    "wanted": "is",
+    "original_tokens": [
+      "Ġnot",
+      "Ġhowever",
+      ",",
+      "Ġthey",
+      "Ġare",
+      "Ġaware",
+      "Ġof",
+      "Ġthe"
+    ],
+    "proposals": {
+      "original": "Ġboth",
+      "early": "Ġ90",
+      "late": "Ġthe",
+      "early_sham": "Ġboth",
+      "late_sham": "Ġboth"
+    }
+  },
+  {
+    "seq": 57,
+    "subject_index": 801,
+    "verb_index": 802,
+    "subject": "it",
+    "verb": "was",
+    "requested": "they",
+    "wanted": "were",
+    "original_tokens": [
+      "Ġopen",
+      "Ġletter",
+      ",",
+      "Ġit",
+      "Ġwas",
+      "?",
+      "Ċ",
+      "Ċ"
+    ],
+    "proposals": {
+      "original": "Ġnow",
+      "early": "Ġnow",
+      "late": "Ġnow",
+      "early_sham": "Ġnow",
+      "late_sham": "Ġnow"
+    }
+  },
+  {
+    "seq": 58,
+    "subject_index": 728,
+    "verb_index": 729,
+    "subject": "it",
+    "verb": "is",
+    "requested": "they",
+    "wanted": "are",
+    "original_tokens": [
+      "Ġwill",
+      ",",
+      "Ġsaying",
+      "Ġit",
+      "Ġis",
+      "ĠâĢ",
+      "ľ",
+      "s"
+    ],
+    "proposals": {
+      "original": "Ġthe",
+      "early": "Ġwho",
+      "late": "Ġthe",
+      "early_sham": "Ġshould",
+      "late_sham": "Ġthe"
+    }
+  },
+  {
+    "seq": 60,
+    "subject_index": 181,
+    "verb_index": 182,
+    "subject": "they",
+    "verb": "have",
+    "requested": "he",
+    "wanted": "has",
+    "original_tokens": [
+      "Ċ",
+      "There",
+      "Ġis",
+      "Ġthey",
+      "Ġhave",
+      "Ġto",
+      "Ġsaid",
+      "Ġto"
+    ],
+    "proposals": {
+      "original": "Ġdeal",
+      "early": "Ġdeal",
+      "late": "Ġdeal",
+      "early_sham": "Ġdeal",
+      "late_sham": "Ġdeal"
+    }
+  },
+  {
+    "seq": 61,
+    "subject_index": 297,
+    "verb_index": 298,
+    "subject": "he",
+    "verb": "is",
+    "requested": "they",
+    "wanted": "are",
+    "original_tokens": [
+      "Ġof",
+      "Ġevents",
+      "Ġas",
+      "Ġhe",
+      "Ġis",
+      "Ġbeing",
+      "Ġwatched",
+      ":"
+    ],
+    "proposals": {
+      "original": "Ġas",
+      "early": "Ġas",
+      "late": "Ġas",
+      "early_sham": "Ġas",
+      "late_sham": "Ġas"
+    }
+  },
+  {
+    "seq": 62,
+    "subject_index": 70,
+    "verb_index": 71,
+    "subject": "they",
+    "verb": "are",
+    "requested": "he",
+    "wanted": "is",
+    "original_tokens": [
+      "Ġthan",
+      ";",
+      "Ġwhere",
+      "Ġthey",
+      "Ġare",
+      "Ġno",
+      "Ġmany",
+      "Ġof"
+    ],
+    "proposals": {
+      "original": "Ġin",
+      "early": "Ġin",
+      "late": "Ġin",
+      "early_sham": "Ŀ",
+      "late_sham": "Ġin"
+    }
+  },
+  {
+    "seq": 63,
+    "subject_index": 623,
+    "verb_index": 624,
+    "subject": "it",
+    "verb": "is",
+    "requested": "they",
+    "wanted": "are",
+    "original_tokens": [
+      "Ċ",
+      "And",
+      ",",
+      "Ġit",
+      "Ġis",
+      "Ġa",
+      "Ġmatter",
+      "Ġthat"
+    ],
+    "proposals": {
+      "original": "Ġhad",
+      "early": "Ġhad",
+      "late": "Ġhad",
+      "early_sham": "Ġhad",
+      "late_sham": "Ġhad"
+    }
+  }
+]

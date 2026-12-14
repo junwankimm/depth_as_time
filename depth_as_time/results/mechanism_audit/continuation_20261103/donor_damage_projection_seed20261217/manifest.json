@@ -1,0 +1,29 @@
+{
+  "specs": [
+    {
+      "teacher": "FMLM-B-LM1B",
+      "donor": 5,
+      "transition": 6,
+      "n_samples": 64
+    },
+    {
+      "teacher": "FMLM-B-OWT",
+      "donor": 3,
+      "transition": 4,
+      "n_samples": 32
+    }
+  ],
+  "seed": 20261217,
+  "batch_size": 2,
+  "source_sha256": {
+    "/ddn/scratch/nyu/awg4562/flm/depth_as_time/probe_donor_damage.py": "6ba43711207cd30f18796131e89bd16dbd20283586f2a13ba60e4a47a914dcf4",
+    "/ddn/scratch/nyu/awg4562/flm/depth_as_time/lens.py": "407f995242c755c0a8d1333f3708c8529922ef510608477a00485aea4458ae53",
+    "/ddn/scratch/nyu/awg4562/flm/models/dit.py": "a5deb76947fa3c31d21e264e10591f504be1c987bc54b98553059f556648ba7a",
+    "/ddn/scratch/nyu/awg4562/flm/utils.py": "48f36bc07d4887be87e43ab0961e79939d3af03495c1863dc4098e4ceba52e53"
+  },
+  "selection": "Highest mean KL among all nonself recipients; exact ties lowest recipient index. No training authorized by this ranking.",
+  "intervention": "Only donor .mlp; recipient norm2/AdaLN/attention unchanged; no norm matching",
+  "torch_version": "2.13.0a0+8145d630e8.nv26.06",
+  "device": "NVIDIA GB200",
+  "job_id": "222539"
+}

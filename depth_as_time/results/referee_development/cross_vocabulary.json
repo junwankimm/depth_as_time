@@ -1,0 +1,331 @@
+{
+  "tokenizer_sha256": {
+    "LM1B": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3",
+    "OWT": "196139668be63f3b5d6574427317ae82f612a97c5d1cdaf36ed2256dbf636783"
+  },
+  "shared_initial_strings": 14097,
+  "LM1B_to_OWT": {
+    "types": 383,
+    "raw_source_student_to_target_teacher": 0.34319775407199643,
+    "predictions": {
+      "static": {
+        "spearman": 0.6590194000408913,
+        "mae": 0.03382503747807722
+      },
+      "plus_source": {
+        "spearman": 0.6572408036763727,
+        "mae": 0.0340995994454556
+      },
+      "plus_target": {
+        "spearman": 0.6495598604115385,
+        "mae": 0.03346059841108644
+      },
+      "plus_both": {
+        "spearman": 0.6502648270623244,
+        "mae": 0.03371657595519819
+      }
+    },
+    "plus_source_mae_gain_over_static": {
+      "mean": -0.0002745619673783891,
+      "ci": [
+        -0.0007567785108731799,
+        0.00020243926415201488
+      ],
+      "n": 383
+    },
+    "plus_both_mae_gain_over_plus_target": {
+      "mean": -0.00025597754411174894,
+      "ci": [
+        -0.0006477751403709255,
+        0.0001498727402720194
+      ],
+      "n": 383
+    },
+    "teacher_to_teacher": {
+      "types": 461,
+      "rho": 0.5585738229139146
+    },
+    "student_to_student": {
+      "types": 388,
+      "rho": 0.3282842763773026
+    }
+  },
+  "OWT_to_LM1B": {
+    "types": 313,
+    "raw_source_student_to_target_teacher": 0.161391333523529,
+    "predictions": {
+      "static": {
+        "spearman": 0.46232363245198366,
+        "mae": 0.039443928281391816
+      },
+      "plus_source": {
+        "spearman": 0.4499892625460507,
+        "mae": 0.04049370031301125
+      },
+      "plus_target": {
+        "spearman": 0.43671175438663395,
+        "mae": 0.03994182212550785
+      },
+      "plus_both": {
+        "spearman": 0.4205251930291795,
+        "mae": 0.04141451185109501
+      }
+    },
+    "plus_source_mae_gain_over_static": {
+      "mean": -0.0010497720316194285,
+      "ci": [
+        -0.0020293292686307156,
+        -8.745959994993617e-05
+      ],
+      "n": 313
+    },
+    "plus_both_mae_gain_over_plus_target": {
+      "mean": -0.0014726897255871593,
+      "ci": [
+        -0.0026135934035383035,
+        -0.00036516324064575056
+      ],
+      "n": 313
+    },
+    "teacher_to_teacher": {
+      "types": 471,
+      "rho": 0.5391203313848691
+    },
+    "student_to_student": {
+      "types": 392,
+      "rho": 0.2911891983315616
+    }
+  },
+  "frequent_surface_forms": [
+    {
+      "string": "the",
+      "LM1B": {
+        "student": {
+          "occurrences": 654,
+          "mean_first_visit_normalized": 0.20909785932721722
+        },
+        "target": {
+          "occurrences": 28,
+          "mean_first_visit_normalized": 0.03236607142857143
+        }
+      },
+      "OWT": {
+        "student": {
+          "occurrences": 2808,
+          "mean_first_visit_normalized": 0.16019705603038933
+        },
+        "target": {
+          "occurrences": 533,
+          "mean_first_visit_normalized": 0.03470919324577861
+        }
+      }
+    },
+    {
+      "string": "to",
+      "LM1B": {
+        "student": {
+          "occurrences": 365,
+          "mean_first_visit_normalized": 0.2342465753424657
+        },
+        "target": {
+          "occurrences": 473,
+          "mean_first_visit_normalized": 0.02494053911205074
+        }
+      },
+      "OWT": {
+        "student": {
+          "occurrences": 2261,
+          "mean_first_visit_normalized": 0.16515553589856988
+        },
+        "target": {
+          "occurrences": 1708,
+          "mean_first_visit_normalized": 0.023977239461358314
+        }
+      }
+    },
+    {
+      "string": "and",
+      "LM1B": {
+        "student": {
+          "occurrences": 338,
+          "mean_first_visit_normalized": 0.2423570019723866
+        },
+        "target": {
+          "occurrences": 386,
+          "mean_first_visit_normalized": 0.03052137305699482
+        }
+      },
+      "OWT": {
+        "student": {
+          "occurrences": 1856,
+          "mean_first_visit_normalized": 0.1781609195402299
+        },
+        "target": {
+          "occurrences": 1597,
+          "mean_first_visit_normalized": 0.027854962429555416
+        }
+      }
+    },
+    {
+      "string": "of",
+      "LM1B": {
+        "student": {
+          "occurrences": 302,
+          "mean_first_visit_normalized": 0.23923841059602655
+        },
+        "target": {
+          "occurrences": 429,
+          "mean_first_visit_normalized": 0.0274256993006993
+        }
+      },
+      "OWT": {
+        "student": {
+          "occurrences": 1802,
+          "mean_first_visit_normalized": 0.16717536071032185
+        },
+        "target": {
+          "occurrences": 1597,
+          "mean_first_visit_normalized": 0.027248356293049468
+        }
+      }
+    },
+    {
+      "string": "in",
+      "LM1B": {
+        "student": {
+          "occurrences": 287,
+          "mean_first_visit_normalized": 0.22299651567944256
+        },
+        "target": {
+          "occurrences": 351,
+          "mean_first_visit_normalized": 0.02755519943019943
+        }
+      },
+      "OWT": {
+        "student": {
+          "occurrences": 1484,
+          "mean_first_visit_normalized": 0.17464061096136568
+        },
+        "target": {
+          "occurrences": 1236,
+          "mean_first_visit_normalized": 0.028064320388349516
+        }
+      }
+    },
+    {
+      "string": "that",
+      "LM1B": {
+        "student": {
+          "occurrences": 222,
+          "mean_first_visit_normalized": 0.2999249249249251
+        },
+        "target": {
+          "occurrences": 163,
+          "mean_first_visit_normalized": 0.043232361963190184
+        }
+      },
+      "OWT": {
+        "student": {
+          "occurrences": 1113,
+          "mean_first_visit_normalized": 0.19392033542976936
+        },
+        "target": {
+          "occurrences": 958,
+          "mean_first_visit_normalized": 0.033810673277661796
+        }
+      }
+    },
+    {
+      "string": "for",
+      "LM1B": {
+        "student": {
+          "occurrences": 149,
+          "mean_first_visit_normalized": 0.3126398210290827
+        },
+        "target": {
+          "occurrences": 166,
+          "mean_first_visit_normalized": 0.03802710843373494
+        }
+      },
+      "OWT": {
+        "student": {
+          "occurrences": 780,
+          "mean_first_visit_normalized": 0.18504273504273508
+        },
+        "target": {
+          "occurrences": 609,
+          "mean_first_visit_normalized": 0.03727935139573071
+        }
+      }
+    },
+    {
+      "string": "on",
+      "LM1B": {
+        "student": {
+          "occurrences": 142,
+          "mean_first_visit_normalized": 0.2752347417840377
+        },
+        "target": {
+          "occurrences": 142,
+          "mean_first_visit_normalized": 0.03411091549295775
+        }
+      },
+      "OWT": {
+        "student": {
+          "occurrences": 799,
+          "mean_first_visit_normalized": 0.18491864831038798
+        },
+        "target": {
+          "occurrences": 531,
+          "mean_first_visit_normalized": 0.04046021657250471
+        }
+      }
+    },
+    {
+      "string": "as",
+      "LM1B": {
+        "student": {
+          "occurrences": 116,
+          "mean_first_visit_normalized": 0.3591954022988505
+        },
+        "target": {
+          "occurrences": 72,
+          "mean_first_visit_normalized": 0.051215277777777776
+        }
+      },
+      "OWT": {
+        "student": {
+          "occurrences": 628,
+          "mean_first_visit_normalized": 0.21802016985138004
+        },
+        "target": {
+          "occurrences": 362,
+          "mean_first_visit_normalized": 0.04156595303867403
+        }
+      }
+    },
+    {
+      "string": "is",
+      "LM1B": {
+        "student": {
+          "occurrences": 109,
+          "mean_first_visit_normalized": 0.38149847094801226
+        },
+        "target": {
+          "occurrences": 139,
+          "mean_first_visit_normalized": 0.03372302158273381
+        }
+      },
+      "OWT": {
+        "student": {
+          "occurrences": 536,
+          "mean_first_visit_normalized": 0.23134328358208953
+        },
+        "target": {
+          "occurrences": 868,
+          "mean_first_visit_normalized": 0.0342201900921659
+        }
+      }
+    }
+  ]
+}

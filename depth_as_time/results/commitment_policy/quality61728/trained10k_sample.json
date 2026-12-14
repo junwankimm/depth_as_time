@@ -1,0 +1,31 @@
+{
+  "seed": 61728,
+  "n": 64,
+  "exports": {
+    "compact_peak": {
+      "path": "depth_as_time/results/commitment_policy/compact_mlp/LM1B/compact64.safetensors",
+      "sha256": "8458098ae2dda085c249b435cae7505a64c12fb1db68887ae433f49cef30ff72",
+      "width": 64,
+      "slot": 6,
+      "family": "pruned_gelu",
+      "parameters": 54464634
+    },
+    "compact_successor": {
+      "path": "depth_as_time/results/commitment_policy/compact_mlp/LM1B/compact64_successor.safetensors",
+      "sha256": "9b244661f0dba58bd647e8c6507301410b7ba0e1fe357919cb78c4502cb2f008",
+      "width": 64,
+      "slot": 7,
+      "family": "pruned_gelu",
+      "parameters": 54464634
+    }
+  },
+  "full_peak": {
+    "sha256": "eebbdc41529e1e080dbb8a977083ef36c2a91786a9f42e1c479290697f1be726",
+    "path": "/ddn/scratch/nyu/awg4562/flm/depth_as_time/results/mechanism_audit/share_pilot_seed0/anchor6/checkpoint_step10000.pt",
+    "parameters": 59087930
+  },
+  "tokens_sha256": "d40e8d74b8325ae9ca435bed91311a110a034a36f877263b718f04f21662259f",
+  "bitwise_full_peak_replay_n": 8,
+  "replay_reference": "/ddn/scratch/nyu/awg4562/flm/depth_as_time/results/commitment_exchange/LM1B_trained.npz",
+  "replay_seed": 61453
+}

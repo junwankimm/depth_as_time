@@ -1,0 +1,89 @@
+{
+  "method": "Within-dataset OLS trained on calibration-half log1p KL only. Hold one donor ID out simultaneously across all recipients. Score that donor on independent evaluation sequences. Triple-donor pool choices compare deterministic unfitted methods over all C(11,3) candidate triples per recipient, counting score ties fractionally.",
+  "datasets": {
+    "LM1B": {
+      "out_of_donor": {
+        "recipient": {
+          "log1p_kl_rmse": 0.5492303734289751,
+          "mean_within_recipient_spearman": -0.9854545454545456
+        },
+        "recipient_and_depth": {
+          "log1p_kl_rmse": 0.48199174018580304,
+          "mean_within_recipient_spearman": 0.5018181818181818
+        },
+        "recipient_depth_and_local": {
+          "log1p_kl_rmse": 0.3732975856322588,
+          "mean_within_recipient_spearman": 0.7945454545454547
+        },
+        "recipient_and_local": {
+          "log1p_kl_rmse": 0.3906197797640249,
+          "mean_within_recipient_spearman": 0.7927272727272727
+        }
+      },
+      "three_donor_pools": {
+        "depth_gap": {
+          "top1_fraction_of_all_three_donor_pools": 0.6521212121212121,
+          "mean_selected_test_kl": 2.9508507287146695,
+          "pools": 825
+        },
+        "relative_norm_error": {
+          "top1_fraction_of_all_three_donor_pools": 0.8424242424242424,
+          "mean_selected_test_kl": 2.506815293082459,
+          "pools": 825
+        },
+        "relative_update_error_proxy": {
+          "top1_fraction_of_all_three_donor_pools": 0.8303030303030303,
+          "mean_selected_test_kl": 2.5158681974390693,
+          "pools": 825
+        },
+        "isotropic_function_mse": {
+          "top1_fraction_of_all_three_donor_pools": 0.37575757575757573,
+          "mean_selected_test_kl": 3.9612459366621846,
+          "pools": 825
+        }
+      }
+    },
+    "OWT": {
+      "out_of_donor": {
+        "recipient": {
+          "log1p_kl_rmse": 0.4968868697290384,
+          "mean_within_recipient_spearman": -0.9969696969696971
+        },
+        "recipient_and_depth": {
+          "log1p_kl_rmse": 0.5222980476507105,
+          "mean_within_recipient_spearman": -0.693939393939394
+        },
+        "recipient_depth_and_local": {
+          "log1p_kl_rmse": 0.28489867378376466,
+          "mean_within_recipient_spearman": 0.8090909090909092
+        },
+        "recipient_and_local": {
+          "log1p_kl_rmse": 0.27402341007484543,
+          "mean_within_recipient_spearman": 0.8181818181818182
+        }
+      },
+      "three_donor_pools": {
+        "depth_gap": {
+          "top1_fraction_of_all_three_donor_pools": 0.37272727272727274,
+          "mean_selected_test_kl": 7.780500233248628,
+          "pools": 495
+        },
+        "relative_norm_error": {
+          "top1_fraction_of_all_three_donor_pools": 0.7414141414141414,
+          "mean_selected_test_kl": 4.729793732756316,
+          "pools": 495
+        },
+        "relative_update_error_proxy": {
+          "top1_fraction_of_all_three_donor_pools": 0.7676767676767676,
+          "mean_selected_test_kl": 4.726718466089229,
+          "pools": 495
+        },
+        "isotropic_function_mse": {
+          "top1_fraction_of_all_three_donor_pools": 0.6363636363636364,
+          "mean_selected_test_kl": 5.262055636505888,
+          "pools": 495
+        }
+      }
+    }
+  }
+}

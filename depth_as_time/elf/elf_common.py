@@ -50,7 +50,7 @@ def load_elf(path, device='cuda', use_ema=True):
 def _prefix(model, x, t, sc_scale, decode):
     """Input projection + prefix tokens, as in ELF.forward. Returns (x_with_prefix, n_prefix)."""
     B = x.shape[0]
-    with torch.amp.autocast('cuda', enabled=False):
+    with torch.amp.autocast(x.device.type, enabled=False):
         if x.shape[-1] == 2 * model.text_encoder_dim:
             x = model.self_cond_proj(x.float())
         x = model.text_proj(x.float())
@@ -62,7 +62,7 @@ def _prefix(model, x, t, sc_scale, decode):
 
 
 @torch.no_grad()
-def run_blocks(model, x_in, t, sc_scale, decode=False, return_hidden=True, bf16=True):
+def run_blocks(model, x_in, t, sc_scale, decode=False, return_hidden=True, bf16=True, blocks=None):
     """ELF forward that also returns hidden states.
 
     x_in: (B, L, 2C) self-cond input [z, x_prev]. t, sc_scale: (B,).
@@ -70,15 +70,15 @@ def run_blocks(model, x_in, t, sc_scale, decode=False, return_hidden=True, bf16=
     when decode=True, hiddens = [h_0 (input proj), h_1, ..., h_K] over the main
     tokens (B, L, D) in float32.
     """
-    with torch.amp.autocast('cuda', dtype=torch.bfloat16, enabled=bf16):
+    with torch.amp.autocast(x_in.device.type, dtype=torch.bfloat16, enabled=bf16):
         x, off = _prefix(model, x_in, t, sc_scale, decode)
         hs = [x[:, off:].float()] if return_hidden else None
-        for blk in model.blocks:
+        for blk in model.blocks if blocks is None else blocks:
             x = blk(x, rope_fn=model.feat_rope, attention_mask=None, deterministic=True)
             if return_hidden:
                 hs.append(x[:, off:].float())
         h = x[:, off:]
-        with torch.amp.autocast('cuda', enabled=False):
+        with torch.amp.autocast(x_in.device.type, enabled=False):
             out = model.final_layer(h.float())
             logits = decode_head(model, h) if decode else None
     return out, logits, hs
@@ -93,7 +93,7 @@ def decode_head(model, h):
 
 def readout_x(model, h):
     """Block readout in latent space: the model's own x-pred head on an intermediate hidden."""
-    with torch.amp.autocast('cuda', enabled=False):
+    with torch.amp.autocast(h.device.type, enabled=False):
         return model.final_layer(h.float())
 
 

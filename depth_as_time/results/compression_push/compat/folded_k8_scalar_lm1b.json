@@ -1,0 +1,36 @@
+{
+  "dataset": "LM1B",
+  "method": "scalar_affine",
+  "mapping": [
+    9,
+    10,
+    2,
+    3,
+    7,
+    6,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "artifact": "folded_k8_scalar_lm1b.safetensors",
+  "sha256": "6580d5e4b3c5c78292d2b9f42ee8cb997d0cfbff41e595fb631be77a2d38dd2d",
+  "folded_teacher": {
+    "file_bytes": 529075208,
+    "parameters": 132264506,
+    "tensor_bytes": 529058152
+  },
+  "folded_compressed": {
+    "file_bytes": 453502752,
+    "parameters": 113371714,
+    "tensor_bytes": 453486984
+  },
+  "file_bytes_saved": 75572456,
+  "parameters_saved": 18892792,
+  "fraction_file_bytes_saved": 0.1428387776582417,
+  "native_to_folded_teacher_max_abs_logprob_error": 0.0,
+  "repaired_to_loaded_max_abs_logprob_error": 0.0,
+  "verification": "One fresh full-length sequence, B1, repo DIT CPU BF16 use_jvp_attn=True. Both artifacts include complete FP32 one-step inference tensors, config and explicit sharing. The temporary physical folded teacher archive was used for measurement."
+}

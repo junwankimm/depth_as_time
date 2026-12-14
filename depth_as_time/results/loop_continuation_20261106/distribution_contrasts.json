@@ -1,0 +1,58 @@
+{
+  "contrasts": {
+    "pre_r2_minus_pre_r1": {
+      "mmd2_difference": 0.00015043440242601402,
+      "real_reference_conditional_paired_jackknife_se": 0.00033909815327042356,
+      "descriptive_normal_interval": [
+        -0.0005141979779840161,
+        0.0008150667828360442
+      ]
+    },
+    "pre_fast_r2_minus_pre_fast_r1": {
+      "mmd2_difference": -0.000431083347410377,
+      "real_reference_conditional_paired_jackknife_se": 0.000477056305199938,
+      "descriptive_normal_interval": [
+        -0.0013661137056022554,
+        0.0005039470107815014
+      ]
+    },
+    "pre_r2_minus_trained_base": {
+      "mmd2_difference": 0.000593099876380121,
+      "real_reference_conditional_paired_jackknife_se": 0.0003912691467088636,
+      "descriptive_normal_interval": [
+        -0.00017378765116925167,
+        0.0013599874039294936
+      ]
+    },
+    "pre_fast_r2_minus_trained_base": {
+      "mmd2_difference": 0.0002196645713736789,
+      "real_reference_conditional_paired_jackknife_se": 0.0005060787992319274,
+      "descriptive_normal_interval": [
+        -0.0007722498751208987,
+        0.0012115790178682565
+      ]
+    },
+    "pre_fast_r2_minus_original_1step": {
+      "mmd2_difference": -0.0027987567572175243,
+      "real_reference_conditional_paired_jackknife_se": 0.0006787692594722744,
+      "descriptive_normal_interval": [
+        -0.004129144505783182,
+        -0.0014683690086518665
+      ]
+    },
+    "trained_base_minus_original_1step": {
+      "mmd2_difference": -0.003018421328591203,
+      "real_reference_conditional_paired_jackknife_se": 0.0006073245046401869,
+      "descriptive_normal_interval": [
+        -0.00420877735768597,
+        -0.001828065299496437
+      ]
+    }
+  },
+  "scope": "Primary1024 generated pairs; fixed independent real2048. Reference-conditional sampling uncertainty, no training-seed or real-reference uncertainty. Lower MMD is closer in the fixed GPT2 feature/kernel, not comprehensive quality.",
+  "source_sha256": {
+    "depth_as_time/results/loop_continuation_20261106/features/summary.json": "03ff576f4f42b16fad28c613c107cc1d783cef56843a07f93b04e4be92a3f975",
+    "depth_as_time/results/loop_continuation_20261106/real_reference/summary.json": "ef8e8faaa2f4ba4d049385da3074152a780d1be4557236c8b7bca1398d20ef84",
+    "depth_as_time/probe_real_reference.py": "4837bd6842a09b906b48b0b85197257f129388d70e3c75d539a4e1041f3c9578"
+  }
+}

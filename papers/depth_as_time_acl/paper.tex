@@ -1,0 +1,339 @@
+% ACL 2027 review version. Built with tectonic (XeTeX), following acl_style/acl_lualatex.tex.
+\documentclass[11pt]{article}
+\usepackage[review]{acl}
+\usepackage{iftex}
+\ifPDFTeX
+  % pdfLaTeX (Overleaf default): follows acl_style/acl_latex.tex
+  \usepackage{times}
+  \usepackage{latexsym}
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{inconsolata}
+\else
+  % XeLaTeX / LuaLaTeX (tectonic): follows acl_style/acl_lualatex.tex
+  \usepackage[english]{babel}
+  \babelfont{rm}{TeXGyreTermesX} % similar to Times
+\fi
+\usepackage{microtype}
+\usepackage{amsmath,amssymb,booktabs,graphicx}
+\usepackage{xurl}
+\usepackage{colortbl}
+\renewcommand{\dbltopfraction}{0.85}
+% One color per model or method, shared with make_figures.py.
+\definecolor{cRelease}{HTML}{2563EB}
+\definecolor{cGuided}{HTML}{D6246E}
+\definecolor{cTwo}{HTML}{F28E2B}
+\definecolor{cFour}{HTML}{9C6644}
+\definecolor{cFLM}{HTML}{7A8594}
+\definecolor{cPrivate}{HTML}{7C3AED}
+\definecolor{cAlt}{HTML}{0D9488}
+% Pale header bands and highlighted rows.
+\definecolor{bandLM}{HTML}{E3ECFB}
+\definecolor{bandOWT}{HTML}{FCEEDC}
+\definecolor{bandFid}{HTML}{EEE8FC}
+\definecolor{bandSample}{HTML}{E4F3E8}
+\definecolor{bandAlt}{HTML}{DFF3F0}
+\definecolor{hiGuided}{HTML}{FCE9F1}
+\definecolor{hiPrivate}{HTML}{F2ECFE}
+\newcommand{\mk}[1]{\textcolor{#1}{\raisebox{0.12ex}{$\bullet$}}\hspace{0.35em}}
+\newcommand{\hdband}[3]{\multicolumn{#1}{c}{\cellcolor{#2}\textbf{#3}}}
+\newcommand{\rowgroup}[2]{\multicolumn{#1}{@{}l}{\textit{#2}}\\}
+\newcommand{\variant}{\hspace{0.9em}+\hspace{0.25em}}
+
+\title{Depthwise Refinement in One-Step Language Generation}
+\author{Anonymous ACL submission}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We study how a one-step language generator arrives at its output within a single network evaluation. In Flow Map Language Models trained on LM1B and OpenWebText, intermediate predictions approach the model's own output, and token choices settle in cohorts at checkpoint-specific depths. Native readouts sharpen and then soften, and short transport queries temporarily favor the full-query tokens. These patterns survive per-token logit-scale matching on LM1B and depend on readout scale on OpenWebText. In matched-noise comparisons, lexical controls explain most of the apparent alignment with the multistep teacher's solver time. Choosing a layer for a particular solver query offers little retrieval benefit. The trajectory suggests two uses. Amplifying score changes from late references helps, while earlier references hurt. On fresh inputs, guidance with a reference fixed in advance lowers generative perplexity by 8.0\% on LM1B and 5.1\% on OpenWebText, and reduces distance to held-out text on both. On LM1B these measures are comparable to two-step sampling at about half its latency. On LM1B, a two-block layout that keeps the block at the largest commitment transition private reaches 75.0\% same-noise agreement, versus 68.6\% for alternating blocks at equal storage; with the shared block fixed, the private block's inherited weights matter more than its depth.
+\end{abstract}
+
+\section{Introduction}
+
+Distillation can replace a multistep generator with a single neural network evaluation \citep{salimans2022pd,song2023consistency,boffi2025flowmap}. Intermediate layers in one-step image generators still reveal denoising-like progress \citep{asiimwe2026depth}. In language, intermediate vocabulary predictions let us ask how the model approaches its output at individual positions. We study when those predictions sharpen, when token choices settle, and how much of the resulting trajectory is shared with the multistep teacher.
+
+We compare released Flow Map Language Models (FMLMs) with their original Flow Language Models (FLMs) on matched Gaussian inputs \citep{lee2026flow}. Intermediate FMLM predictions move toward their own endpoint. Their native readouts sharpen and then soften, and short transport requests temporarily favor the full-query token. On LM1B the confidence peak is at depth 9 of 12 even after logit-scale matching. On OpenWebText (OWT) the confidence and short-query patterns depend on readout scale (\S\ref{sec:soften}). The largest group of tokens settles at a checkpoint-specific depth (\S\ref{sec:commitment}).
+
+Part of the apparent alignment with the teacher's solver time comes from words that appear early on most inputs. Lexical controls explain most of it, and choosing a layer for a requested solver time adds little (\S\ref{sec:time}).
+
+Two applications use different parts of the trajectory. Because predictions keep changing after most tokens have settled, we amplify score changes after a late reference (\S\ref{sec:decode}). The sweep locates useful references late in depth (depths 8--10, with a corpus-specific exception); earlier references hurt, and the confidence peak that motivated the fixed reference does not identify the useful depth on its own. On LM1B, the resulting one-evaluation sampler is comparable to two-step sampling. For weight sharing, we keep the block at the largest commitment transition private and share one block across the other positions. This preserves more of the original generator at a fixed parameter budget. With the shared block fixed, the private block's inherited weights matter more than its position (\S\ref{sec:reuse}).
+
+\section{Related work}
+
+\paragraph{Diffusion and flow language models.}
+Discrete diffusion models corrupt tokens with a categorical process, often masking \citep{austin2021d3pm,lou2024sedd,sahoo2024mdlm,shi2024md4}, and have been scaled to large language models \citep{nie2025llada}. Continuous variants denoise embeddings or simplex representations \citep{li2022diffusionlm,dieleman2022cdcd,gulrajani2023plaid}. Flow matching learns dynamics along a probability path \citep{lipman2023flow}. Progressive distillation, consistency and shortcut models, and flow maps reduce the number of evaluations \citep{salimans2022pd,song2023consistency,frans2025shortcut,boffi2025flowmap,geng2025mean}, and self-distillation through time does so for masked diffusion language models \citep{deschenaux2025sdtt}. FLM defines a continuous flow on token space and FMLM learns its interval-conditioned map \citep{lee2026flow}. Asynchronous flow maps train with tokenwise schedules to induce prediction order \citep{lee2026async}. We measure the order that emerges in the released synchronous FMLM.
+
+\paragraph{Intermediate predictions across depth.}
+\citet{asiimwe2026depth} recover denoising-like progression and a denoise-then-renoise pattern in one-step image models. In autoregressive language models, the logit and tuned lenses decode intermediate states with a vocabulary head \citep{nostalgebraist2020logitlens,belrose2023tuned}. Feed-forward updates promote concepts in vocabulary space \citep{geva2022ffn}, and residual networks refine their predictions iteratively and in stages \citep{jastrzebski2018iterative,lad2024stages}. Early-exit methods stop once intermediate predictions are confident \citep{elbayad2020depth,schuster2022calm,elhoushi2024layerskip}, and many deeper layers can be removed with little loss \citep{men2025shortgpt,gromov2025unreasonable}. We study such readouts in a parallel one-step generator, where every position forms within one pass.
+
+\paragraph{Guidance and parameter sharing.}
+DoLa contrasts layer predictions to improve factuality in autoregressive decoding \citep{chuang2024dola}, and contrastive decoding contrasts a large and a small model \citep{li2023contrastive}. Classifier-free guidance extrapolates from an unconditional toward a conditional prediction \citep{ho2022cfg} and carries over to language models \citep{sanchez2024cfg}. Autoguidance extrapolates away from a weaker model \citep{karras2024guiding}. We test whether late score changes at individual positions within a single parallel generation pass carry useful information. Universal Transformers and ALBERT share weights across depth \citep{dehghani2019universal,lan2020albert}; later work compares sharing patterns, relaxes recursion, and studies looped computation \citep{takase2023lessons,bae2025relaxed,giannou2023looped}, and MobiLlama ties only feed-forward weights \citep{thawakar2024mobillama}. We apply the depth-conditioned distillation framework of \citet{asiimwe2026depth}, choosing which block to preserve from native token trajectories.
+
+\section{How predictions develop across depth}
+\label{sec:analysis}
+
+\subsection{Progress toward the model's own endpoint}
+
+We first ask where in the forward pass the predictions approach the final token distribution. We use twelve-block FMLMs trained on One Billion Word (LM1B) and OpenWebText (OWT) \citep{lee2026flow,chelba2013one,gokaslan2019openweb}. They generate 128 WordPiece and 1,024 GPT-2 token IDs, respectively. On Gaussian input $z$, let $h_d(z)$ be the residual state after $d$ blocks, with $h_0$ the embedding. As in the logit lens \citep{nostalgebraist2020logitlens}, the native head uses the original query to read out soft-capped logits $\ell_d$ and probabilities $p_d=\operatorname{softmax}(\ell_d)$. On the same input, we record the undistilled FLM's clean-token predictions over 128 Euler evaluations. We measure each model's remaining distance to its own endpoint:
+\begin{equation}
+    \rho_j(z)=
+    \frac{\lVert p_j(z)-p_{\mathrm{end}}(z)\rVert_2}
+         {\max_k\lVert p_k(z)-p_{\mathrm{end}}(z)\rVert_2}.
+\end{equation}
+The norm covers positions and vocabulary entries. We normalize each input over its recorded readouts before averaging (Fig.~\ref{fig:distance}).
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\linewidth]{figures/trajectory_curves.pdf}
+  \caption{\textbf{FMLM makes a larger share of its progress late in depth.}
+  The vertical axis is $\rho_j$, the distance to each model's own endpoint as a fraction of its largest recorded distance on that input. Halfway through FMLM, average remaining distance to its own endpoint is $0.77$ on LM1B and $0.67$ on OWT. Halfway through FLM, it is $0.24$ on both. The models start from the same noise. Bands show pointwise 95\% sequence-bootstrap intervals over 256 LM1B and 128 OWT sequences.}
+  \label{fig:distance}
+\end{figure}
+
+FMLM makes a larger share of its progress toward its endpoint late in depth than FLM does along solver time. Their endpoints agree on $49\%$ of LM1B and $45\%$ of OWT token positions. We test correspondence along their trajectories separately in \S\ref{sec:time}.
+
+Several readouts show progress in token agreement. The native and final-trained heads show similar increases, while the random head has lower agreement through most of depth (Appendix Fig.~\ref{fig:reads}). An affine lens fitted separately at each depth \citep{belrose2023tuned} preserves the jump at depths 6--7 and reaches higher held-out agreement than the native head (App.~\ref{app:numbers}). Early agreement can also reflect vocabulary preferences and local noise. An attention-free predictor that adds twice the local Gaussian coordinate to each word's FLM log marginal already matches about $40\%$ of LM1B final IDs.
+
+\begin{figure*}[t]
+  \centering
+  \includegraphics[width=\linewidth]{figures/readout_strip.pdf}
+  \caption{\textbf{Native readouts sharpen and then soften, and token choices settle in checkpoint-specific cohorts.}
+  (a, b) Short requests amplify late softening under the native readout. Full-query entropy is lowest at depth 9 in both models. It then rises from $0.36$ to $1.34$ nats on LM1B and from $0.55$ to $2.04$ on OWT. On the short LM1B query, it rises from $0.86$ at depth 9 to $5.11$ at the output. Clean-token NLL uses the same-input full-query token as target. Curves average 256 LM1B and 64 OWT sequences. See \S\ref{sec:soften} for the scale-matched control.
+  (c) The largest commitment cohort occurs at different depths across checkpoints, and both commitment peaks precede the native-head confidence peak. We group non-special positions by the start of the uninterrupted run of their final ID, using 96 LM1B and 48 OWT inputs.}
+  \label{fig:readout}
+\end{figure*}
+
+\subsection{The readout sharpens and then softens}
+\label{sec:soften}
+
+Progress toward the endpoint can still include a period of greater confidence than at the output. We compare a full query ($\tau=1$) with a short query ($\tau=0.1$) from the same noise. In FMLM, a query ending at physical time $t$ returns $X_{0,t}(z)=(1-t)z+t\,p_{12}^{(\tau)}$, where $\tau$ is the schedule coordinate \citep{lee2026flow}. The requested endpoint sets the input-noise coefficient. We track entropy and the probability of the same-input full-query argmax along depth (Fig.~\ref{fig:readout}a--b). We call this full-query final argmax the \emph{clean} token, and clean-token NLL is its negative log probability under a given readout.
+
+
+Native full-query entropy is lowest at depth 9 in both checkpoints. Under the short query ($\tau=0.1$), late softening also coincides with a drop in probability on the clean prediction. Its NLL rises from a late minimum of $1.05$ to $1.85$ on LM1B, with a similar rise on OWT (App.~\ref{app:numbers}). Under the full query, clean-token NLL reaches its minimum at the output.
+
+The next control tests how much of the pattern survives scale matching. We center the logits at each depth and match each token's $\ell_2$ norm to that of the final layer. On LM1B the full-query entropy minimum stays at depth 9, and the short-query NLL still rises by $0.77$ nats from depth 11 to the output (95\% interval $[0.76,0.78]$).
+
+On OWT the matched entropy minimum moves to depth 11, with a smaller rise to the output. After matching, short-query NLL falls by $1.02$ nats ($[-1.04,-1.00]$) from the native short-query minimum at depth 10 to the output. The matched curve has no late minimum (App. Fig.~\ref{fig:matchednll}). A separately fitted affine readout puts the OWT entropy minimum at depth 5. We therefore treat the depth-9 confidence peak and the short-query reversal, a readout analogue of denoise-then-renoise, as established on LM1B and as dependent on the readout scale on OWT. On LM1B, full-generation predictions can still change after the peak.
+
+\begin{table*}[t]
+  \centering
+  \small
+  \begin{tabular}{@{}lrrrr@{}}
+    \toprule
+    & \hdband{2}{bandLM}{LM1B} & \hdband{2}{bandOWT}{OpenWebText} \\
+    \cmidrule(lr){2-3}\cmidrule(lr){4-5}
+    Readout & Coverage (\%) $\uparrow$ & Change (pp) [95\%] & Coverage (\%) $\uparrow$ & Change (pp) [95\%] \\
+    \midrule
+    \mk{cRelease}FMLM & $38.68 \to 38.66$ & $-0.02$ [$-0.25$, $+0.21$] & $33.53 \to 33.53$ & $+0.00$ [$-0.09$, $+0.09$] \\
+    \mk{cFLM}FLM preceding query & $59.88 \to 88.09$ & $+28.21$ [$+27.12$, $+29.21$] & $57.73 \to 86.28$ & $+28.55$ [$+28.09$, $+29.00$] \\
+    \bottomrule
+  \end{tabular}
+  \caption{\textbf{Query-specific readouts retrieve more transient IDs from FLM and offer little benefit for FMLM.}
+  Arrows show coverage with a fixed readout followed by coverage with a query-specific readout at equal candidate budget. Intervals resample paired sequences.}
+  \label{tab:clock}
+\end{table*}
+
+\subsection{Token choices settle in cohorts}
+\label{sec:commitment}
+
+Confidence describes the distribution at a position. Commitment tracks when the position settles on its final token. Let $y_{d,i}$ be the native argmax at depth $d$ and position $i$. Commitment starts at the first depth from which the final token choice persists:
+\begin{equation}
+    c_i=\min\{d : y_{k,i}=y_{12,i}\text{ for every }k\geq d\}.
+\end{equation}
+The largest cohort of non-special tokens commits at depth 7 on LM1B and depth 5 on OWT (Fig.~\ref{fig:readout}c). Counting changes between successive argmax readouts identifies the same two blocks.
+
+
+\begin{figure*}[t]
+  \centering
+  \includegraphics[width=\linewidth]{figures/guidance_depth.pdf}
+  \caption{\textbf{Late references can lower GenPPL, while early references raise it.}
+  Top panels show GPT-2 Large GenPPL ratios to native for Eq.~\eqref{eq:guide} with $\alpha=0.2$ on 256 LM1B and 128 OWT selection inputs (log scale, 95\% intervals). On OWT, $d=8$ gives $.966$ at equal budget and $1.029$ with the natural update (Qwen3 $1.068$). Using only the final block gives $.956$ on LM1B and $.991$ on OWT. Bottom panels show mean full-query readout entropy with the native head and with each token's centered logit norm matched to the output. Triangles mark minima. The shaded depth 9 was fixed in advance.}
+  \label{fig:anchor}
+\end{figure*}
+
+\subsection{Does depth identify a particular solver time?}
+\label{sec:time}
+
+Shared words can have similar timing across inputs. We ask how much correspondence between FMLM depth and FLM solver time remains after accounting for this lexical ordering. We fit forward and reverse depth-to-query mappings on matched trajectories, excluding special IDs and first and last predictions. A within-position shuffle of FLM time labels preserves which IDs appear and how often. We froze the maps, the lexical profiles, and the decision criteria before drawing fresh inputs. Relative to that shuffle, the centered forward map exceeds the reverse map by $0.167$ percentage points (pp; $[0.116,0.219]$) on 96 fresh LM1B inputs and $0.189$ pp ($[0.166,0.211]$) on 48 OWT inputs, so a weak shared ordering exists.
+
+Timing the same words on other inputs explains most of the advantage. Replacing each shared word's teacher timing with its mean timing on other inputs covers $89.8\%$ and $96.4\%$ of shared-word events, and timing on the current input then adds only $0.011$ pp on LM1B ($[-0.032,0.055]$) and $0.008$ pp on OWT ($[-0.014,0.031]$; Table~\ref{tab:timeconfirm} also reports the contrast on that support). Matching visit counts as well leaves essentially none (Table~\ref{tab:timeconfirm}).
+
+We next test whether knowing the requested solver time helps retrieve the teacher's word at query $q\in\{4,8,16,32,64,96\}$ (Table~\ref{tab:clock}).
+
+
+In two-fold evaluation we fit either a single layer or a different layer per query. Each candidate list starts with the chosen depth's top ID and is filled with final-head alternatives up to $K$, the number of distinct FMLM top IDs at that position capped at eight. We score teacher IDs that differ from the first and last predictions. The FLM positive control uses the same construction and can select the preceding recorded solver readout.
+
+Query-specific selection gives little benefit from the FMLM head, even though the FLM control shows that the task can detect usable intermediate solver information. When each readout fills the whole list from its own ranking (queries 32, 64, 96), query-specific selection gains $0.85$ pp on LM1B and $0.18$ pp on OWT, against about $22$ pp for the FLM control (App.~\ref{app:numbers}). These readout-level tests point to progression toward FMLM's own endpoint as the dominant signal across depth.
+
+\begin{table*}[t]
+  \centering
+  \small
+  \setlength{\tabcolsep}{4.6pt}
+  \begin{tabular}{@{}lrrrrrrrrr@{}}
+    \toprule
+    & & \hdband{4}{bandLM}{LM1B} & \hdband{4}{bandOWT}{OpenWebText} \\
+    \cmidrule(lr){3-6}\cmidrule(lr){7-10}
+    Sampler & NFE & GPT-2 $\downarrow$ & Qwen3 $\downarrow$ & MMD$^2$ $\downarrow$ & ms $\downarrow$ & GPT-2 $\downarrow$ & Qwen3 $\downarrow$ & MMD$^2$ $\downarrow$ & ms $\downarrow$ \\
+    \midrule
+    \rowgroup{10}{One network evaluation}
+    \mk{cRelease}Native FMLM & 1 & 205.33 & 218.37 & .0761 & \textbf{9.33} & 163.19 & 247.38 & .1820 & \textbf{10.49} \\
+    \rowcolor{hiGuided}\hspace{0.9em}\mk{cGuided}+ late-update guidance & 1 & 188.89 & 201.47 & .0547 & 9.97 & 154.89 & 241.50 & .1416 & 11.80 \\
+    \rowgroup{10}{Multistep sampling}
+    \mk{cTwo}Native FMLM, 2 steps & 2 & 188.41 & 200.16 & .0556 & 19.61 & 136.79 & 208.18 & .1389 & 21.39 \\
+    \mk{cFour}Native FMLM, 4 steps & 4 & \textbf{179.92} & \textbf{191.08} & \textbf{.0423} & 39.23 & \textbf{119.27} & \textbf{181.80} & \textbf{.1137} & 42.11 \\
+    \bottomrule
+  \end{tabular}
+  \caption{\textbf{On LM1B, guided one-step sampling is comparable to two steps at about half the latency.}
+  Rows share fresh inputs within each corpus (384 LM1B, 1{,}024 OWT). Guidance uses $d=9$ and $\alpha=0.2$, fixed before the sweep. MMD$^2$ compares with held-out text of the same corpus. NFE counts network evaluations. Latency is the batch-one median. Bold: best value in each column. Highlighted: guided one-step sampling.}
+  \label{tab:guide}
+\end{table*}
+
+\section{Using late score changes for guidance}
+\label{sec:decode}
+
+On LM1B, candidate scores still change substantially after the full-query confidence peak (\S\ref{sec:soften}). We test whether amplifying these late changes improves samples from the frozen generator. At position $i$, we retain the 32 highest-scoring IDs under the final readout in $C_i$. We then add a multiple of the score change from reference depth $d$ to the final score:
+\begin{equation}
+ \hat y_i = \arg\max_{v\in C_i}
+ \left\{\ell_{12,i}(v)+\alpha\big[\ell_{12,i}(v)-\ell_{d,i}(v)\big]\right\}.
+ \label{eq:guide}
+\end{equation}
+Both readouts come from one pass through twelve blocks and use the same soft cap. Both values were set before the first pilot (192 LM1B inputs): $d=9$ is the minimum of the archived LM1B native-head entropy curve, and $\alpha=0.2$ was set before any comparison of strengths. Later ablations, sweeps, and confirmations on other inputs did not change either value, and we use both unchanged on OWT. Strengths $0.1$ and $0.2$ improve GenPPL on both corpora, while $0.3$ trades GenPPL for diversity (Appendix~\ref{app:extra}).
+
+We evaluate samples with generative perplexity (GenPPL) and distance to held-out text. For GenPPL, we remove source special IDs, retokenize with GPT-2 Large \citep{radford2019gpt2}, and truncate to the native length. We exponentiate token-averaged negative log likelihood after masking padding and targets after the first scorer EOS. Qwen3-0.6B \citep{yang2025qwen3} rescores the same texts. Low GenPPL can accompany repetitive or low-entropy text \citep{holtzman2020curious,zheng2025masked}. To track distribution shifts that GenPPL alone can miss \citep{franca2026ppl}, we report squared RBF maximum mean discrepancy (MMD) \citep{gretton2012kernel}. It compares final valid-token GPT-2 features from generated samples and 2{,}048 held-out chunks of each corpus. We fix the bandwidth using independent calibration outputs.
+
+\paragraph{Which reference depths help?}
+We sweep every reference $d=0,\dots,11$ on the selection inputs (Fig.~\ref{fig:anchor}). To compare directions at the same magnitude, we repeat the sweep after rescaling each position's update to the RMS of its depth-9 update. References in the blur and commitment stages ($d\le6$) raise GenPPL at every depth, with both magnitudes and both scorers. All but one of these intervals exclude 1 (App.~\ref{app:numbers}). On LM1B, these early references also lower MMD alongside higher diversity, so MMD alone would miss the rise in GenPPL.
+
+Late references ($d=8$--$10$) lower GenPPL on LM1B at both magnitudes. On OWT, $d=9$ and $10$ help at both magnitudes, while the earliest of these references helps only at equal budget. Using the final block alone ($d=11$) helps little.
+
+The confidence peak motivated the fixed reference but does not identify the best depth on its own. On LM1B, the best reference in the sweep is the fixed depth 9, where the native and matched entropy minima coincide; on 384 fresh inputs its GenPPL ratio is $.920$ ($[.907,.933]$). On OWT the sweep favors depth 10, but on fresh inputs it improves on depth 9 by less than 1\%, while depth 9 lowers MMD more (Table~\ref{tab:guide}, App.~\ref{app:numbers}). The scale-matched entropy minimum on OWT, depth 11, gives almost no gain (Fig.~\ref{fig:anchor}).
+
+
+
+\paragraph{Quality and cost relative to multistep sampling.}
+On the same fresh LM1B inputs, guidance is comparable to the released FMLM's two-step sampler at about half the latency (Table~\ref{tab:guide}). The GPT-2 GenPPL ratio is $1.003$ ($[.987,1.019]$), Qwen3 agrees, and the MMD$^2$ difference is $-.0009$ ($[-.0037,.0020]$).
+
+On OWT, guidance recovers $94\%$ of the two-step MMD$^2$ reduction, with a difference within noise, but its GenPPL remains higher than two-step GenPPL (ratio $1.132$, $[1.128,1.137]$). Four steps score better than either across both corpora, including MMD$^2$. Within-sequence bigram repetition stays close to native. Details are in App.~\ref{app:numbers} and~\ref{app:extra}.
+
+
+\paragraph{Position and scale controls.}
+On a separate set of LM1B inputs, moving the 9$\to$12 update between positions raises GenPPL, reversing it raises GenPPL further, and exiting after nine blocks degrades generation (Table~\ref{tab:controls_app}; the early-exit loss also holds on OWT). The gain does not require the native reference scale. At equal update budget, matching the depth-9 logits' per-token norm to the final layer before subtracting still lowers GenPPL on both corpora under both scorers (App.~\ref{app:numbers}).
+
+\begin{table*}[t]
+  \centering
+  \small
+  \setlength{\tabcolsep}{4.4pt}
+  \begin{tabular}{@{}lrrrrrrrr@{}}
+    \toprule
+    & & & \hdband{2}{bandFid}{Fidelity to release} & \hdband{4}{bandSample}{Samples vs.\ held-out LM1B} \\
+    \cmidrule(lr){4-5}\cmidrule(lr){6-9}
+    Layout & Params. & Calls & Agree (\%) $\uparrow$ & KL $\downarrow$ & GenPPL & MMD$^2$ $\downarrow$ & Entropy & Dist.-2 $\uparrow$ \\
+    \midrule
+    \mk{cRelease}Released FMLM & 139.34M & 12 & 100.0 & 0.00 & 208.7 & .075 & 4.15 & .259 \\
+    \rowgroup{9}{Two blocks at equal storage}
+    \hspace{0.9em}Contiguous split & 62.66M & 12 & 65.7 & 1.19 & 191.8 & .137 & 3.99 & .148 \\
+    \hspace{0.9em}\mk{cAlt}Alternating & 62.66M & 12 & 68.6 & 1.04 & 199.0 & .131 & 4.02 & .162 \\
+    \rowcolor{hiPrivate}\hspace{0.9em}\mk{cPrivate}Private block 6 & 62.66M & 12 & \textbf{75.0} & \textbf{0.65} & 231.0 & \textbf{.117} & 4.08 & \textbf{.205} \\
+    \rowgroup{9}{Other storage budgets}
+    \hspace{0.9em}One block shared & 54.99M & 12 & 66.0 & 1.18 & 189.7 & .140 & 3.99 & .146 \\
+    \hspace{0.9em}Three blocks, early/late & 70.34M & 12 & 76.1 & 0.56 & 232.1 & .111 & 4.09 & .215 \\
+    \hspace{0.9em}Four untied blocks & 77.92M & 4 & 75.0 & 0.62 & 237.3 & .115 & 4.09 & .211 \\
+    \bottomrule
+  \end{tabular}
+  \caption{\textbf{The private block gives the highest same-noise agreement among equal-storage LM1B layouts.}
+  It improves agreement by $9.4$ pp over the contiguous split of seven and five applications. Storage includes frozen embeddings, head, and depth conditioning. Agreement and KL compare with the release at the same noise. GenPPL (canonical protocol, App.~\ref{app:repro}) and MMD$^2$ use the scorer of Table~\ref{tab:guide} on all 3{,}072 inputs from three noise seeds. Each row is one student (training seed 0); App.~\ref{app:numbers} gives training-seed variation. Fixed-reference SEs of contrasts to the release are at most $.0008$. Entropy is mean per-sample token entropy (nats). Bold: best equal-storage two-block layout on columns with an arrow; GenPPL and entropy carry no arrow (see text). Highlighted: the commitment-guided layout.}
+  \label{tab:compress}
+\end{table*}
+
+\begin{figure*}[t]
+  \centering
+  \includegraphics[width=\linewidth]{figures/sharing_strip.pdf}
+  \caption{\textbf{The private-block layout preserves the commitment transition, and commitment nominates the strongest of twelve equal-size width allocations.}
+  (a) Cumulative stability on released FMLM tokens. (b) New commitments to each model's own endpoint at depth 7. These occupy $35.85\%$ of positions for the private layout, $23.70\%$ for the release, and $1.71\%$ for alternating. The three cases share 96 paired LM1B inputs.
+  (c) Agreement gains over the uniform-width baseline when one MLP is widened. Color marks the nominated block. Evaluation uses 64 held-out LM1B and 36 OWT inputs.}
+  \label{fig:sharing}
+\end{figure*}
+
+\section{Sharing blocks around token commitment}
+\label{sec:reuse}
+
+The commitment profile in \S\ref{sec:commitment} shows where a large cohort settles on its final token. We use that transition to choose which block to keep private when sharing weights. A unique positive commitment mode $d^*$ nominates block $b^*=d^*-1$ in zero-based notation. A tie or a mode at the embedding gives no nomination. Eight calibration sequences recover the peak location for each checkpoint.
+
+
+\subsection{Sharing at a fixed storage budget}
+
+Our two-block layouts store complete Transformer blocks, each with attention and an MLP. The commitment-guided layout applies one block eleven times and uses the private block at $b^*$. Following \citet{asiimwe2026depth}, at application $k$ we add learned embeddings of the normalized depth interval $(k/12,(k+1)/12)$ to the fixed task-time conditioning. We freeze the released input embedding, task-time embeddings, and vocabulary head. We fit the blocks and depth conditioning to released FMLM trajectories on Gaussian inputs. With student and teacher hidden states $h_k$ and $H_k$ and endpoint distributions $Q_i$ and $P_i$, the objective is
+\begin{multline}
+ \mathcal L = \mathbb E_z\Bigg[
+ \frac{1}{12}\sum_{k=1}^{12}\frac{\lVert h_k-H_k\rVert_F^2}{\lVert H_k\rVert_F^2}\\
+ +\frac{1}{n}\sum_{i=1}^{n} D_{\mathrm{KL}}(P_i\,\|\,Q_i)\Bigg].
+ \label{eq:train}
+\end{multline}
+Here $n$ is sequence length. A coordinate search over initial distillation loss chooses the warm start for each layout. App.~\ref{app:repro} gives the training schedule, and App.~\ref{app:numbers} the selected warm starts.
+
+
+Table~\ref{tab:compress} compares layouts, each with its own warm start (\S\ref{sec:components} moves the private block). The private layout has the highest agreement at its storage budget, $6.45$ pp above alternating, and stores $55.0\%$ fewer parameters than the release (Table~\ref{tab:compress}). These two trained layouts also differ in donors and reuse pattern, so the factorial in \S\ref{sec:components} does not apportion this gap. Its agreement varies little across three training seeds (App.~\ref{app:numbers}).
+
+GenPPL and distance to held-out text favor different layouts (Table~\ref{tab:compress}). The single shared block and contiguous split have the lowest GenPPL, token entropy, and distinct-2, the most repeated bigrams, and the largest MMD to held-out text. Alternating likewise has lower GenPPL than the private layout, alongside higher MMD and lower diversity (App.~\ref{app:numbers}). Layouts that store more parameters come slightly closer to held-out text than the private layout, and every compressed layout remains far from the release.
+
+\paragraph{The commitment transition after compression.}
+The private layout retains the commitment transition at depth 7 (Fig.~\ref{fig:sharing}a--b). A token is stable on the original answer at depth $d$ if it matches the released endpoint at every remaining depth. On 96 paired inputs, at depth 7 the private layout stabilizes $51.5\%$ of positions, compared with $51.7\%$ for the release and $46.9\%$ for alternating.
+
+
+\subsection{Testing the nominated location}
+\label{sec:components}
+
+We move a full private block on LM1B in a $2\times2$ factorial (block-6 or block-7 weights at position 6 or 7) plus two block-6 probes at positions 9 and 3, with the shared block (teacher block 0), training stream, and depth conditioning fixed (Table~\ref{tab:placement}). In this fixed-donor comparison the private block's initial weights matter most: block-6 weights beat block-7 weights by $3.15$--$3.88$ pp at either position in both training seeds. Between adjacent positions, position adds a smaller, weight-dependent gain. With block-6 weights, position 6 beats position 7 by $0.41$ and $0.50$ pp in the two seeds and position 9 by $0.58$ pp, whereas with block-7 weights it does not (App.~\ref{app:numbers}). At position 3 the layout fails ($30.86\%$). The readout thus nominates a block whose inherited computation is worth keeping; nearby, its exact depth adds a smaller, compatibility-dependent gain.
+
+\begin{table}[t]
+  \centering
+  \small
+  \setlength{\tabcolsep}{4.2pt}
+  \begin{tabular}{@{}lrrrr@{}}
+    \toprule
+    & \hdband{2}{bandFid}{\mk{cPrivate}Block-6 weights} & \hdband{2}{bandSample}{Block-7 weights} \\
+    \cmidrule(lr){2-3}\cmidrule(lr){4-5}
+    Position & Seed 0 & Seed 1 & Seed 0 & Seed 1 \\
+    \midrule
+    \rowcolor{hiPrivate}6 (nominated) & \textbf{75.05} & \textbf{75.17} & \textbf{71.34} & 71.29 \\
+    7 (successor) & 74.64 & 74.68 & 71.30 & \textbf{71.53} \\
+    9 & 74.47 & -- & -- & -- \\
+    3 & 30.86 & -- & -- & -- \\
+    \bottomrule
+  \end{tabular}
+  \caption{\textbf{Inherited weights matter more than position for a full private block (LM1B).} Same-noise agreement (\%) with the release for two-block students trained as in Table~\ref{tab:compress}, with the shared block initialized from teacher block 0. Columns give the private block's initial weights and training seed; rows give its position. A $2\times2$ factorial at positions 6 and 7 plus two block-6 probes; dashes mark cells not run. Each cell uses the 3{,}072 inputs of Table~\ref{tab:compress}, with 95\% sequence-bootstrap intervals of about $\pm0.15$ pp that condition on the trained students. We report fidelity only. A third seed at position 6 with block-6 weights gives $75.00$. Bold: highest value per column. Highlighted: the nominated layout of Table~\ref{tab:compress}. App.~\ref{app:numbers} gives KL and all contrasts.}
+  \label{tab:placement}
+\end{table}
+
+MLP-only sharing with distinct attention (App. Table~\ref{tab:factorial}) shares the qualitative finding, source-by-position compatibility, on both corpora, but its position effect is much larger: moving MLP 6 from position 6 to 7 costs $9.23$ pp, against $0.41$--$0.50$ pp for the full block 6. The source-by-position interactions are $11.25$ pp on LM1B and $6.01$ pp on OWT. With a common initial MLP at OWT positions 4 and 5, position alone gives $-0.05$ pp ($[-0.13,0.02]$; App.~\ref{app:numbers}).
+
+\paragraph{Testing all twelve positions.}
+A width allocation tests the nomination under another recipe (Fig.~\ref{fig:sharing}c): each distinct MLP is reduced to width 512 by channel selection with local refitting, and one MLP at a time gets width 768. The nominated position ranks first in agreement and endpoint KL in both corpora, $1.66$ pp (LM1B) and $2.59$ pp (OWT) above the next best. Adjacent argmax changes pick the same blocks, so these tests support the location of the largest transition rather than the permanent-commitment definition. Skip ablation, MLP substitution, local reconstruction error, update norms, and depth heuristics all miss block 6 on LM1B, although several select block 4 on OWT (App. Table~\ref{tab:stagea}).
+
+\subsection{Late guidance after sharing}
+
+Do the layouts also retain late score changes useful for guidance? On 384 LM1B inputs, the fixed rule ($d=9$, $\alpha=0.2$) gives GenPPL ratios of $.863$ for the private layout, $.913$ for the release, and $1.000$ for alternating, and Qwen3 gives the same ordering (Table~\ref{tab:compsweep}, App.~\ref{app:numbers}). This ordering tracks how closely each layout's score change matches the release's 9$\to$12 change. The cosine is $.68$ for the private layout ($.12$ after shifting positions) and $.12$ for alternating.
+
+The reference sweep recovers the same boundary for the private layout as for the release (Appendix Table~\ref{tab:compsweep}). References at $d\le6$ hurt and those at $d\ge7$ help, consistently across three training seeds. The private layout's best natural reference is its own entropy minimum, depth 7, but that update is $1.8\times$ larger than at depth 9; at equal budget, depths 7--11 are similar. Alternating has no useful reference: its best, $d=11$, gives only small changes of $0.9\%$ ($[.984,.998]$) or $1.5\%$ at equal budget ($[.977,.993]$), pointwise intervals for a sweep-selected depth.
+
+The link to preserved late updates rests on GenPPL alone. For both compressed layouts, MMD$^2$ to held-out text falls at every reference depth, including those that raise GenPPL. Late references also lower diversity in the private layout, whereas guidance raises it in the release (App.~\ref{app:numbers}).
+
+\section{Discussion}
+
+These FMLMs refine toward their own categorical output: the largest commitment cohorts precede the native confidence peak, whose OWT location depends on readout scale, and predictions still change late. Lexical controls account for most of the order shared with the multistep teacher.
+
+Guidance uses late score changes; blur- and commitment-stage references increase GenPPL, and the confidence peak does not select the reference in general. Guidance lowers same-noise agreement with a 128-step FLM ($47.26\%\to46.62\%$) while the sample metrics improve, so solver fidelity and these metrics can diverge.
+
+Block sharing keeps the block at the largest transition: its inherited weights matter most, placement adds a smaller, compatibility-dependent gain between adjacent positions, and a distant early position fails. The private layout keeps more of the late score change, a link resting on GenPPL alone.
+
+\section*{Limitations}
+
+All results come from two released checkpoints of one model family, FMLM-B on LM1B and OpenWebText. We do not claim that other one-step language generators share these properties. The sharpen-then-soften pattern and the short-query reversal are established on LM1B. On OWT, per-token logit-scale matching shifts the confidence peak to depth 11 and turns the late rise in short-query NLL into a decline. Our quality measures are automatic. GenPPL rewards low-entropy text (Table~\ref{tab:compress}). MMD uses last-token GPT-2 Large features and one bandwidth rule. MAUVE \citep{pillutla2021mauve} is near its floor for every OWT generator (Appendix~\ref{app:extra}). We ran no human evaluation, and the absolute quality of FMLM-B samples remains far from held-out text. Native and guided samples alike are often incoherent beyond a few words (paired samples in App.~\ref{app:numbers}), so we claim metric and latency tradeoffs, not improved text quality as judged by readers. Our teacher-time tests use the native head and fixed readout rules. A query-conditioned nonlinear probe of the hidden states could reveal timing information that these readouts miss. The full-block experiments, including the placement factorial (two training seeds, positions 9 and 3 with one seed), use LM1B only. We did not run OWT full-block sharing. That factorial shows that inherited weights dominate and that the nominated position helps only with those weights, so our evidence supports choosing which block to keep rather than a position effect independent of the inherited block. Commitment and adjacent argmax changes nominate the same blocks, so our tests support the location of the largest transition rather than the permanence criterion. Strength $\alpha$ is fixed at $0.2$. The fixed rule ($d=9$) was set before the first guidance pilot; only the post-hoc best depths of the reference sweep (\S\ref{sec:decode}; 9 on LM1B, 10 on OWT) were selected, on one selection seed per corpus with GPT-2 Large, before fresh confirmation.
+
+\bibliography{references}
+
+% Supplementary material.
+\input{appendix_repro}
+\end{document}
