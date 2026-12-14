@@ -1,0 +1,336 @@
+{
+  "manifest": {
+    "specs": [
+      {
+        "teacher": "FMLM-B-LM1B",
+        "donor": 5,
+        "transition": 6,
+        "n_samples": 64
+      },
+      {
+        "teacher": "FMLM-B-OWT",
+        "donor": 3,
+        "transition": 4,
+        "n_samples": 32
+      }
+    ],
+    "seed": 20261217,
+    "batch_size": 2,
+    "source_sha256": {
+      "depth_as_time/probe_donor_damage.py": "6ba43711207cd30f18796131e89bd16dbd20283586f2a13ba60e4a47a914dcf4",
+      "depth_as_time/lens.py": "407f995242c755c0a8d1333f3708c8529922ef510608477a00485aea4458ae53",
+      "models/dit.py": "a5deb76947fa3c31d21e264e10591f504be1c987bc54b98553059f556648ba7a",
+      "utils.py": "48f36bc07d4887be87e43ab0961e79939d3af03495c1863dc4098e4ceba52e53"
+    },
+    "selection": "Highest mean KL among all nonself recipients; exact ties lowest recipient index. No training authorized by this ranking.",
+    "intervention": "Only donor .mlp; recipient norm2/AdaLN/attention unchanged; no norm matching",
+    "torch_version": "2.13.0a0+8145d630e8.nv26.06",
+    "device": "NVIDIA GB200",
+    "job_id": "222539"
+  },
+  "models": [
+    {
+      "teacher": "FMLM-B-LM1B",
+      "donor": 5,
+      "transition": 6,
+      "n_samples": 64,
+      "seed": 20261217,
+      "batch_size": 2,
+      "sequence_length": 128,
+      "vocab": 30522,
+      "checkpoint_sha256": {
+        "config.json": "6329c0b9a02b1a990d4bda6f108389a292d841b45ae5c66aa7d9b7d0ecb195a2",
+        "model.safetensors": "574e5001d8ee6523b1b363cbd7055a3e3fe6d6f8dd7f796c4582548b9c728942"
+      },
+      "ranking": {
+        "primary": "mean endpoint KL(original || candidate); largest damage, exact ties lowest index",
+        "donor_excluded_from_rank": 5,
+        "ranking": [
+          0,
+          6,
+          2,
+          9,
+          10,
+          8,
+          7,
+          4,
+          11,
+          1,
+          3
+        ],
+        "top_recipient": 0,
+        "preidentified_transition": 6,
+        "top_differs_from_transition": true,
+        "top_vs_transition": {
+          "recipient": 6,
+          "mean": 4.137062855064869,
+          "paired_sequence_bootstrap_95ci": [
+            4.002283645048737,
+            4.270600069314241
+          ]
+        },
+        "top_vs_second": {
+          "recipient": 6,
+          "mean": 4.137062855064869,
+          "paired_sequence_bootstrap_95ci": [
+            4.002283645048737,
+            4.270600069314241
+          ]
+        },
+        "rows": [
+          {
+            "recipient": 0,
+            "mean_kl": 9.826234355568886,
+            "mean_argmax_damage": 0.978759765625,
+            "mean_native_commit_jump": 0.02392578125,
+            "bootstrap_top_frequency": 1.0,
+            "self_identity": false
+          },
+          {
+            "recipient": 1,
+            "mean_kl": 0.3687954875640571,
+            "mean_argmax_damage": 0.17236328125,
+            "mean_native_commit_jump": 0.0125732421875,
+            "bootstrap_top_frequency": 0.0,
+            "self_identity": false
+          },
+          {
+            "recipient": 2,
+            "mean_kl": 5.537433505058289,
+            "mean_argmax_damage": 0.9443359375,
+            "mean_native_commit_jump": 0.0281982421875,
+            "bootstrap_top_frequency": 0.0,
+            "self_identity": false
+          },
+          {
+            "recipient": 3,
+            "mean_kl": 0.35223046224564314,
+            "mean_argmax_damage": 0.1871337890625,
+            "mean_native_commit_jump": 0.0181884765625,
+            "bootstrap_top_frequency": 0.0,
+            "self_identity": false
+          },
+          {
+            "recipient": 4,
+            "mean_kl": 0.8704164018854499,
+            "mean_argmax_damage": 0.2161865234375,
+            "mean_native_commit_jump": 0.0240478515625,
+            "bootstrap_top_frequency": 0.0,
+            "self_identity": false
+          },
+          {
+            "recipient": 5,
+            "mean_kl": 0.0,
+            "mean_argmax_damage": 0.0,
+            "mean_native_commit_jump": 0.02587890625,
+            "bootstrap_top_frequency": 0.0,
+            "self_identity": true
+          },
+          {
+            "recipient": 6,
+            "mean_kl": 5.689171500504017,
+            "mean_argmax_damage": 0.9029541015625,
+            "mean_native_commit_jump": 0.193359375,
+            "bootstrap_top_frequency": 0.0,
+            "self_identity": false
+          },
+          {
+            "recipient": 7,
+            "mean_kl": 1.4310216223821044,
+            "mean_argmax_damage": 0.3748779296875,
+            "mean_native_commit_jump": 0.05810546875,
+            "bootstrap_top_frequency": 0.0,
+            "self_identity": false
+          },
+          {
+            "recipient": 8,
+            "mean_kl": 1.4785033129155636,
+            "mean_argmax_damage": 0.3663330078125,
+            "mean_native_commit_jump": 0.0615234375,
+            "bootstrap_top_frequency": 0.0,
+            "self_identity": false
+          },
+          {
+            "recipient": 9,
+            "mean_kl": 3.3685930855572224,
+            "mean_argmax_damage": 0.626953125,
+            "mean_native_commit_jump": 0.08447265625,
+            "bootstrap_top_frequency": 0.0,
+            "self_identity": false
+          },
+          {
+            "recipient": 10,
+            "mean_kl": 2.581796996295452,
+            "mean_argmax_damage": 0.4991455078125,
+            "mean_native_commit_jump": 0.0826416015625,
+            "bootstrap_top_frequency": 0.0,
+            "self_identity": false
+          },
+          {
+            "recipient": 11,
+            "mean_kl": 0.8508402248844504,
+            "mean_argmax_damage": 0.2613525390625,
+            "mean_native_commit_jump": 0.1131591796875,
+            "bootstrap_top_frequency": 0.0,
+            "self_identity": false
+          }
+        ],
+        "uncertainty": "Conditional on checkpoint and sampled noise; paired intervals hold the empirically selected winner fixed and do not correct winner-selection bias. Rank frequencies show resampling stability, not training-seed uncertainty."
+      },
+      "native_self_restoration_gates_exact": true,
+      "native_commit_peak_fresh_noise": 6
+    },
+    {
+      "teacher": "FMLM-B-OWT",
+      "donor": 3,
+      "transition": 4,
+      "n_samples": 32,
+      "seed": 20261217,
+      "batch_size": 2,
+      "sequence_length": 1024,
+      "vocab": 50258,
+      "checkpoint_sha256": {
+        "config.json": "9a056d5dbfbddfbd5c0554d8189548a9c3b349a0dbd432906e29657a7979299c",
+        "model.safetensors": "1c44219dc2f240556dd96e4631ec8465fea942dbc5eb85848b204eefc4dac48d"
+      },
+      "ranking": {
+        "primary": "mean endpoint KL(original || candidate); largest damage, exact ties lowest index",
+        "donor_excluded_from_rank": 3,
+        "ranking": [
+          0,
+          4,
+          2,
+          1,
+          5,
+          8,
+          6,
+          11,
+          7,
+          9,
+          10
+        ],
+        "top_recipient": 0,
+        "preidentified_transition": 4,
+        "top_differs_from_transition": true,
+        "top_vs_transition": {
+          "recipient": 4,
+          "mean": 8.496123105287552,
+          "paired_sequence_bootstrap_95ci": [
+            8.410418678075075,
+            8.583821858465672
+          ]
+        },
+        "top_vs_second": {
+          "recipient": 4,
+          "mean": 8.496123105287552,
+          "paired_sequence_bootstrap_95ci": [
+            8.410418678075075,
+            8.583821858465672
+          ]
+        },
+        "rows": [
+          {
+            "recipient": 0,
+            "mean_kl": 17.63256138563156,
+            "mean_argmax_damage": 0.967926025390625,
+            "mean_native_commit_jump": 0.084564208984375,
+            "bootstrap_top_frequency": 1.0,
+            "self_identity": false
+          },
+          {
+            "recipient": 1,
+            "mean_kl": 6.061264827847481,
+            "mean_argmax_damage": 0.95745849609375,
+            "mean_native_commit_jump": 0.027862548828125,
+            "bootstrap_top_frequency": 0.0,
+            "self_identity": false
+          },
+          {
+            "recipient": 2,
+            "mean_kl": 6.770606338977814,
+            "mean_argmax_damage": 0.873138427734375,
+            "mean_native_commit_jump": 0.061248779296875,
+            "bootstrap_top_frequency": 0.0,
+            "self_identity": false
+          },
+          {
+            "recipient": 3,
+            "mean_kl": 0.0,
+            "mean_argmax_damage": 0.0,
+            "mean_native_commit_jump": 0.046875,
+            "bootstrap_top_frequency": 0.0,
+            "self_identity": true
+          },
+          {
+            "recipient": 4,
+            "mean_kl": 9.13643828034401,
+            "mean_argmax_damage": 0.99017333984375,
+            "mean_native_commit_jump": 0.235076904296875,
+            "bootstrap_top_frequency": 0.0,
+            "self_identity": false
+          },
+          {
+            "recipient": 5,
+            "mean_kl": 2.448100633919239,
+            "mean_argmax_damage": 0.502044677734375,
+            "mean_native_commit_jump": 0.05572509765625,
+            "bootstrap_top_frequency": 0.0,
+            "self_identity": false
+          },
+          {
+            "recipient": 6,
+            "mean_kl": 0.787275705486536,
+            "mean_argmax_damage": 0.267486572265625,
+            "mean_native_commit_jump": 0.032470703125,
+            "bootstrap_top_frequency": 0.0,
+            "self_identity": false
+          },
+          {
+            "recipient": 7,
+            "mean_kl": 0.5961326826363802,
+            "mean_argmax_damage": 0.2327880859375,
+            "mean_native_commit_jump": 0.033447265625,
+            "bootstrap_top_frequency": 0.0,
+            "self_identity": false
+          },
+          {
+            "recipient": 8,
+            "mean_kl": 0.8597076963633299,
+            "mean_argmax_damage": 0.246978759765625,
+            "mean_native_commit_jump": 0.044097900390625,
+            "bootstrap_top_frequency": 0.0,
+            "self_identity": false
+          },
+          {
+            "recipient": 9,
+            "mean_kl": 0.5443597212433815,
+            "mean_argmax_damage": 0.188079833984375,
+            "mean_native_commit_jump": 0.04718017578125,
+            "bootstrap_top_frequency": 0.0,
+            "self_identity": false
+          },
+          {
+            "recipient": 10,
+            "mean_kl": 0.540644601918757,
+            "mean_argmax_damage": 0.1976318359375,
+            "mean_native_commit_jump": 0.067718505859375,
+            "bootstrap_top_frequency": 0.0,
+            "self_identity": false
+          },
+          {
+            "recipient": 11,
+            "mean_kl": 0.7300545293837786,
+            "mean_argmax_damage": 0.219757080078125,
+            "mean_native_commit_jump": 0.0921630859375,
+            "bootstrap_top_frequency": 0.0,
+            "self_identity": false
+          }
+        ],
+        "uncertainty": "Conditional on checkpoint and sampled noise; paired intervals hold the empirically selected winner fixed and do not correct winner-selection bias. Rank frequencies show resampling stability, not training-seed uncertainty."
+      },
+      "native_self_restoration_gates_exact": true,
+      "native_commit_peak_fresh_noise": 4
+    }
+  ],
+  "seconds": 17.39589349878952
+}

@@ -1,7 +1,7 @@
 {
   "dataset": "OWT",
   "n": 128,
-  "scorer": "/ddn/scratch/nyu/awg4562/models/Qwen3-0.6B",
+  "scorer": "models/Qwen3-0.6B",
   "revision": null,
   "runtime": "cuda bfloat16",
   "models": {

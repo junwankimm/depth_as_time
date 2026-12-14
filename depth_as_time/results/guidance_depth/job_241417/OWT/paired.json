@@ -861,7 +861,7 @@
     }
   },
   "depth_as_time/results/guidance_depth/job_241417/OWT/sweep_qwen.json": {
-    "scorer": "/ddn/scratch/nyu/awg4562/models/Qwen3-0.6B",
+    "scorer": "models/Qwen3-0.6B",
     "n": 128,
     "pairs": {
       "d9_raw_vs_native": {
@@ -1899,7 +1899,7 @@
     }
   },
   "depth_as_time/results/guidance_depth/job_241417/OWT/confirm_qwen.json": {
-    "scorer": "/ddn/scratch/nyu/awg4562/models/Qwen3-0.6B",
+    "scorer": "models/Qwen3-0.6B",
     "n": 256,
     "pairs": {
       "d9_raw_vs_native": {

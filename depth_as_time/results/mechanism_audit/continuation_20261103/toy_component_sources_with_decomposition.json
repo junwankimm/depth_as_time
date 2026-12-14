@@ -1,8 +1,0 @@
-{
-  "reason": "Before222443 start: parent requested additive center-span/orthogonal intervention MSE; primary unchanged",
-  "sha256": {
-    "depth_as_time/toy/probe_matched_components.py": "5fdf6c2a580e0188fcd39d5a9a2a40f41c28413b8c6b80b8e2633034dd2ce581",
-    "depth_as_time/tests/test_matched_components.py": "d83eab2cdc621f24288ea60ef3ef6b6291f9bc339acf114d7058fa6341661309"
-  },
-  "validation": "Five focused tests passed; runtime every-row additive MSE check"
-}

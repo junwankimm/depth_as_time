@@ -1,6 +1,0 @@
-{
-  "actual_psd_resume_bitwise_identical": true,
-  "online_ema_adam_scheduler_cpu_cuda_smoothing_rng_checked": true,
-  "parent_ema_weights_exact": true,
-  "fresh_adam_and_ema_verified": true
-}

@@ -19113,7 +19113,7 @@
   "real_lm1b_mmd": {
     "n_real": 2048,
     "sigma2": 558.0770202947108,
-    "fixed_reference": "/ddn/scratch/nyu/awg4562/flm/depth_as_time/results/continuation_20261103/native_attention_repair_real_reference",
+    "fixed_reference": "depth_as_time/results/continuation_20261103/native_attention_repair_real_reference",
     "models": {
       "native": {
         "mmd2": 0.13010004597982217,

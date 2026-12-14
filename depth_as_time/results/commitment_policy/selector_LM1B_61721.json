@@ -153,7 +153,7 @@
     }
   },
   "sampling": {
-    "model_dir": "/ddn/scratch/nyu/awg4562/models/flm/FMLM-B-LM1B",
+    "model_dir": "models/flm/FMLM-B-LM1B",
     "seed": 61721,
     "n": 8,
     "backend": "native CPU custom SDPA",

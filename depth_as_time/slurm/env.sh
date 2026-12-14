@@ -1,27 +1,43 @@
-# Shared Slurm/container settings for the depth-as-time probes on Empire AI
-# Beta. Source this from sbatch scripts.
+# Source from the repository root for Slurm and worker settings.
+export FLM_ROOT="$(pwd -P)"
+export FLM_CKPT_DIR="${FLM_CKPT_DIR:-$FLM_ROOT/checkpoints}"
+export FLM_DATA_DIR="${FLM_DATA_DIR:-$FLM_ROOT/data}"
+export FLM_OUT_DIR="${FLM_OUT_DIR:-$FLM_ROOT/outputs/depth_as_time}"
+export FLM_LOG_DIR="${FLM_LOG_DIR:-$FLM_OUT_DIR/logs}"
+export HF_HOME="${HF_HOME:-$FLM_ROOT/.cache/huggingface}"
+export XDG_CACHE_HOME="${XDG_CACHE_HOME:-$FLM_ROOT/.cache}"
+export MPLCONFIGDIR="${MPLCONFIGDIR:-$XDG_CACHE_HOME/matplotlib}"
+mkdir -p "$FLM_OUT_DIR" "$FLM_LOG_DIR"
 
-export SLURM_ACCOUNT_NAME=ny_sainingxie_advancing
-export SCRATCH_ROOT=/ddn/scratch/nyu/awg4562
-export FLM_ROOT=${SCRATCH_ROOT}/flm
-export FLM_VENV=${SCRATCH_ROOT}/envs/flm
-export FLM_CKPT_DIR=${SCRATCH_ROOT}/models/flm
+FLM_CONTAINER_ARGS=()
+if [[ -n ${FLM_CONTAINER_IMAGE:-} ]]; then
+    FLM_CONTAINER_ARGS=(
+        "--container-image=$FLM_CONTAINER_IMAGE"
+        "--container-mounts=${FLM_CONTAINER_MOUNTS:-$FLM_ROOT:$FLM_ROOT}"
+        "--container-workdir=$FLM_ROOT"
+        --no-container-mount-home
+        --container-env=FLM_ROOT,FLM_OUT_DIR,FLM_CKPT_DIR,FLM_DATA_DIR,FLM_LOG_DIR,FLM_VENV,FLM_QWEN_PATH,HF_HOME,HF_HUB_OFFLINE,TRANSFORMERS_OFFLINE,XDG_CACHE_HOME,MPLCONFIGDIR,OPENBLAS_NUM_THREADS,OMP_NUM_THREADS,TORCH_ALLOW_TF32_CUBLAS_OVERRIDE
+    )
+fi
 
-# NGC PyTorch image (arm64 build, ships torch + flash-attn for Blackwell).
-export CONTAINER_SQSH="${SCRATCH_ROOT}/containers/pytorch_26.06-py3.sqsh"
-export CONTAINER_MOUNTS="${SCRATCH_ROOT}:${SCRATCH_ROOT}"
+activate_flm() {
+    if [[ -n ${FLM_VENV:-} ]]; then
+        source "$FLM_VENV/bin/activate"
+    fi
+}
 
-# Keep every cache on Scratch; Home is not mounted in the container.
-export HF_HOME="${SCRATCH_ROOT}/.cache/huggingface"
-export TORCH_HOME="${SCRATCH_ROOT}/.cache/torch"
-export PIP_CACHE_DIR="${SCRATCH_ROOT}/.cache/pip"
-export XDG_CACHE_HOME="${SCRATCH_ROOT}/.cache"
-export TRITON_CACHE_DIR="${SCRATCH_ROOT}/.cache/triton"
-export MPLCONFIGDIR="${SCRATCH_ROOT}/.cache/matplotlib"
+read_visible_gpus() {
+    IFS=, read -r -a FLM_GPUS <<< "${CUDA_VISIBLE_DEVICES:?Slurm must assign visible GPUs}"
+    if [[ ${#FLM_GPUS[@]} != "$1" ]]; then
+        echo "Expected $1 visible GPUs, got $CUDA_VISIBLE_DEVICES" >&2
+        return 1
+    fi
+}
 
-container_args() {
-    echo "--container-image=${CONTAINER_SQSH}"
-    echo "--container-mounts=${CONTAINER_MOUNTS}"
-    echo "--container-workdir=${FLM_ROOT}"
-    echo "--no-container-mount-home"
+wait_for_workers() {
+    local pid status=0
+    for pid in "$@"; do
+        wait "$pid" || status=1
+    done
+    return "$status"
 }

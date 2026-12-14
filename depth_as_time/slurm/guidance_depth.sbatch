@@ -1,41 +1,34 @@
 #!/usr/bin/env bash
-# Plan item 2 (2026-12-01): anchor-depth sweep + confirmation + multistep
 # comparison (guidance_depth.py), compress+guide (late_refinement_compose.py)
-# and batch-1 latency. burst QoS requires 4 GPUs; one container step splits them:
 #   GPU0 LM1B sweep/confirm   GPU1 OWT sweep/confirm
 #   GPU2 compressed students  GPU3 latency
 # Each worker smoke-tests its code path on a few inputs before the full run.
-#   sbatch depth_as_time/slurm/guidance_depth.sbatch
 #SBATCH --job-name=guidance-depth
 #SBATCH --partition=beta_test
-#SBATCH --account=ny_sainingxie_advancing
-#SBATCH --qos=burst
+#SBATCH --qos=test
 #SBATCH --nodes=1
 #SBATCH --ntasks=1
 #SBATCH --gres=gpu:4
 #SBATCH --cpus-per-task=16
 #SBATCH --time=02:00:00
 #SBATCH --no-requeue
-#SBATCH --output=/ddn/scratch/nyu/awg4562/flm/depth_as_time/logs/%x-%j.out
 set -euo pipefail
+source depth_as_time/slurm/env.sh
 
 if [[ ${1:-} == "" ]]; then
-    source /ddn/scratch/nyu/awg4562/flm/depth_as_time/slurm/env.sh
     export HF_HUB_OFFLINE=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=3
     echo "job=${SLURM_JOB_ID} node=$(hostname) start=$(date -Is)"
-    # shellcheck disable=SC2046
-    srun --ntasks=1 --gres=gpu:4 $(container_args) \
-        --container-env=HF_HOME,HF_HUB_OFFLINE,FLM_CKPT_DIR,OPENBLAS_NUM_THREADS,OMP_NUM_THREADS,MPLCONFIGDIR \
+    srun --ntasks=1 --gres=gpu:4 "${FLM_CONTAINER_ARGS[@]}" \
         bash depth_as_time/slurm/guidance_depth.sbatch launch
     echo "end=$(date -Is)"
     exit
 fi
 
-source /ddn/scratch/nyu/awg4562/envs/flm/bin/activate
-root="depth_as_time/results/guidance_depth/job_${SLURM_JOB_ID}"
-qwen=/ddn/scratch/nyu/awg4562/models/Qwen3-0.6B
-G="python -m depth_as_time.guidance_depth"
-Q="python -m depth_as_time.late_refinement_quality --device cuda"
+activate_flm
+root="${FLM_OUT_DIR}/guidance_depth/job_${SLURM_JOB_ID}"
+qwen=${FLM_QWEN_PATH:-Qwen/Qwen3-0.6B}
+G="python -m depth_as_time.experiments.guidance.guidance_depth"
+Q="python -m depth_as_time.experiments.guidance.score_samples --device cuda"
 
 if [[ $1 == launch ]]; then
     mkdir -p "$root/smoke"
@@ -73,7 +66,7 @@ guidance_pipeline() {  # dataset sweep_seed sweep_n confirm_seed confirm_n gen_b
     $G confirm --dataset $ds --seed $s2 --n $n2 --batch $gb --selection "$out/selection.json" --out "$out/confirm"
     $Q --dataset $ds --batch-size $sb --tokens "$out/confirm/tokens.npz" --out "$out/confirm_gpt2.json"
     for part in sweep confirm; do
-        $Q --dataset $ds --precision bfloat16 --batch-size $qb --scorer-path $qwen \
+        $Q --dataset $ds --precision bfloat16 --batch-size $qb --scorer-path "$qwen" \
             --tokens "$out/$part/tokens.npz" --out "$out/${part}_qwen.json"
     done
     $G summarize --quality "$out/sweep_gpt2.json" "$out/sweep_qwen.json" \
@@ -84,13 +77,13 @@ case $rank in
     0) guidance_pipeline LM1B 62301 256 62401 384 16 16 8 ;;
     1) guidance_pipeline OWT 62302 128 62402 256 4 4 2 ;;
     2)
-        C="python -m depth_as_time.late_refinement_compose"
+        C="python -m depth_as_time.experiments.guidance.late_refinement_compose"
         $C compressed --seed 1 --n 16 --batch 16 --out "$root/smoke/compressed"
         echo "smoke compressed ok $(date -Is)"
         out="$root/compressed"
         $C compressed --seed 62301 --n 384 --batch 16 --out "$out"
         $Q --dataset LM1B --batch-size 16 --tokens "$out/tokens.npz" --out "$out/gpt2_quality.json"
-        $Q --dataset LM1B --precision bfloat16 --batch-size 8 --scorer-path $qwen \
+        $Q --dataset LM1B --precision bfloat16 --batch-size 8 --scorer-path "$qwen" \
             --tokens "$out/tokens.npz" --out "$out/qwen_quality.json"
         $C summarize --quality "$out/gpt2_quality.json" "$out/qwen_quality.json" --out "$out/paired.json"
         ;;

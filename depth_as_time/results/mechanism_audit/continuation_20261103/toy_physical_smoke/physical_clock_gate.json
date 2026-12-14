@@ -1,7 +1,0 @@
-{
-  "identity_condition_values_exact": true,
-  "all_late_conditions_and_modulations_distinct": true,
-  "flm_initial_hash_matches_original": "5b44fea57acf07e9872dcbd4d257d3d04501e3f14484ba278952e8f01e538e9f",
-  "completed_cell_resume_exercised": true,
-  "quality_claim": "None; 100-step smoke validates wiring and arithmetic only"
-}

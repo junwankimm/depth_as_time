@@ -1,8 +1,0 @@
-{
-  "reason": "Final probe freeze before222443; added exact mode-orthogonal Gaussian covariance diagnostic",
-  "sha256": {
-    "depth_as_time/toy/probe_matched_components.py": "700833e5ea9842bb69b7c1150e3504a8efab73c7ff8f9127b0831ad70990f99c",
-    "depth_as_time/tests/test_matched_components.py": "b5198e96c4298be4a94b9d767f715139bf5d871d7acecef00d8b1b65f708b051"
-  },
-  "validation": "Four focused tests pass including zero projected mode variation and known orthogonal variance"
-}

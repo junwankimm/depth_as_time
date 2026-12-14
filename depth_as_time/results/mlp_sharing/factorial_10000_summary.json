@@ -1,0 +1,96 @@
+{
+  "protocol": "Fixed seed0 slot6/7 x source6/7, donor5, 10000 updates, identical capacity. Same256 evaluation sequences seed20261111 and exactly equal original tokens. Sequence bootstrap conditions on checkpoints; does not establish asymptotic necessity or isolate location independently of inherited weights.",
+  "cells": {
+    "slot6_source6": {
+      "agreement": 0.61004638671875,
+      "kl": 1.3476519417017698,
+      "entropy": 4.00606076605618,
+      "step": 10000,
+      "parameters": {
+        "whole_model": 59087930,
+        "blocks": 11877888,
+        "trainable": 11877888
+      },
+      "source": "depth_as_time/results/mechanism_audit/anchor_own_seed0_quality_10000.json"
+    },
+    "slot7_source7": {
+      "agreement": 0.52764892578125,
+      "kl": 1.9572265753522515,
+      "entropy": 3.847952662035823,
+      "step": 10000,
+      "parameters": {
+        "whole_model": 59087930,
+        "blocks": 11877888,
+        "trainable": 11877888
+      },
+      "source": "depth_as_time/results/mechanism_audit/anchor_own_seed0_quality_10000.json"
+    },
+    "slot7_source6": {
+      "agreement": 0.517669677734375,
+      "kl": 2.0589937902987003,
+      "entropy": 3.8142555467784405,
+      "step": 10000,
+      "parameters": {
+        "whole_model": 59087930,
+        "blocks": 11877888,
+        "trainable": 11877888
+      },
+      "source": "depth_as_time/results/continuation_20261103/source6_slot7_seed0_10000.json"
+    },
+    "slot6_source7": {
+      "agreement": 0.507537841796875,
+      "kl": 2.1162136676721275,
+      "entropy": 3.780005027540028,
+      "step": 10000,
+      "parameters": {
+        "whole_model": 59087930,
+        "blocks": 11877888,
+        "trainable": 11877888
+      },
+      "source": "depth_as_time/results/continuation_20261103/source7_slot6_seed0_10000.json"
+    }
+  },
+  "contrasts": {
+    "slot_source_interaction": {
+      "mean": 0.11248779296875,
+      "ci95": [
+        0.10650634765625,
+        0.1182861328125
+      ],
+      "n_sequences": 256
+    },
+    "slot6_minus_slot7_given_source6": {
+      "mean": 0.092376708984375,
+      "ci95": [
+        0.087860107421875,
+        0.09674072265625
+      ],
+      "n_sequences": 256
+    },
+    "slot6_minus_slot7_given_source7": {
+      "mean": -0.020111083984375,
+      "ci95": [
+        -0.0234375,
+        -0.01666259765625
+      ],
+      "n_sequences": 256
+    },
+    "own6_minus_own7": {
+      "mean": 0.0823974609375,
+      "ci95": [
+        0.07806396484375,
+        0.086578369140625
+      ],
+      "n_sequences": 256
+    }
+  },
+  "source_sha256": {
+    "depth_as_time/results/mechanism_audit/anchor_own_seed0_quality_10000.json": "ee2d852d59a74d8f1ec6204af7cb5264f7680af181b10d96623d3b8f5afad04d",
+    "depth_as_time/results/mechanism_audit/anchor_own_seed0_quality_10000_anchor6.npz": "9335cc7277fa18fb7bfb85c2e46bea58e0d6e787ee47d244ba5d1b1a6f09e83b",
+    "depth_as_time/results/mechanism_audit/anchor_own_seed0_quality_10000_anchor7.npz": "149714e041be1db4eae3137ccf70bdb9ef79df48fa4c8334fe40019a545f77cf",
+    "depth_as_time/results/continuation_20261103/source6_slot7_seed0_10000.json": "16099f7f7b5937cca71091b5d0f45680fc9e15c510ab20a8ae63e6ad9b494e98",
+    "depth_as_time/results/continuation_20261103/source6_slot7_seed0_10000_anchor7.npz": "cbe9e7a560109957dee88cf3accde4ba467afb0ce8988a3045c0a1b8ae2fc2e6",
+    "depth_as_time/results/continuation_20261103/source7_slot6_seed0_10000.json": "4c35b47bbacbdf886a6ca9ed76f9520fb3ae2488e9b6446477544373bb12f65e",
+    "depth_as_time/results/continuation_20261103/source7_slot6_seed0_10000_anchor6.npz": "d9259037ed97ce06ed8fa3e9cd20d3dc2f1b400cc6daa55c6208964d637f75dd"
+  }
+}

@@ -983,7 +983,7 @@
     }
   },
   "depth_as_time/results/guidance_followups/job_242018/sweep_release/qwen.json": {
-    "scorer": "/ddn/scratch/nyu/awg4562/models/Qwen3-0.6B",
+    "scorer": "models/Qwen3-0.6B",
     "n": 384,
     "pairs": {
       "d9_raw_vs_native": {

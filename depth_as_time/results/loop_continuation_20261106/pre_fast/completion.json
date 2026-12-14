@@ -1,8 +1,0 @@
-{
-  "step": 10000,
-  "seconds": 553.8908873880282,
-  "checkpoint_sha256": "6244b0d01916fb0cdde3d5f36617cede2a1694370655ea4ee9f7597530975c38",
-  "generator_sha256": "8858001308b95bc9c83128add724bb053fdbae00428a8087a9057934335adbd2",
-  "gate": 0.04814964532852173,
-  "source_and_parent_unchanged": true
-}

@@ -1,7 +1,0 @@
-{
-  "actual_initial_noise_states_identical": true,
-  "both_parent_ema_warmstarts_exact": true,
-  "both_adam_and_ema_resets_verified": true,
-  "seed": 20261207,
-  "source_sha256": "9f5eeb60a6fa9af5fd8ab254c3f85bbc81cbbfedc146f37d26a3392d790eeaec"
-}

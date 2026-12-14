@@ -1,8 +1,0 @@
-{
-  "reason": "Frozen before dependent job 222443 starts; endpoint moment diagnostics requested before continuous-support interpretation",
-  "sha256": {
-    "depth_as_time/toy/probe_matched_components.py": "1b5ce5decee5715a5cd96b20896ba1da4551a58ab4575fe5ddc3626220f9bc9c",
-    "depth_as_time/tests/test_matched_components.py": "00ff58306c9e3bee66900107250875be0c6be3769abf96f00f089e0a54f6a4ad"
-  },
-  "validation": "130 CPU tests passed, 21 skipped; four focused moment/contrast tests passed"
-}

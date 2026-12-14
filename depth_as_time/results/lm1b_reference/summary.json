@@ -1,0 +1,251 @@
+{
+  "protocol": "Independent two-sample U-MMD: omit within-set self pairs, include ALL generated-real cross pairs. Same GPT2 final-valid-token source-clean features and fixed original-calibration bandwidth as preservation diagnostic. Distance to held-out real text in this feature/kernel, not MAUVE or comprehensive quality. Paired generated-noise contrast jackknife holds real2048 features fixed; reference-conditional SE only, not total uncertainty. No equality-null interval.",
+  "sigma2": 558.0770202947108,
+  "feature_protocol": {
+    "model": "openai-community/gpt2-large",
+    "model_revision": "32b71b12589c2f8d625668d2335a01cac3249519",
+    "feature": "final layer, last attention-mask-valid token, no feature normalization",
+    "text": "full wrapped LM1B chunk; skip source special tokens; GPT2 truncate at native length",
+    "dtype": "float32",
+    "version": 1
+  },
+  "n_real": 2048,
+  "preprocessing": {
+    "dataset": "billion-word-benchmark/lm1b",
+    "split": "test",
+    "dataset_parquet_revision": "8d52bfd3cc2819fc1166dbb8144c328e2690de3e",
+    "provenance": "HF loading script maps TEST to official heldout-monolingual.tokenized.shuffled/news.en.heldout-*.",
+    "preprocessing": "Exact local lm1b_detokenizer and _group_texts bodies. Slow BertTokenizer; add_special_tokens=False per sentence, then append literal encode(eos_token)[0]. Concatenate each selected1000-sentence map group, drop remainder modulo126, wrap126-token payload with literal encode(bos_token)[0] and encode(eos_token)[0]. This reproduces wrapping but not unavailable historical multiprocessing shard boundaries.",
+    "literal_bos_id": 101,
+    "literal_eos_id": 101,
+    "named_eos_token_id": 102,
+    "tokenizer": ".cache/huggingface/hub/models--google-bert--bert-base-uncased/snapshots/86b5e0934494bd15c9632b12f734a8a67f723594",
+    "transformers_version": "4.57.3",
+    "n": 2048,
+    "length": 128,
+    "seed": 20261129,
+    "test_sentence_count": 306688,
+    "selected_map_groups": [
+      47,
+      64,
+      67,
+      80,
+      106,
+      119,
+      139,
+      158,
+      165,
+      185,
+      209,
+      231,
+      236,
+      253,
+      280,
+      297
+    ],
+    "group_size": 1000,
+    "candidate_chunks": 3737,
+    "dropped_tokens_by_group": {
+      "47": 15,
+      "64": 45,
+      "67": 2,
+      "80": 54,
+      "106": 51,
+      "119": 46,
+      "139": 10,
+      "158": 64,
+      "165": 13,
+      "185": 43,
+      "209": 53,
+      "231": 23,
+      "236": 51,
+      "253": 87,
+      "280": 104,
+      "297": 52
+    },
+    "selection": "16 full groups sampled without replacement; then2048 chunks sampled without replacement and randomly ordered. Last688 test sentences excluded.",
+    "source_hashes": {
+      "depth_as_time/results/continuation_20261103/lm1b_real_reference/test.parquet": "d3c7b4b2a48c24e9ae8353d6316dbac1453b08f2d870da9fa096c941e8f4cc8a",
+      "dataloader.py": "697593de25648f69cbe8954609f8419b5d87d28cfb8c1bb3d12543fdc6006ec2",
+      "models/flm/FMLM-B-LM1B/config.json": "6329c0b9a02b1a990d4bda6f108389a292d841b45ae5c66aa7d9b7d0ecb195a2",
+      "depth_as_time/prepare_lm1b_reference.py": "df2ea597c422846e7cb6ddefdbc746b4435ef81d3e3fd9bcc057138a175f1b50",
+      "depth_as_time/results/continuation_20261103/lm1b_real_reference/reference_tokens.npz": "4f768afda642a0067146a3996aabec07faab1bd7dd26827741e4d0c1765b6524"
+    },
+    "tokenizer_file_hashes": {
+      "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3",
+      "model.safetensors": "68d45e234eb4a928074dfd868cead0219ab85354cc53d20e772753c6bb9169d3",
+      "tokenizer.json": "ce64fce797c24f68df90b40a3f74f579b336a493db14bd583fd520ea0d8c9a98",
+      "tokenizer_config.json": "a025160ef0431f1a392f6f050c1310f4c5d9fb6f275932dbccba73c4d214bf10",
+      "config.json": "7160e1553ad2ca51d8c1cb066be533db31826e12d173824c1bb0cb1a4f187d20"
+    }
+  },
+  "job_id": "222722",
+  "source_hashes": {
+    "depth_as_time/results/continuation_20261103/lm1b_real_reference/reference_tokens.npz": "4f768afda642a0067146a3996aabec07faab1bd7dd26827741e4d0c1765b6524",
+    "depth_as_time/results/continuation_20261103/native_attention_repair_features/summary.json": "5ee6f557ad02b9b870e70d1c94e888903129d7fd1ae996be31e2b2a4b45a36cb",
+    "depth_as_time/results/continuation_20261103/lm1b_real_reference/preprocessing_manifest.json": "c50d075449cc96711e5eacf8e9b0c3a29578144fa2eae6dcf604b73fcb850064",
+    "depth_as_time/probe_real_reference.py": "4837bd6842a09b906b48b0b85197257f129388d70e3c75d539a4e1041f3c9578"
+  },
+  "real_split_reference_n1024": -2.5671440310404137e-05,
+  "evaluations": {
+    "depth_as_time/results/continuation_20261103/native_attention_repair_3000_n1024.json": {
+      "mlp6_extra11": {
+        "n_generated": 1024,
+        "mmd2_u_to_real": 0.1344768539976149,
+        "minus_original_mmd2": 0.061601717299610614,
+        "minus_original_reference_conditional_paired_jackknife_se": 0.0013611645839894514,
+        "source_model": {
+          "step": 3000,
+          "training_seed": 1,
+          "teacher": "FMLM-B-LM1B",
+          "architecture": "native_attention_repair_v1",
+          "cut": 6,
+          "donor": 5,
+          "attention_assignment": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "mlp_assignment": [
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            6,
+            5,
+            5,
+            5,
+            5,
+            11
+          ],
+          "fold_batch_size": 8,
+          "agreement": 0.6853866577148438,
+          "kl": 0.9144894828787073,
+          "parameters": {
+            "whole_model": 89762618,
+            "blocks": 42552576,
+            "trainable": 42552576
+          },
+          "entropy": 4.0225339906755835
+        }
+      },
+      "mlp6_extra0": {
+        "n_generated": 1024,
+        "mmd2_u_to_real": 0.1340958435562476,
+        "minus_original_mmd2": 0.06122070685824332,
+        "minus_original_reference_conditional_paired_jackknife_se": 0.0013913410957379455,
+        "source_model": {
+          "step": 3000,
+          "training_seed": 1,
+          "teacher": "FMLM-B-LM1B",
+          "architecture": "native_attention_repair_v1",
+          "cut": 6,
+          "donor": 5,
+          "attention_assignment": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "mlp_assignment": [
+            0,
+            5,
+            5,
+            5,
+            5,
+            5,
+            6,
+            5,
+            5,
+            5,
+            5,
+            5
+          ],
+          "fold_batch_size": 8,
+          "agreement": 0.6961212158203125,
+          "kl": 0.8916742867440917,
+          "parameters": {
+            "whole_model": 89762618,
+            "blocks": 42552576,
+            "trainable": 42552576
+          },
+          "entropy": 4.037384059745818
+        }
+      },
+      "mlp_anchor6": {
+        "n_generated": 1024,
+        "mmd2_u_to_real": 0.13810622206109013,
+        "minus_original_mmd2": 0.06523108536308586,
+        "minus_original_reference_conditional_paired_jackknife_se": 0.0013650303622392427,
+        "source_model": {
+          "step": 3000,
+          "training_seed": 1,
+          "teacher": "FMLM-B-LM1B",
+          "architecture": "native_attention_mlp_anchor_v1",
+          "cut": 6,
+          "donor": 5,
+          "attention_assignment": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "mlp_assignment": [
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            6,
+            5,
+            5,
+            5,
+            5,
+            5
+          ],
+          "fold_batch_size": 8,
+          "agreement": 0.6796646118164062,
+          "kl": 0.9767069075023755,
+          "parameters": {
+            "whole_model": 85040186,
+            "blocks": 37830144,
+            "trainable": 37830144
+          },
+          "entropy": 4.028743417700753
+        }
+      }
+    }
+  },
+  "original": {
+    "n_generated": 1024,
+    "mmd2_u_to_real": 0.07287513669800427
+  }
+}

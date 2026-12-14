@@ -1,6 +1,0 @@
-#!/usr/bin/env bash
-set -euo pipefail
-python /ddn/scratch/nyu/awg4562/flm/depth_as_time/results/mechanism_audit/gaussian_input_sources_v2/depth_as_time/tests/test_gaussian_input.py
-python /ddn/scratch/nyu/awg4562/flm/depth_as_time/results/mechanism_audit/gaussian_input_sources_v2/depth_as_time/tests/test_gaussian_export.py
-python /ddn/scratch/nyu/awg4562/flm/depth_as_time/results/mechanism_audit/gaussian_input_sources_v2/depth_as_time/probe_gaussian_input.py --anchor-checkpoint /ddn/scratch/nyu/awg4562/flm/depth_as_time/results/mechanism_audit/gaussian_input_sources_v1/anchor6_step30000.pt --out /ddn/scratch/nyu/awg4562/flm/depth_as_time/results/continuation_20261103/gaussian_input_confirm_seed20261123 --n 1024 --batch-size 8 --seed 20261123 --nullspace-check --export-anchor
-python /ddn/scratch/nyu/awg4562/flm/depth_as_time/results/mechanism_audit/gaussian_input_sources_v2/depth_as_time/probe_gaussian_input.py --reload-artifact /ddn/scratch/nyu/awg4562/flm/depth_as_time/results/continuation_20261103/gaussian_input_confirm_seed20261123/anchor6_gaussian_standalone.pt --reload-reference /ddn/scratch/nyu/awg4562/flm/depth_as_time/results/continuation_20261103/gaussian_input_confirm_seed20261123/reload_reference.npz --out /ddn/scratch/nyu/awg4562/flm/depth_as_time/results/continuation_20261103/gaussian_input_confirm_seed20261123/isolated_reload
